@@ -59,133 +59,124 @@
 }
 
 select_gate_fortress_designer_entity = {
+    # Most combinations to least combination
     if = {
         limit = {
-            NOT = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_armored
+            }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_cannons
+            }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_weather
             }
         }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_cannons_armored_weather_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_cannons_armored_weather_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_weather
+            }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_cannons
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_cannons_weather_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_cannons_weather_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_armored
+            }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_weather
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_armored_weather_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_armored_weather_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_armored
+            }
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_cannons
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_cannons_armored_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_cannons_armored_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_armored
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_armored_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_armored_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_cannons
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_cannons_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_cannons_entity }
+    }
+    else_if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:element ?= flag:gate_designer_fortress_weather
+            }
+        }
+        set_variable = {
+            name = gate_designer_entity
+            value = flag:gate_flying_fortress_weather_entity
+        }
+        fix_variable_error = { variable = gate_flying_fortress_weather_entity }
+    }
+    else = {
         set_variable = {
             name = gate_designer_entity
             value = flag:gate_flying_fortress_base_entity
         }
         fix_variable_error = { variable = gate_flying_fortress_base_entity }
-    }
-    else = {
-        # Most combinations to least combination
-        if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_armored
-                }
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_cannons
-                }
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_weather
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_cannons_armored_weather_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_cannons_armored_weather_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_weather
-                }
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_cannons
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_cannons_weather_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_cannons_weather_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_armored
-                }
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_weather
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_armored_weather_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_armored_weather_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_armored
-                }
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_cannons
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_cannons_armored_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_cannons_armored_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_armored
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_armored_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_armored_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_cannons
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_cannons_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_cannons_entity }
-        }
-        else_if = {
-            limit = {
-                any_in_list = {
-                    variable = gate_designer_selections
-                    var:element ?= flag:gate_designer_fortress_weather
-                }
-            }
-            set_variable = {
-                name = gate_designer_entity
-                value = flag:gate_flying_fortress_weather_entity
-            }
-            fix_variable_error = { variable = gate_flying_fortress_weather_entity }
-        }
     }
 }
 
