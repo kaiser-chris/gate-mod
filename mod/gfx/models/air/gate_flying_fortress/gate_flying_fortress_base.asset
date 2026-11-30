@@ -85,18 +85,46 @@ entity = {
 entity = {
 	clone = "gate_flying_fortress_base_entity"
 	name = "gate_flying_fortress_cannons_entity"
-	attach = { name = "weapons" root = "gate_flying_fortress_weapons_entity" }
+	attach = { name = "cannons_attachment" root = "gate_flying_fortress_cannons_attachment_entity" }
 }
 
 entity = {
 	clone = "gate_flying_fortress_base_entity"
 	name = "gate_flying_fortress_armored_entity"
-	attach = { name = "armor" root = "gate_flying_fortress_armor_entity" }
+	attach = { name = "armored_attachment" root = "gate_flying_fortress_armored_attachment_entity" }
 }
 
 entity = {
 	clone = "gate_flying_fortress_base_entity"
 	name = "gate_flying_fortress_cannons_armored_entity"
-	attach = { name = "weapons" root = "gate_flying_fortress_weapons_entity" }
-	attach = { name = "armor" root = "gate_flying_fortress_armor_entity" }
+	attach = { name = "cannons_attachment" root = "gate_flying_fortress_cannons_attachment_entity" }
+	attach = { name = "armored_attachment" root = "gate_flying_fortress_armored_attachment_entity" }
+}
+
+entity = {
+	clone = "gate_flying_fortress_base_entity"
+	name = "gate_flying_fortress_weather_entity"
+	attach = { name = "weather_attachment" root = "gate_flying_fortress_weather_attachment_entity" }
+}
+
+entity = {
+	clone = "gate_flying_fortress_base_entity"
+	name = "gate_flying_fortress_cannons_weather_entity"
+	attach = { name = "cannons_attachment" root = "gate_flying_fortress_cannons_attachment_entity" }
+	attach = { name = "weather_attachment" root = "gate_flying_fortress_weather_attachment_entity" }
+}
+
+entity = {
+	clone = "gate_flying_fortress_base_entity"
+	name = "gate_flying_fortress_armored_weather_entity"
+	attach = { name = "armored_attachment" root = "gate_flying_fortress_armored_attachment_entity" }
+	attach = { name = "weather_attachment" root = "gate_flying_fortress_weather_attachment_entity" }
+}
+
+entity = {
+	clone = "gate_flying_fortress_base_entity"
+	name = "gate_flying_fortress_cannons_armored_weather_entity"
+	attach = { name = "cannons_attachment" root = "gate_flying_fortress_cannons_attachment_entity" }
+	attach = { name = "armored_attachment" root = "gate_flying_fortress_armored_attachment_entity" }
+	attach = { name = "weather_attachment" root = "gate_flying_fortress_weather_attachment_entity" }
 }

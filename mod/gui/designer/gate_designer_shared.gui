@@ -160,10 +160,21 @@ types selector_shared {
 
             expand = {}
 
+            textbox = {
+                maximumsize = { 500 -1 }
+                autoresize = yes
+                multiline = yes
+                text = gg_designer_fortress_info
+                align = center
+            }
+
+            expand = {}
+
             button = {
                 size = { 250 50 }
                 using = default_button_primary_action
                 text = gg_designer_button_finish
+                onclick = "[GetScriptedGui('gg_designer_flying_fortress_complete').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
             }
         }
     }
@@ -195,7 +206,7 @@ types selector_shared {
 
         gate_designer_model_view = {
             blockoverride "entity" {
-                entity_instance = "[Country.MakeScope.Var('gate_designer_entity').GetFlagName]"
+                entity_instance = "[Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_entity').GetFlagName]"
             }
         }
 
@@ -209,7 +220,7 @@ types selector_shared {
             align = center
             parentanchor = hcenter|bottom
             position = { 0 -20 }
-            raw_text = "#debug [Country.MakeScope.Var('gate_designer_entity').GetFlagName]#!"
+            raw_text = "#debug [Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_entity').GetFlagName]#!"
             background = {
                 using = entry_bg_fancy_dark
                 alpha = 1
@@ -248,11 +259,11 @@ types selector_shared {
                 spacing = 10
                 layoutpolicy_vertical = expanding
                 gate_designer_module_stats = {
-                    datacontext = "[Country.MakeScope.Var('gate_designer_base')]"
+                    datacontext = "[Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_base')]"
                 }
                 vbox = {
                     spacing = 10
-                    datamodel = "[Country.MakeScope.GetList('gate_designer_selections')]"
+                    datamodel = "[Country.MakeScope.Var('gate_flying_fortress_temp').GetList('gate_designer_selections')]"
                     item = {
                         gate_designer_module_stats = {}
                     }
@@ -279,7 +290,7 @@ types selector_shared {
         }
 
         vbox = {
-            datamodel = "[Country.MakeScope.GetList('gate_designer_choices')]"
+            datamodel = "[Country.MakeScope.Var('gate_flying_fortress_temp').GetList('gate_designer_choices')]"
             spacing = 5
 
             item = {

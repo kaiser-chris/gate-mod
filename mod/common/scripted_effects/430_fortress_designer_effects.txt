@@ -1,26 +1,61 @@
 ﻿setup_gate_fortress_designer = {
-    create_gate_designer_element = {
-        name = gate_designer_base_name
-        desc = gate_designer_base_desc
-        element = gate_designer_base
-        modifier = gate_designer_fortress_base_modifier
-        is_base = yes
+    # Create or edit a fortress
+    create_container = {
+        parent = power_bloc # bound to the power bloc
+        tags = { gate_mod gate_flying_fortress }
+        save_scope_as = fortress
     }
-    create_gate_designer_element = {
-        name = gate_designer_fortress_armored_name
-        desc = gate_designer_fortress_armored_desc
-        element = gate_designer_fortress_armored
-        modifier = gate_designer_fortress_armored_modifier
-        is_base = no
+
+    # Clean up potential old orphaned fortress design
+    if = {
+        limit = {
+            has_variable = gate_flying_fortress_temp
+            NOT = {
+                var:gate_flying_fortress_temp ?= "global_variable_map(gate_flying_fortresses|power_bloc)"
+            }
+        }
+        var:gate_flying_fortress_temp ?= {
+            destroy_container = yes
+        }
     }
-    create_gate_designer_element = {
-        name = gate_designer_fortress_cannons_name
-        desc = gate_designer_fortress_cannons_desc
-        element = gate_designer_fortress_cannons
-        modifier = gate_designer_fortress_cannons_modifier
-        is_base = no
+
+    # Save temporary variable
+    set_variable = {
+        name = gate_flying_fortress_temp
+        value = scope:fortress
     }
-    select_gate_fortress_designer_entity = yes
+    scope:fortress = {
+        create_gate_designer_element = {
+            name = gate_designer_fortress_base_name
+            desc = gate_designer_fortress_base_desc
+            element = gate_designer_fortress_base
+            modifier = gate_designer_fortress_base_modifier
+            is_base = yes
+        }
+        create_gate_designer_element = {
+            name = gate_designer_fortress_armored_name
+            desc = gate_designer_fortress_armored_desc
+            element = gate_designer_fortress_armored
+            modifier = gate_designer_fortress_armored_modifier
+            is_base = no
+        }
+        create_gate_designer_element = {
+            name = gate_designer_fortress_cannons_name
+            desc = gate_designer_fortress_cannons_desc
+            element = gate_designer_fortress_cannons
+            modifier = gate_designer_fortress_cannons_modifier
+            is_base = no
+        }
+        create_gate_designer_element = {
+            name = gate_designer_fortress_weather_name
+            desc = gate_designer_fortress_weather_desc
+            element = gate_designer_fortress_weather
+            modifier = gate_designer_fortress_weather_modifier
+            is_base = no
+        }
+        select_gate_fortress_designer_entity = yes
+    }
+    reset_gate_fortress_designer_selections = yes
 }
 
 select_gate_fortress_designer_entity = {
@@ -41,6 +76,61 @@ select_gate_fortress_designer_entity = {
     else = {
         # Most combinations to least combination
         if = {
+            limit = {
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_armored
+                }
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_cannons
+                }
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_weather
+                }
+            }
+            set_variable = {
+                name = gate_designer_entity
+                value = flag:gate_flying_fortress_cannons_armored_weather_entity
+            }
+            fix_variable_error = { variable = gate_flying_fortress_cannons_armored_weather_entity }
+        }
+        else_if = {
+            limit = {
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_weather
+                }
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_cannons
+                }
+            }
+            set_variable = {
+                name = gate_designer_entity
+                value = flag:gate_flying_fortress_cannons_weather_entity
+            }
+            fix_variable_error = { variable = gate_flying_fortress_cannons_weather_entity }
+        }
+        else_if = {
+            limit = {
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_armored
+                }
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_weather
+                }
+            }
+            set_variable = {
+                name = gate_designer_entity
+                value = flag:gate_flying_fortress_armored_weather_entity
+            }
+            fix_variable_error = { variable = gate_flying_fortress_armored_weather_entity }
+        }
+        else_if = {
             limit = {
                 any_in_list = {
                     variable = gate_designer_selections
@@ -83,12 +173,63 @@ select_gate_fortress_designer_entity = {
             }
             fix_variable_error = { variable = gate_flying_fortress_cannons_entity }
         }
+        else_if = {
+            limit = {
+                any_in_list = {
+                    variable = gate_designer_selections
+                    var:element ?= flag:gate_designer_fortress_weather
+                }
+            }
+            set_variable = {
+                name = gate_designer_entity
+                value = flag:gate_flying_fortress_weather_entity
+            }
+            fix_variable_error = { variable = gate_flying_fortress_weather_entity }
+        }
+    }
+}
+
+reset_gate_fortress_designer_selections = {
+    if = {
+        limit = {
+            exists = "global_variable_map(gate_flying_fortresses|root.power_bloc)"
+        }
+        # Restore selections of the existing fortress
+        var:gate_flying_fortress_temp ?= {
+            clear_variable_list = gate_designer_selections
+            save_scope_as = temp_fortress
+        }
+        "global_variable_map(gate_flying_fortresses|root.power_bloc)" = {
+            every_in_list = {
+                variable = gate_designer_selections
+                save_scope_as = temp_existing_selection
+                scope:temp_fortress = {
+                    random_in_list = {
+                        variable = gate_designer_choices
+                        limit = {
+                            var:element ?= scope:temp_existing_selection.var:element
+                        }
+                        prev = {
+                            add_to_variable_list = {
+                                name = gate_designer_selections
+                                target = prev
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    else = {
+        var:gate_flying_fortress_temp ?= {
+            clear_variable_list = gate_designer_selections
+        }
     }
 }
 
 create_gate_designer_element = {
     create_container = {
-        parent = this # at the very latest delete it when the country is gone
+        parent = this # bound to the fortress itself
         tags = { gate_mod gate_designer_element }
         on_created = {
             set_variable = {
@@ -127,11 +268,15 @@ create_gate_designer_element = {
             target = scope:temp_container
         }
     }
+
+    # Clean up
+    root = {
+        fix_variable_error = { variable = $name$ }
+        fix_variable_error = { variable = $desc$ }
+        fix_variable_error = { variable = $element$ }
+        fix_variable_error = { variable = $modifier$ }
+    }
     clear_saved_scope = temp_container
-    fix_variable_error = { variable = $name$ }
-    fix_variable_error = { variable = $desc$ }
-    fix_variable_error = { variable = $element$ }
-    fix_variable_error = { variable = $modifier$ }
 }
 
 cleanup_gate_designer_elements = {
@@ -156,4 +301,5 @@ cleanup_gate_designer_elements = {
         }
         remove_variable = gate_designer_entity
     }
+    destroy_container = yes
 }

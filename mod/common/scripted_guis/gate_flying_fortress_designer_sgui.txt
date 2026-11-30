@@ -9,22 +9,55 @@
     }
 
     effect = {
+        # Remove planned design
+        var:gate_flying_fortress_temp ?= {
+            cleanup_gate_designer_elements = yes
+        }
+        remove_variable = gate_flying_fortress_temp
+
+        # Close window
         remove_variable = gate_flying_fortress_designer
-        cleanup_gate_designer_elements = yes
+    }
+}
+
+gg_designer_flying_fortress_complete = {
+    scope = country
+
+    effect = {
+        # Close window
+        remove_variable = gate_flying_fortress_designer
+
+        # Make the design official by saving or overwriting
+        # the fortress in the global map
+        if = {
+            limit = {
+                is_key_in_global_variable_map = {
+                    name = gate_flying_fortresses
+                    target = power_bloc
+                }
+            }
+            "global_variable_map(gate_flying_fortresses|power_bloc)" = {
+                cleanup_gate_designer_elements = yes
+            }
+            remove_from_global_variable_map = {
+                name = gate_flying_fortresses
+                key = power_bloc
+            }
+        }
+        add_to_global_variable_map = {
+            name = gate_flying_fortresses
+            key = power_bloc
+            value = var:gate_flying_fortress_temp
+        }
+        remove_variable = gate_flying_fortress_temp
     }
 }
 
 gg_designer_reset_elements = {
     scope = country
 
-    is_valid = {
-        any_in_list = {
-            variable = gate_designer_selections
-        }
-    }
-
     effect = {
-        clear_variable_list = gate_designer_selections
+        reset_gate_fortress_designer_selections = yes
     }
 
     confirm_title = gg_designer_button_reset_confirm_title
@@ -39,10 +72,12 @@ gg_designer_select_element = {
     }
 
     is_shown = {
-        NOT = {
-            is_target_in_variable_list = {
-                name = gate_designer_selections
-                target = scope:element
+        var:gate_flying_fortress_temp ?= {
+            NOT = {
+                is_target_in_variable_list = {
+                    name = gate_designer_selections
+                    target = scope:element
+                }
             }
         }
     }
@@ -52,7 +87,7 @@ gg_designer_select_element = {
             limit = {
                 exists = power_bloc
             }
-            power_bloc.modifier:power_bloc_gate_flying_fortress_modules > gate_fortress_selected_modules
+            power_bloc.modifier:power_bloc_gate_flying_fortress_modules > var:gate_flying_fortress_temp.gate_fortress_selected_modules
         }
         trigger_else = {
             # Never allow when there are no power bloc
@@ -61,11 +96,13 @@ gg_designer_select_element = {
     }
 
     effect = {
-        add_to_variable_list = {
-            name = gate_designer_selections
-            target = scope:element
+        var:gate_flying_fortress_temp ?= {
+            add_to_variable_list = {
+                name = gate_designer_selections
+                target = scope:element
+            }
+            select_gate_fortress_designer_entity = yes
         }
-        select_gate_fortress_designer_entity = yes
     }
 }
 
@@ -77,18 +114,22 @@ gg_designer_remove_element = {
     }
 
     is_shown = {
-        is_target_in_variable_list = {
-            name = gate_designer_selections
-            target = scope:element
+        var:gate_flying_fortress_temp ?= {
+            is_target_in_variable_list = {
+                name = gate_designer_selections
+                target = scope:element
+            }
         }
     }
 
     effect = {
-        remove_list_variable = {
-            name = gate_designer_selections
-            target = scope:element
+        var:gate_flying_fortress_temp ?= {
+            remove_list_variable = {
+                name = gate_designer_selections
+                target = scope:element
+            }
+            select_gate_fortress_designer_entity = yes
         }
-        select_gate_fortress_designer_entity = yes
     }
 }
 
@@ -96,10 +137,12 @@ gg_designer_used_modules = {
     scope = country
 
     effect = {
-        custom_tooltip = gg_designer_modules_base
-        every_in_list = {
-            variable = gate_designer_selections
-            custom_tooltip = gg_designer_modules_dynamic
+        var:gate_flying_fortress_temp ?= {
+            custom_tooltip = gg_designer_modules_base
+            every_in_list = {
+                variable = gate_designer_selections
+                custom_tooltip = gg_designer_modules_dynamic
+            }
         }
     }
 }

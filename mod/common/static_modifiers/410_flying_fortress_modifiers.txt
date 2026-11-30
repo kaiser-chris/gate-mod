@@ -15,6 +15,16 @@ gate_flying_fortress_armored = {
     unit_recovery_rate_add = 0.2
 }
 
+gate_flying_fortress_weather = {
+    icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
+    building_group_bg_agriculture_throughput_add = 0.1
+    building_group_bg_plantations_throughput_add = 0.1
+    state_harvest_condition_drought_impact_mult = -0.05
+    state_harvest_condition_flood_impact_mult = -0.05
+    state_harvest_condition_extreme_winds_impact_mult = -0.05
+    state_harvest_condition_heatwave_impact_mult = -0.05
+}
+
 gate_flying_fortess_debug = {
     icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
     power_bloc_gate_flying_fortress_modules = 5
