@@ -1,47 +1,46 @@
 ﻿l_german:
 # Button
- gate_button_main: "gate_button_main" #deepl:1622562608
- gate_button_main_desc: "$gg_panel_base_title$" #deepl:1976458859
- gate_button_main_tooltip: "#header $gg_panel_base_title$#!\nAbkürzung: #V $gg_panel_base_title$ #! (#V CTRL + T#!)" #deepl:1050239708
- gg_panel_base_action: "Manaflow-Panel" #deepl:3726450867
- gate_button_mana_saturation: "gate_button_mana_saturation" #deepl:1615157959
+ gate_button_main: "gate_button_main" #loc:8b944410:8b944410
+ gate_button_main_desc: "$gg_panel_base_title$" #loc:f0334f1f:f0334f1f
+ gate_button_main_tooltip: "#header $gg_panel_base_title$#!\nTastenkürzel: #V $gg_panel_base_title$#! (#V STRG + T#!)" #loc:cfa800e8:d982b440
+ gg_panel_base_action: "Manaflow-Tafel" #loc:40ec5f4d:07e1bbeb
+ gate_button_mana_saturation: "gate_button_mana_saturation" #loc:e6092d76:e6092d76
 # Panel
- gg_panel_base_title: "Manaflow" #deepl:1361387616
- gg_panel_base_tab_general: "Allgemein" #deepl:972568161
- gg_panel_base_no_researcher: "Nr. [concept_gate_magic_researcher]" #deepl:1059847779
- gg_panel_base_no_researcher_tooltip: "#header  No [concept_gate_magic_researcher] #! \n $alert_has_no_magic_researcher_alert_desc$ \n \n $alert_has_no_magic_researcher_alert_hint$ \n \n #instruction  Klicken Sie hier, um das Fenster „$NATIONAL_CAST$“ zu öffnen #!" #deepl:4284619567
- gg_panel_base_no_researcher_blink: "#BOLD Einen neuen Arkanisten anheuern#!" #deepl:968085008
- gg_mana_saturation: "Mana-Sättigung" #deepl:1203188312
- gg_mana_saturation_tooltip: "" #deepl:2966208219
- gg_header_magic_ethic: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]" #deepl:1088607322
- gg_header_magic_countries: "Arkane Länder" #deepl:2611929564
- gg_ethic_empty_slot: "Leerer Domain Slot" #deepl:1572555500
- gg_ethic_empty_slot_tooltip: "#header  [concept_gate_magic_ethic] #! \n Dieser Platz unter „[concept_gate_magic_ethic]“ ist noch frei und kann durch Erfüllung der folgenden Voraussetzungen freigeschaltet werden. \n \n #title  Freigeschaltet #! \n $gg_ethic_empty_slot_tooltip_condition_one$ \n $gg_ethic_empty_slot_tooltip_condition_two$ \n $gg_ethic_empty_slot_tooltip_condition_three$" #deepl:1340166891
- gg_ethic_empty_slot_tooltip_condition_one: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_knowledge').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Lernen [concept_gate_magic_knowledge] #!" #deepl:3500324854
- gg_ethic_empty_slot_tooltip_condition_two: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_project').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] The #bold  $je_gate_project_domain$ #! [concept_gate_project] #!" #deepl:694899575
- gg_ethic_empty_slot_tooltip_condition_three: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_science').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Recherche [GetTechnology('gate_magic_science').GetName] #!" #deepl:198264444
- gg_magic_countries_us: "Unser Land" #deepl:3262087796
- gg_magic_countries_relations: "$concept_relations$: #v [Country.GetRelationsWithDesc(GetPlayer)] #! (#v [Country.GetRelationsWith(GetPlayer)|0] #! )" #deepl:4253451336
- gg_magic_countries_relations_region: "#header [DiplomaticAction.GetName]#!\n@red_cross! Kann nur gemacht werden, wenn Sie in ihrem haben. [concept_interest] [concept_strategic_region]" #deepl:3367504428
- gg_header_magic_innovation: "Magische Innovation" #deepl:2673158403
+ gg_panel_base_title: "Manaflow" #loc:1f5376bf:1f5376bf
+ gg_panel_base_tab_general: "Allgemein" #loc:01940fd6:39f4edf4
+ gg_panel_base_no_researcher: "Kein [concept_gate_magic_researcher]" #loc:9fd4bef4:2dcde08f
+ gg_panel_base_no_researcher_tooltip: "#header Kein [concept_gate_magic_researcher]#!\n$alert_has_no_magic_researcher_alert_desc$\n\n$alert_has_no_magic_researcher_alert_hint$\n\n#instruction Klicken, um die Tafel $NATIONAL_CAST$ zu öffnen#!" #loc:4eae84d0:3bd9b3d6
+ gg_panel_base_no_researcher_blink: "#BOLD Neuen Arkanisten anheuern#!" #loc:95a22473:5db7e0c7
+ gg_mana_saturation: "Manasättigung" #loc:b777dbb9:d6429a38
+ gg_mana_saturation_tooltip: "#header [concept_gate_mana_saturation]#!\nDerzeit ist die Erde zu #v [GetGlobalVariable('global_mana_saturation').GetValue|1] %#! von Mana bedeckt. Die [concept_gate_mana_saturation] wird anhand der durchschnittlichen [concept_gate_mana_density] in jeder [concept_state_region] berechnet.\n\nMana ist die Grundlage aller [concept_gate_magical_phenomena] und wird in der [concept_gate_magic_technology] umfassend genutzt." #loc:4508e315:33540ece
+ gg_header_magic_ethic: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]" #loc:56b49683:56b49683
+ gg_header_magic_countries: "Arkane Länder" #loc:778d1536:9c459370
+ gg_ethic_empty_slot: "Leerer Domänenplatz" #loc:b7ba1766:add582ea
+ gg_ethic_empty_slot_tooltip: "#header [concept_gate_magic_ethic]#!\nDieser Platz für eine [concept_gate_magic_ethic] ist leer und kann durch Erfüllen der folgenden Bedingungen freigeschaltet werden.\n\n#title Freigeschaltet#!\n$gg_ethic_empty_slot_tooltip_condition_one$\n$gg_ethic_empty_slot_tooltip_condition_two$\n$gg_ethic_empty_slot_tooltip_condition_three$" #loc:3bdf2157:843e921e
+ gg_ethic_empty_slot_tooltip_condition_one: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_knowledge').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] [concept_gate_magic_knowledge] erlernen#!" #loc:dcc0c589:f01d933e
+ gg_ethic_empty_slot_tooltip_condition_two: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_project').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Das [concept_gate_project] #bold $je_gate_project_domain$#!#!" #loc:c25e79d5:f8e05f00
+ gg_ethic_empty_slot_tooltip_condition_three: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_science').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] [GetTechnology('gate_magic_science').GetName] erforschen#!" #loc:ea305c19:1d59067e
+ gg_magic_countries_us: "Unser Land" #loc:18d6b498:7d1aac49
+ gg_magic_countries_relations: "$concept_relations$: #v [Country.GetRelationsWithDesc(GetPlayer)]#! (#v [Country.GetRelationsWith(GetPlayer)|0]#!)" #loc:e25c0bf7:e25c0bf7
+ gg_magic_countries_relations_region: "#header [DiplomaticAction.GetName]#!\n@red_cross! Nur möglich, wenn wir ein [concept_interest] in ihrer [concept_strategic_region] haben." #loc:7e6ed722:4b18d7ca
+ gg_header_magic_innovation: "Magieinnovation" #loc:55e01126:84dd6357
 # Magic Innovation
- gg_magic_innovation_total: "Derzeit gespeicherte Links: [concept_gate_magic_innovation]: #v  @magic_innovation! [GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0] #!" #deepl:585944583
- gg_magic_innovation_warning_calc: "Alle [concept_gate_magic_innovation], die wir nicht nutzen, gehen unter #v  verloren #!." #deepl:4099628535
- gg_monthly_magic_innovation: "Wir erstellen jeden Monat #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation! $gg_monthly_magic_innovation_value$ #! [concept_gate_magic_innovation]." #deepl:627359291
- gg_monthly_magic_innovation_no_magic: "Wir produzieren keine „[concept_gate_magic_innovation]“. \n Wir müssen uns zunächst über „[concept_gate_magic_knowledge]“ informieren." #deepl:3721870218
- gg_monthly_magic_innovation_value: "#bold [Country.MakeScope.ScriptValue('gate_magic_innovation')|g]#!" #deepl:1294646018
- gg_monthly_magic_innovation_tooltip: "#header  [concept_gate_magic_innovation] #! \n Wir generieren jeden Monat #bold  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation')|g] #! [concept_gate_magic_innovation]: \n [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetBreakdownFor('country_gate_magical_innovation_add').GetBreakdown] \n \n Mit einem Multiplikator von [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_mult')] \n \n Bis zu einem Höchstwert von [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|v] [concept_gate_magic_innovation] pro Monat: \n [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|+=] [GetMetaPlayer.GetPlayedOrObservedCountry.GetName] \n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_base')|+=] Basiswert \n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_literacy')|+=] [concept_literacy] \n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_max_add')] Modifikatoren" #deepl:3540634599
+ gg_magic_innovation_total: "Derzeit angesammelte [concept_gate_magic_innovation]: #v @magic_innovation![GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0]#!" #loc:ef5e41d7:b493df49
+ gg_magic_innovation_warning_calc: "Jegliche [concept_gate_magic_innovation], die wir nicht nutzen, geht #v verloren#!." #loc:9f9ffa14:aae22985
+ gg_monthly_magic_innovation: "Wir erzeugen jeden Monat #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation!$gg_monthly_magic_innovation_value$#! [concept_gate_magic_innovation]." #loc:db471849:47f36abf
+ gg_monthly_magic_innovation_no_magic: "Wir erzeugen keine [concept_gate_magic_innovation].\nZuerst müssen wir [concept_gate_magic_knowledge] erforschen." #loc:6c75257b:43428bda
+ gg_monthly_magic_innovation_value: "#bold [Country.MakeScope.ScriptValue('gate_magic_innovation')|g]#!" #loc:64916623:64916623
+ gg_monthly_magic_innovation_tooltip: "#header [concept_gate_magic_innovation]#!\nWir erzeugen jeden Monat #bold [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation')|g]#! [concept_gate_magic_innovation]:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetBreakdownFor('country_gate_magical_innovation_add').GetBreakdown]\n\nMit einem Multiplikator von [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_mult')]\n\nBis zu einem Maximum von [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|v] [concept_gate_magic_innovation] pro Monat:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|+=] [GetMetaPlayer.GetPlayedOrObservedCountry.GetName]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_base')|+=] Grundwert\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_literacy')|+=] [concept_literacy]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_max_add')] Modifikatoren" #loc:3ab6197a:0711b563
 # Projects
- gg_projects_no_active_project: "Unser „[concept_gate_magic_researcher]“ ist derzeit nicht aktiv." #deepl:3108355339
- gg_projects_invalid_arcanist: "Unser Projekt „[concept_gate_project]“ ist ins Stocken geraten, bis wir einen neuen „[concept_gate_magic_researcher]“ eingestellt haben." #deepl:2921237938
- gg_projects_active_project: "Unser „[concept_gate_magic_researcher]“ arbeitet derzeit an #v , [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetName] und #!." #deepl:609792879
- gg_projects_active_project_desc: "[SelectLocalization(GetScriptedGui('sgui_gate_has_researcher').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End), 'gg_projects_active_project', 'gg_projects_invalid_arcanist')]" #deepl:3797447690
- gg_projects_progress_months: "[GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.CalcCurrentGoalValue|v0] von [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetTotalGoalValue|v0] Monate" #deepl:3276623840
- gg_projects_progress_construction: "[GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.CalcCurrentGoalValue|v0] von [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetTotalGoalValue|v0K] [concept_construction]" #deepl:990621305
+ gg_projects_no_active_project: "Unser [concept_gate_magic_researcher] ist derzeit untätig." #loc:981529a9:42ed33e3
+ gg_projects_invalid_arcanist: "Unser [concept_gate_project] ruht, bis wir einen neuen [concept_gate_magic_researcher] anheuern." #loc:38f0ed6a:c93394c7
+ gg_projects_active_project: "Unser [concept_gate_magic_researcher] arbeitet derzeit an #v [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetName]#!." #loc:564f6448:edd693ac
+ gg_projects_active_project_desc: "[SelectLocalization(GetScriptedGui('sgui_gate_has_researcher').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End), 'gg_projects_active_project', 'gg_projects_invalid_arcanist')]" #loc:c413bcc0:c413bcc0
+ gg_projects_progress: "$pb_gate_project_progress_name$: [GetPlayer.MakeScope.Var('gate_magic_project').ScriptValue('gate_project_implementation_percent')|v2%]" #loc:dc8e5120:dc8e5120
 # Arcanist Stats
- gg_arcanist_statistics_header: "Statistiken" #deepl:1795275915
- gg_arcanist_statistics_flavor: "Unser „[concept_gate_magic_researcher]“ [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetPrimaryRoleTitle] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName] ist in seiner „[concept_character_role]“ für [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.Var('gate_magic_researcher').ScriptValue('gate_character_hired_days')))] zu sehen." #deepl:706631620
- gg_arcanist_statistics_experience: "[GetPlayer.GetCustom('gg_mr_magic_researcher_experience_custom_loc')] ([Character.MakeScope.Var('magic_experience').GetValue|v0])" #deepl:3049108442
- gg_arcanist_statistics_status: "Status" #deepl:454327976
- gg_arcanist_statistics_popularity: "#tooltippable_name #tooltip: [Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)] #! #! (#tooltippable  #tooltip: [Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0] #! #!)" #deepl:944016703
- gg_arcanist_statistics_prominence: "#tooltippable_name #tooltip: [Character.GetTooltipTag],PROMINENCE_BREAKDOWN [LabelingHelper.GetLabelForProminenceCFixedPoint(Character.GetProminence)] #! #! (#tooltippable  #tooltip: [Character.GetTooltipTag],PROMINENCE_BREAKDOWN [Character.GetProminence|0] #! #!)" #deepl:1075252321
+ gg_arcanist_statistics_header: "Statistik" #loc:ad8e88f2:e8b14c0d
+ gg_arcanist_statistics_flavor: "Unser [concept_gate_magic_researcher] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetPrimaryRoleTitle] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName] ist seit [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.Var('gate_magic_researcher').ScriptValue('gate_character_hired_days')))] in seiner [concept_character_role]." #loc:b8d2ef6b:dfa0c3ff
+ gg_arcanist_statistics_experience: "[GetPlayer.GetCustom('gg_mr_magic_researcher_experience_custom_loc')] ([Character.MakeScope.Var('magic_experience').GetValue|v0])" #loc:755c5d6a:755c5d6a
+ gg_arcanist_statistics_status: "Status" #loc:7cac602a:7cac602a
+ gg_arcanist_statistics_popularity: "#tooltippable_name #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0]#!#!)" #loc:2787eb40:2787eb40
+ gg_arcanist_statistics_prominence: "#tooltippable_name #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [LabelingHelper.GetLabelForProminenceCFixedPoint(Character.GetProminence)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [Character.GetProminence|0]#!#!)" #loc:02bc6ab0:02bc6ab0

@@ -1,68 +1,68 @@
 ﻿l_german:
 # Mages
- gate_mages: "@gate_mages! $gate_mages_no_icon$" #deepl:4210839482
- gate_mages_only_icon: "@gate_mages!" #deepl:876276555
- gate_mages_no_icon: "Magier" #deepl:1773414191
- gate_mages_desc: "Gebildete [concept_gate_magic_users], die oft der wohlhabenden Elite angehören. Ihre politischen Interessen werden am häufigsten von der [GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant] vertreten." #deepl:877185503
- GATE_MAGES_QUALIFICATIONS_DESC: "Nur Bevölkerungsgruppen mit ausreichendem „[concept_literacy]“ können zu „#v “, „$gate_mages$“ und „#!“ werden. Das Potenzial steigt mit mehr „[concept_literacy]“ und „[concept_wealth]“. Bevölkerungsgruppen, deren „[concept_culture]“ auf „[concept_discrimination]“ trifft, benötigen dafür viel mehr Zeit. „#v “, „$aristocrats$“, „#!“ sowie „#v “, „$academics$“ und „#!“ haben es besonders leicht, zu „#v “, „$gate_mages$“ und „#!“ zu werden. Ein „[GetBuildingType('building_gate_magic_academy').GetName]“ und „[concept_building]“ erleichtern zudem die Ausbildung neuer „#v “, „$gate_mages$“ und „#!“." #deepl:2957248348
- gate_mages_qualifications_academy: "aus unserem „[GetBuildingType('building_gate_magic_academy').GetName]“" #deepl:2127146293
- pop_gate_mages: "$gate_mages$ [concept_profession]" #deepl:3832547929
- building_employment_gate_mages_add: "$gate_mages$ Pro Stufe" #deepl:1476150940
- building_employment_gate_mages_add_desc: "Ändert die Anzahl der „$gate_mages$“, die ein Gebäude pro Stufe einstellen kann" #deepl:1098497064
- building_employment_gate_mages_mult: "$building_employment_gate_mages_add$" #deepl:4036542122
- building_employment_gate_mages_mult_desc: "$building_employment_gate_mages_add_desc$" #deepl:3185331521
- building_gate_mages_shares_add: "$gate_mages$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:944596123
- building_gate_mages_shares_add_desc: "Ein Anstieg oder Rückgang bei $gate_mages$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:2840245056
- building_gate_mages_shares_mult: "$gate_mages$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:944596123
- building_gate_mages_shares_mult_desc: "Ein Anstieg oder Rückgang bei $gate_mages$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:2840245056
- building_gate_mages_mortality_mult: "$state_gate_mages_mortality_mult$" #deepl:1799082150
- building_gate_mages_mortality_mult_desc: "$state_gate_mages_mortality_mult_desc$" #deepl:199745660
- building_gate_mages_fertility_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] von $gate_mages$" #deepl:4025189269
- building_gate_mages_fertility_mult_desc: "Ein Anstieg oder Rückgang des Wertes [Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] bei $gate_mages$" #deepl:2877125950
- state_gate_mages_dependent_wage_mult: "$gate_mages$ Einkommen von Angehörigen" #deepl:3795312237
- state_gate_mages_dependent_wage_mult_desc: "Eine Erhöhung oder Verringerung des Einkommens von Angehörigen ($gate_mages$)" #deepl:3886930644
- state_gate_mages_mortality_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] von $gate_mages$" #deepl:3355552568
- state_gate_mages_mortality_mult_desc: "Ein Anstieg oder Rückgang des Wertes [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] von $gate_mages$" #deepl:2358730131
- state_gate_mages_investment_pool_contribution_add: "$gate_mages$ [concept_investment_pool] Beitrag" #deepl:1142713103
- state_gate_mages_investment_pool_contribution_add_desc: "Wie viel von ihren Gewinnen wird $gate_mages$ investieren?" #deepl:1925489735
- state_gate_mages_investment_pool_efficiency_mult: "$gate_mages$ [concept_investment_pool] Beitragseffizienz" #deepl:2644908459
- state_gate_mages_investment_pool_efficiency_mult_desc: "Eine Erhöhung oder Verringerung des Anteils, den die auf $gate_mages$ erzielten Gewinne zum [concept_investment_pool] beitragen" #deepl:1666405371
- country_gate_mages_pol_str_mult: "[concept_political_strength] von $gate_mages$" #deepl:1973167094
- country_gate_mages_pol_str_mult_desc: "Eine Erhöhung oder Senkung der [concept_political_strength] von $gate_mages$" #deepl:521480386
- country_gate_mages_voting_power_add: "[concept_political_strength] aus dem „[concept_votes]“ von $gate_mages$" #deepl:932995979
- country_gate_mages_voting_power_add_desc: "Eine Erhöhung oder Verringerung der Anzahl der „[concept_political_strength]“, die durch die „[concept_votes]“ von „$gate_mages$“ bei Wahlen gewonnen werden" #deepl:828346852
- building_gate_mages_standard_of_living_add: "[concept_sol] für $gate_mages$" #deepl:164689411
- building_gate_mages_standard_of_living_add_desc: "Ein Bonus oder eine Strafe für die „[concept_sol]“ bei angestellten „$gate_mages$“." #deepl:2595232052
+ gate_mages: "@gate_mages! $gate_mages_no_icon$" #loc:91f0c19a:91f0c19a
+ gate_mages_only_icon: "@gate_mages!" #loc:5c0b8651:5c0b8651
+ gate_mages_no_icon: "Magier" #loc:79c59942:e120560b
+ gate_mages_desc: "Gebildete [concept_gate_magic_users], die oft aus der wohlhabenden Elite stammen. Ihre politischen Interessen werden meist von den [GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant] vertreten." #loc:e758a711:368fb448
+ GATE_MAGES_QUALIFICATIONS_DESC: "Nur Pops mit einer angemessenen [concept_literacy] können #v $gate_mages$#! werden. Das Potenzial erhöht sich durch bessere [concept_literacy] und größeren [concept_wealth]. Pops, deren [concept_culture] [concept_discrimination] erfährt, brauchen sehr viel länger. #v $aristocrats$#! und #v $academics$#! fällt es besonders leicht, #v $gate_mages$#! zu werden. Auch ein [concept_building] [GetBuildingType('building_gate_magic_academy').GetName] erleichtert die Ausbildung neuer #v $gate_mages$#!." #loc:bac41e3b:b9b0796e
+ gate_mages_qualifications_academy: "durch unsere [GetBuildingType('building_gate_magic_academy').GetName]" #loc:a670bef6:5dca471e
+ pop_gate_mages: "[concept_profession] $gate_mages$" #loc:391e4c84:e1c8bad1
+ building_employment_gate_mages_add: "$gate_mages$ pro Stufe" #loc:327dd151:9a59f359
+ building_employment_gate_mages_add_desc: "Modifiziert die Zahl von $gate_mages$n, die ein Gebäude pro Stufe anwerben kann." #loc:0fef4399:0cb05e6a
+ building_employment_gate_mages_mult: "$building_employment_gate_mages_add$" #loc:95f94483:95f94483
+ building_employment_gate_mages_mult_desc: "$building_employment_gate_mages_add_desc$" #loc:b7fae537:b7fae537
+ building_gate_mages_shares_add: "[Concept('concept_ownership_share', '$concept_ownership_shares|q$')] ($gate_mages$)" #loc:d1e9c7c6:ac1f5e20
+ building_gate_mages_shares_add_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_ownership_share', '$concept_ownership_shares|q$')] von $gate_mages$n." #loc:0303b253:d1103f5f
+ building_gate_mages_shares_mult: "[Concept('concept_ownership_share', '$concept_ownership_shares|q$')] ($gate_mages$)" #loc:d1e9c7c6:ac1f5e20
+ building_gate_mages_shares_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_ownership_share', '$concept_ownership_shares|q$')] von $gate_mages$n." #loc:0303b253:d1103f5f
+ building_gate_mages_mortality_mult: "$state_gate_mages_mortality_mult$"
+ building_gate_mages_mortality_mult_desc: "$state_gate_mages_mortality_mult_desc$"
+ building_gate_mages_fertility_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] der $gate_mages$" #loc:c972eabc:203a0361
+ building_gate_mages_fertility_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] von $gate_mages$n." #loc:54d75a0d:357bba8f
+ state_gate_mages_dependent_wage_mult: "Angehörigen-Einkommen ($gate_mages$)" #loc:604d25a9:31621236
+ state_gate_mages_dependent_wage_mult_desc: "Eine Erhöhung oder Verringerung des Angehörigen-Einkommens von $gate_mages$n." #loc:afd815a8:cc05d861
+ state_gate_mages_mortality_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] der $gate_mages$" #loc:5e8fedc3:e01792cb
+ state_gate_mages_mortality_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] von $gate_mages$n." #loc:c32a5d72:e69b8d13
+ state_gate_mages_investment_pool_contribution_add: "Beitrag zu [concept_investment_pool] ($gate_mages$)" #loc:046574f6:95c5b731
+ state_gate_mages_investment_pool_contribution_add_desc: "Wie viel ihrer Gewinne $gate_mages$ investieren werden." #loc:e97b650d:c3a6f731
+ state_gate_mages_investment_pool_efficiency_mult: "Beitragseffizienz zu [concept_investment_pool] ($gate_mages$)" #loc:c29693d8:3cc43fa5
+ state_gate_mages_investment_pool_efficiency_mult_desc: "Eine Erhöhung oder Verringerung der investierten Profite, die $gate_mages$ zum [concept_investment_pool] beitragen." #loc:c6d05ecf:fee0cc9b
+ country_gate_mages_pol_str_mult: "[concept_political_strength] ($gate_mages$)" #loc:ba63460f:228c975c
+ country_gate_mages_pol_str_mult_desc: "Eine Erhöhung oder Verringerung der [concept_political_strength] von $gate_mages$n." #loc:cc97c3b4:21dfb6b9
+ country_gate_mages_voting_power_add: "[concept_political_strength] durch [concept_votes] der $gate_mages$" #loc:060b0333:2b4e60b1
+ country_gate_mages_voting_power_add_desc: "Eine Erhöhung oder Verringerung der [concept_political_strength] durch [concept_votes] der $gate_mages$ bei Wahlen." #loc:f23c6a28:02e510d0
+ building_gate_mages_standard_of_living_add: "[concept_sol] für $gate_mages$" #loc:abac9ca9:83ccaeca
+ building_gate_mages_standard_of_living_add_desc: "Ein Bonus oder Abzug auf den [concept_sol] für angestellte $gate_mages$." #loc:e08f9b1d:f4ecd625
 # Druids
- gate_druids: "@gate_druids! $gate_druids_no_icon$" #deepl:2529565518
- gate_druids_only_icon: "@gate_druids!" #deepl:3566966536
- gate_druids_no_icon: "Druiden" #deepl:952413689
- gate_druids_desc: "Natürlich [concept_gate_magic_users] die oft aus Bauernfamilien stammen. Ihre politischen Interessen werden zumeist von der [GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant] vertreten." #deepl:3562442764
- GATE_DRUIDS_QUALIFICATIONS_DESC: "Jede Stadt kann zu #v  $gate_druids$ #! werden. Das Potenzial steigt mit [concept_literacy] und [concept_wealth]. Städte, deren [concept_culture] auf [concept_discrimination] blickt, benötigen dafür deutlich mehr Zeit. #v  $farmers$ #! und #v  $laborers$ #! haben es besonders leicht, zu #v  $gate_druids$ #! zu werden." #deepl:978113571
- pop_gate_druids: "$gate_druids$ [concept_profession]" #deepl:3688205813
- building_employment_gate_druids_add: "$gate_druids$ Pro Stufe" #deepl:150502389
- building_employment_gate_druids_add_desc: "Ändert die Anzahl der „$gate_druids$“, die ein Gebäude pro Stufe einstellen kann" #deepl:868990754
- building_employment_gate_druids_mult: "$building_employment_gate_druids_add$" #deepl:4286446978
- building_employment_gate_druids_mult_desc: "$building_employment_gate_druids_add_desc$" #deepl:1116465676
- building_gate_druids_shares_add: "$gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:4014907796
- building_gate_druids_shares_add_desc: "Ein Anstieg oder Rückgang bei $gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:2314062382
- building_gate_druids_shares_mult: "$gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:4014907796
- building_gate_druids_shares_mult_desc: "Ein Anstieg oder Rückgang bei $gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]" #deepl:2314062382
- building_gate_druids_mortality_mult: "$state_gate_druids_mortality_mult$" #deepl:3911871829
- building_gate_druids_mortality_mult_desc: "$state_gate_druids_mortality_mult_desc$" #deepl:3769466773
- building_gate_druids_fertility_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] von $gate_druids$" #deepl:3044525587
- building_gate_druids_fertility_mult_desc: "Ein Anstieg oder Rückgang des Wertes [Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] bei $gate_druids$" #deepl:1995616025
- building_gate_druids_dependent_wage_mult: "$gate_druids$ Einkommen von Angehörigen" #deepl:1490766306
- building_gate_druids_dependent_wage_mult_desc: "Eine Erhöhung oder Verringerung des Einkommens von Angehörigen ($gate_druids$)" #deepl:2478643756
- state_gate_druids_mortality_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] von $gate_druids$" #deepl:1976031693
- state_gate_druids_mortality_mult_desc: "Ein Anstieg oder Rückgang des Wertes [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] bei $gate_druids$" #deepl:3057823943
- state_gate_druids_investment_pool_contribution_add: "$gate_druids$ [concept_investment_pool] Beitrag" #deepl:1526115364
- state_gate_druids_investment_pool_contribution_add_desc: "Wie viel von ihren Gewinnen wird $gate_druids$ investieren" #deepl:3550467494
- state_gate_druids_investment_pool_efficiency_mult: "$gate_druids$ [concept_investment_pool] Beitragseffizienz" #deepl:2064357148
- state_gate_druids_investment_pool_efficiency_mult_desc: "Eine Erhöhung oder Verringerung des Anteils, den die auf $gate_druids$ erzielten Gewinne zum [concept_investment_pool] beitragen" #deepl:2842250081
- country_gate_druids_pol_str_mult: "[concept_political_strength] von $gate_druids$" #deepl:2166756374
- country_gate_druids_pol_str_mult_desc: "Eine Erhöhung oder Verringerung der [concept_political_strength] von $gate_druids$" #deepl:10207808
- country_gate_druids_voting_power_add: "[concept_political_strength] aus dem „[concept_votes]“ von $gate_druids$" #deepl:3147928529
- country_gate_druids_voting_power_add_desc: "Eine Erhöhung oder Verringerung der Anzahl der „[concept_political_strength]“, die durch die „[concept_votes]“ von „$gate_druids$“ bei Wahlen gewonnen werden" #deepl:1403170106
- building_gate_druids_standard_of_living_add: "[concept_sol] für $gate_druids$" #deepl:4090906332
- building_gate_druids_standard_of_living_add_desc: "Ein Bonus oder eine Strafe für die „[concept_sol]“ für angestellte „$gate_druids$“." #deepl:882361650
+ gate_druids: "@gate_druids! $gate_druids_no_icon$"
+ gate_druids_only_icon: "@gate_druids!"
+ gate_druids_no_icon: "Druiden" #loc:75637452:e18045a9
+ gate_druids_desc: "Naturverbundene [concept_gate_magic_users], die oft aus Bauernfamilien stammen. Ihre politischen Interessen werden meist von den [GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant] vertreten." #loc:90eff26a:ed4548cc
+ GATE_DRUIDS_QUALIFICATIONS_DESC: "Jeder Pop kann zu #v $gate_druids$#! werden. Das Potenzial erhöht sich durch bessere [concept_literacy] und größeren [concept_wealth]. Pops, deren [concept_culture] [concept_discrimination] erfährt, brauchen sehr viel länger. #v $farmers$#! und #v $laborers$#! fällt es besonders leicht, zu #v $gate_druids$#! zu werden." #loc:823094a1:40f0ba00
+ pop_gate_druids: "$gate_druids$ [concept_profession]"
+ building_employment_gate_druids_add: "$gate_druids$ pro Stufe" #loc:bd6c1360:15483168
+ building_employment_gate_druids_add_desc: "Modifiziert die Zahl von $gate_druids$, die ein Gebäude pro Stufe anwerben kann." #loc:5a56f3dc:5647471e
+ building_employment_gate_druids_mult: "$building_employment_gate_druids_add$"
+ building_employment_gate_druids_mult_desc: "$building_employment_gate_druids_add_desc$"
+ building_gate_druids_shares_add: "$gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]"
+ building_gate_druids_shares_add_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_ownership_share', '$concept_ownership_shares|q$')] von $gate_druids$." #loc:2548838b:bd2c1c2a
+ building_gate_druids_shares_mult: "$gate_druids$ [Concept('concept_ownership_share', '$concept_ownership_shares|q$')]"
+ building_gate_druids_shares_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_ownership_share', '$concept_ownership_shares|q$')] von $gate_druids$." #loc:2548838b:bd2c1c2a
+ building_gate_druids_mortality_mult: "$state_gate_druids_mortality_mult$"
+ building_gate_druids_mortality_mult_desc: "$state_gate_druids_mortality_mult_desc$"
+ building_gate_druids_fertility_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] der $gate_druids$" #loc:80a0b6cb:782b504b
+ building_gate_druids_fertility_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_pop_growth', '$concept_pop_growth_birthrate|q$')] von $gate_druids$." #loc:3c5b9061:594799fa
+ building_gate_druids_dependent_wage_mult: "Angehörigen-Einkommen ($gate_druids$)" #loc:89940e95:8c3f7add
+ building_gate_druids_dependent_wage_mult_desc: "Eine Erhöhung oder Verringerung des Angehörigen-Einkommens von $gate_druids$." #loc:fe5cab33:a039fb14
+ state_gate_druids_mortality_mult: "[Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] der $gate_druids$" #loc:408d2761:4ee8372c
+ state_gate_druids_mortality_mult_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] von $gate_druids$." #loc:fc7601cb:8aa7ae66
+ state_gate_druids_investment_pool_contribution_add: "Beitrag zu [concept_investment_pool] ($gate_druids$)" #loc:6c7721ef:12ff48db
+ state_gate_druids_investment_pool_contribution_add_desc: "Wie viel ihrer Gewinne $gate_druids$ investieren werden." #loc:7d3f2db6:2f509c80
+ state_gate_druids_investment_pool_efficiency_mult: "Beitragseffizienz zu [concept_investment_pool] ($gate_druids$)" #loc:c928f563:e5341e0e
+ state_gate_druids_investment_pool_efficiency_mult_desc: "Eine Erhöhung oder Verringerung der investierten Profite, die $gate_druids$ zum [concept_investment_pool] beitragen." #loc:8a668c65:27bdc588
+ country_gate_druids_pol_str_mult: "[concept_political_strength] ($gate_druids$)" #loc:d2bb4551:214b1c1e
+ country_gate_druids_pol_str_mult_desc: "Eine Erhöhung oder Verringerung der [concept_political_strength] von $gate_druids$." #loc:8e7edbd0:4de395cc
+ country_gate_druids_voting_power_add: "[concept_political_strength] durch [concept_votes] der $gate_druids$" #loc:fd685193:fef3f6fc
+ country_gate_druids_voting_power_add_desc: "Eine Erhöhung oder Verringerung der [concept_political_strength] durch [concept_votes] der $gate_druids$ bei Wahlen." #loc:3dbf5bc1:08d3f174
+ building_gate_druids_standard_of_living_add: "[concept_sol] für $gate_druids$" #loc:ed1f8c56:398cdc86
+ building_gate_druids_standard_of_living_add_desc: "Ein Bonus oder Abzug auf den [concept_sol] für angestellte $gate_druids$." #loc:f1776d70:d961b6a3

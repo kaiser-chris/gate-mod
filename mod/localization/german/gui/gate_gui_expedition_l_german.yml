@@ -1,13 +1,13 @@
 ﻿l_german:
 # Expedition Panel
- gg_panel_expedition_title: "Expedition" #deepl:111394542
- gg_panel_expedition_action: "Expedition Panel" #deepl:2071291385
- gg_panel_expedition_leader_empty: "Kein Anführer" #deepl:455627523
- gg_panel_expedition_leader_type: "[AddLocalizationIf(Not(Scope.Var('leader_type').IsSet), 'gg_panel_expedition_leader_empty')][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_militarist')), GC('concept_gate_expedition_leader_militarist').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_politician')), GC('concept_gate_expedition_leader_politician').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_industrialist')), GC('concept_gate_expedition_leader_industrialist').GetName)]" #deepl:3853729635
- gg_panel_expedition_no_activity: "Expedition ist im Leerlauf" #deepl:1957954623
- gg_panel_expedition_no_activity_blink: "#BOLD Eine neue Aktivität starten#!" #deepl:910284137
- gg_panel_expedition_activity_header: "Allgemeine Aktivitäten" #deepl:4112642340
- gg_panel_expedition_button_uncover: "Pfadfinder aussenden" #deepl:3607000708
- gg_panel_expedition_button_uncover_tooltip: "#header $gg_panel_expedition_button_uncover$#!\nSend our scouts to uncover a new chunk of the [concept_gate_expedition_map].\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]"
- gg_panel_expedition_button_cancel: "Expedition beenden" #deepl:645683273
- gg_panel_expedition_button_cancel_tooltip: "#header $gg_panel_expedition_button_cancel$#!\nPacken wir unsere Sachen und kehren nach Hause zurück. \n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #deepl:3261079749
+ gg_panel_expedition_title: "Expedition" #loc:49cf93ae:49cf93ae
+ gg_panel_expedition_action: "Expeditionstafel" #loc:f7f5cac2:47bd68e7
+ gg_panel_expedition_leader_empty: "Kein Leiter" #loc:75a209f2:c9239944
+ gg_panel_expedition_leader_type: "[AddLocalizationIf(Not(Scope.Var('leader_type').IsSet), 'gg_panel_expedition_leader_empty')][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_militarist')), GC('concept_gate_expedition_leader_militarist').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_politician')), GC('concept_gate_expedition_leader_politician').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_industrialist')), GC('concept_gate_expedition_leader_industrialist').GetName)]" #loc:791ee598:791ee598
+ gg_panel_expedition_no_activity: "Expedition ist untätig" #loc:47e52e13:46081164
+ gg_panel_expedition_no_activity_blink: "#BOLD Neue Aktivität beginnen#!" #loc:d2cf3bbf:a56681cc
+ gg_panel_expedition_activity_header: "Allgemeine Aktivitäten" #loc:b90f90a1:5925166f
+ gg_panel_expedition_button_uncover: "Späher aussenden" #loc:8343bb69:48479178
+ gg_panel_expedition_button_uncover_tooltip: "#header $gg_panel_expedition_button_uncover$#!\nUnsere Späher aussenden, um einen neuen Teil der [concept_gate_expedition_map] aufzudecken.\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:8e5aa528:1ccbffdc
+ gg_panel_expedition_button_cancel: "Expedition beenden" #loc:e73915cd:7b8bb910
+ gg_panel_expedition_button_cancel_tooltip: "#header $gg_panel_expedition_button_cancel$#!\nUnsere Sachen packen und heimkehren.\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:810f074d:8df68989

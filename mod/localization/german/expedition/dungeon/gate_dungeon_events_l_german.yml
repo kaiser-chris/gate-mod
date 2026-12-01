@@ -1,74 +1,74 @@
 ﻿l_german:
 # Shared Tooltips
- gate_dungeon_tooltip_cohesion_check: "\n@information! Dies ist eine [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_medium|q$')]-Prüfung. Derzeit haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|1v] [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_medium|q$')]." #deepl:1502353143
- gate_dungeon_tooltip_condition_check: "\n@information! Dies ist eine [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_medium|q$')]-Prüfung. Derzeit haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|1v] [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_medium|q$')]." #deepl:1639238710
- gate_dungeon_tooltip_renown_check: "\n@information! Dies ist eine [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_medium|q$')]-Prüfung. Derzeit haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|1v] [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_medium|q$')]." #deepl:435962576
- gate_dungeon_tooltip_other_route: "Die [concept_gate_dungeon_party] wird nach einem anderen Weg suchen, um das Hindernis zu umgehen" #deepl:1085871139
+ gate_dungeon_tooltip_cohesion_check: "\n@information! Dies ist eine Probe auf [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_medium|q$')]. Aktuell haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|1v] [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_medium|q$')]." #loc:1c1f163c:9347c86d
+ gate_dungeon_tooltip_condition_check: "\n@information! Dies ist eine Probe auf [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_medium|q$')]. Aktuell haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|1v] [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_medium|q$')]." #loc:8a55d3ad:3a5b14c2
+ gate_dungeon_tooltip_renown_check: "\n@information! Dies ist eine Probe auf [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_medium|q$')]. Aktuell haben wir [TopScope.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|1v] [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_medium|q$')]." #loc:6be436f1:7576636c
+ gate_dungeon_tooltip_other_route: "Die [concept_gate_dungeon_party] sucht einen anderen Weg um das Hindernis herum" #loc:9f412934:c04ea0f2
 # Events
- gate_dungeon_delve_1_t: "Etwas unter den Füßen" #deepl:3461601225
- gate_dungeon_delve_1_d: "Die Späher von [concept_gate_dungeon_party] haben eine Falle entdeckt. Wie sollen wir damit umgehen?" #deepl:919930308
- gate_dungeon_delve_1_f: "Der vor uns liegende Gang sah genauso aus wie die letzten zwanzig Abschnitte, bis unsere Späherin die Faust hob und die Kolonne ohne ein Wort anhalten ließ. Sie hatte zuerst den Stolperdraht entdeckt, dann die Druckplatte unter einer Staubverfärbung, die dort eigentlich nicht hätte sein dürfen. Speere – so wie es die in die Wände eingelassenen Halterungen vermuten ließen –, alte Arbeit, aber nicht verfallen, so wie nichts in einem Verlies verfällt, bis wieder jemand hindurchgeht." #deepl:957671245
- gate_dungeon_delve_1_a: "Unsere erfahrenen Späher können es entschärfen." #deepl:3444440194
- gate_dungeon_delve_1_b: "Schicke jemanden, der den Mechanismus auslöst, und weiche den Speeren aus." #deepl:1934814329
- gate_dungeon_delve_1_c: "Nutzen Sie einige unserer Geräte, um die Falle zu deaktivieren." #deepl:1646451376
- gate_dungeon_delve_2_t: "Der Weg ist versperrt" #deepl:129269030
- gate_dungeon_delve_2_d: "Der vor uns liegende Durchgang ist eingestürzt, sodass die [concept_gate_dungeon_party] nun vor einer Wand aus Trümmern steht. Wie kommen wir da vorbei?" #deepl:588048349
- gate_dungeon_delve_2_f: "Die Trümmer waren noch frisch. Im Licht der Laterne schwebte noch Staub, und einige der Steine hatten Kanten, die scharf genug waren, um einen Handschuh zu durchschneiden. Niemand hatte den Einsturz gehört, und genau das beunruhigte die Männer am meisten. Hinter dem Trümmerhaufen war ein schwacher, aber unverkennbarer Luftzug zu spüren, der von irgendwo tiefer aus der Trümmermasse heraufwehte." #deepl:935841948
- gate_dungeon_delve_2_a: "Setzen Sie unsere Tools ein und gehen Sie der Sache auf den Grund." #deepl:2931959712
- gate_dungeon_delve_2_b: "In der Nähe der Decke ist eine Lücke. Schlüpft nacheinander hindurch." #deepl:3610253745
- gate_dungeon_delve_2_c: "Wir haben solche Zusammenbrüche schon früher erlebt. Es gibt immer einen Ausweg." #deepl:1231802573
- gate_dungeon_delve_3_t: "Ein Sturz in der Dunkelheit" #deepl:3112404859
- gate_dungeon_delve_3_d: "Eines der [concept_gate_dungeon_party]-Mitglieder ist schwer gestürzt und kann kaum noch laufen. Was sollen wir mit ihm machen?" #deepl:2659091085
- gate_dungeon_delve_3_f: "Ein unsicherer Schritt, ein kurzer Schrei, und dann das Geräusch, das jeder Grubenarbeiter zu fürchten lernt: ein Körper, der unglücklich aufschlägt. Als die anderen heruntergeklettert waren, schwoll der Knöchel bereits über den Stiefel hinaus an. Er beharrte darauf, dass er laufen könne. Das konnte er nicht, und jeder, der um ihn herumstand, wusste das." #deepl:3654819201
- gate_dungeon_delve_3_a: "Niemand wird zurückgelassen. Wir tragen sie." #deepl:2948614936
- gate_dungeon_delve_3_b: "Schiene das Bein mit dem, was wir haben, und lass uns weitergehen." #deepl:2744951164
- gate_dungeon_delve_3_c: "Lassen Sie sie an einer markierten Stelle stehen. Wir holen sie auf dem Rückweg ab." #deepl:3291886358
- gate_dungeon_delve_4_t: "Ein stiller Frühling" #deepl:1630631021
- gate_dungeon_delve_4_d: "Die [concept_gate_dungeon_party] ist in einer Kammer, die vom Rest des [concept_gate_dungeon] unberührt zu sein scheint, auf eine klare Quelle gestoßen. Wie sollen wir sie nutzen?" #deepl:543633726
- gate_dungeon_delve_4_f: "Zunächst traute niemand der Sache. Klares Wasser, eine Decke aus blassem Moos, das ein sanftes Licht ausstrahlte, und keine einzige Spur im Sand rund um das Becken. Die Späherin verbrachte fast eine ganze Stunde damit, die Wände zu untersuchen, bevor sie irgendjemanden trinken ließ. Als sie sie schließlich hereinwinkte, war die Erleichterung, die durch die Kolonne ging, fast laut genug, um sie zu hören." #deepl:2806699518
- gate_dungeon_delve_4_a: "Die Wasserschläuche auffüllen und unsere Ausrüstung reinigen." #deepl:1616531776
- gate_dungeon_delve_4_b: "Schlagen wir hier unser Lager auf und lassen wir alle sich ausruhen." #deepl:1488427664
- gate_dungeon_delve_4_c: "Lasst uns das Zeichen unseres Unternehmens über der Quelle für die Nachwelt verewigen." #deepl:484491224
- gate_dungeon_delve_5_t: "Aus der Decke heraus" #deepl:789805465
- gate_dungeon_delve_5_d: "Aus der Dunkelheit über uns sind Kreaturen auf das [concept_gate_dungeon_party] herabgestürzt. Diesem Kampf kann man nicht ausweichen – man kann nur entscheiden, wie man ihn überlebt." #deepl:3850122029
- gate_dungeon_delve_5_f: "Die erste Warnung war ein Schrei aus dem hinteren Teil der Kolonne. Als die Laternen nach oben geschwenkt wurden, bewegte sich die Decke: blasse, vielbeinige Wesen, die die ganze Zeit über am Fels geklammert hatten und darauf gewartet hatten, dass die Gruppe unter ihnen hindurchging. Sie stürzten in einem Regen aus Klauen und Chitin herab, und in dem engen Gang gab es kein Entkommen." #deepl:745020384
- gate_dungeon_delve_5_a: "Haltet die Stellung und wehrt sie ab, egal, was es unsere Ausrüstung kostet." #deepl:2071262088
- gate_dungeon_delve_5_b: "Verteilt euch und sammelt euch weiter hinten im Flur wieder." #deepl:1577747592
- gate_dungeon_delve_5_c: "Unsere Veteranen tragen die Hauptlast. Das haben sie schon früher getan." #deepl:2021567021
- gate_dungeon_delve_6_t: "Ein schlafender Riese" #deepl:3329106004
- gate_dungeon_delve_6_d: "Etwas Riesiges schlummert quer über dem einzigen Weg, der nach vorne führt. Wie soll die [concept_gate_dungeon_party] daran vorbeikommen?" #deepl:3283669806
- gate_dungeon_delve_6_f: "Zunächst hielten sie es für einen Steinschlag. Dann atmete der Steinschlag. Das Wesen füllte die Halle von Wand zu Wand aus, seine Seiten hoben und senkten sich langsam wie eine Flut, und jeder Atemzug wirbelte den Staub auf dem Boden auf. Zwischen seinem Rücken und der Decke war eine Lücke, die so breit war wie ein Mensch. Dahinter führte der Gang weiter nach unten." #deepl:1747446996
- gate_dungeon_delve_6_a: "Klettert darüber hinweg, leise und einer nach dem anderen." #deepl:1442372075
- gate_dungeon_delve_6_b: "Schlag zu, solange es schläft." #deepl:982766350
- gate_dungeon_delve_6_c: "Warte, bis es aufwacht und davonläuft, egal wie lange es dauert." #deepl:429673587
- gate_dungeon_delve_7_t: "Die Flüsternde Halle" #deepl:1024240748
- gate_dungeon_delve_7_d: "Die Wände dieser Halle flüstern der [concept_gate_dungeon_party] zu, und die Stimmen wissen Dinge, die sie nicht wissen sollten. Wie kommen wir hier durch?" #deepl:123588761
- gate_dungeon_delve_7_f: "Es begann als ein Flüstern am Rande der Hörbarkeit, wie ein Gespräch im Nebenzimmer. Dann wurde ein Name genannt, der Name eines Mannes, mit der Stimme seiner Mutter. Dann noch einer. Die Wände wussten, wer Angst vor der Dunkelheit hatte und wer zu Hause über seine Schulden gelogen hatte, und sie erzählten es allen. Wissenschaftler streiten sich noch immer darüber, ob ein Verlies denken kann. Niemand in dieser Halle stritt sich." #deepl:2897827430
- gate_dungeon_delve_7_a: "Unsere Veteranen haben schon Schlimmeres gehört. Folgt ihnen und ignoriert die Stimmen." #deepl:3039915935
- gate_dungeon_delve_7_b: "Lass uns das so schnell wie möglich durchgehen." #deepl:4171806532
- gate_dungeon_delve_7_c: "Stopfen wir uns die Ohren mit Wachs und Stoff voll und gehen wir langsam vor." #deepl:3900063775
- gate_dungeon_delve_8_t: "Diebe in der Nacht" #deepl:2345300311
- gate_dungeon_delve_8_d: "Über Nacht hat sich etwas in das Lager der [concept_gate_dungeon_party] eingeschlichen und einen Großteil unserer Vorräte mitgenommen. Was nun?" #deepl:303970605
- gate_dungeon_delve_8_f: "Der Wachposten schwor, dass er nicht geschlafen habe. Doch am Morgen stellte sich heraus, dass die Rucksäcke aufgeschlitzt, die Verpflegungsdosen durchgenagt waren und eine Spur aus Krümeln und zerrissenem Segeltuch in einen Spalt in der Wand führte, der viel zu klein war, als dass einer von ihnen ihm hätte folgen können. Irgendwo in der Dunkelheit schlemte etwas Kleines und Schlaues auf Kosten der Gruppe." #deepl:2987206613
- gate_dungeon_delve_8_a: "Lassen wir es sein und ziehen wir den Gürtel enger." #deepl:2175357943
- gate_dungeon_delve_8_b: "Bestraft den Wachposten, um den anderen ein Exempel zu statuieren." #deepl:2487215040
- gate_dungeon_delve_8_c: "Vergrößert den Spalt und versucht, so viel wie möglich zu retten." #deepl:1963969597
- gate_dungeon_delve_9_t: "Steigendes Wasser" #deepl:888871876
- gate_dungeon_delve_9_desc: "Der vor uns liegende Abschnitt ist überflutet, und der Wasserstand steigt weiter an. Wie soll die [concept_gate_dungeon_party]-Gruppe vorgehen?" #deepl:2410568068
- gate_dungeon_delve_9_f: "Das Wasser war schwarz und so kalt, dass einem die Zähne schmerzten. Es stand im Gang bis zur Brusthöhe eines Mannes und stieg mit jeder Minute weiter an, gespeist von einer unsichtbaren Quelle. Am anderen Ende, vielleicht vierzig Schritte entfernt, ragte der Boden wieder aus dem Wasser heraus. Vierzig Schritte sind nicht weit. Doch in der Dunkelheit und mit einem Rucksack auf dem Rücken ist es ein langer Weg." #deepl:1154402857
- gate_dungeon_delve_9_a: "Binde die Rucksäcke zusammen und watet hindurch." #deepl:422009657
- gate_dungeon_delve_9_b: "Warten Sie auf höher gelegenem Gelände, bis der Wasserstand sinkt." #deepl:904259468
- gate_dungeon_delve_9_c: "Wir haben schon Schlimmeres hinter uns gebracht. Unsere besten Schwimmer werden eine Linie bilden." #deepl:1658685036
- gate_dungeon_delve_9_d: "Kehr um und such dir einen anderen Weg hinunter." #deepl:2315468519
- gate_dungeon_delve_10_t: "Frische Spuren" #deepl:3782047760
- gate_dungeon_delve_10_d: "Die [concept_gate_dungeon_party] hat die Spuren einer anderen Gruppe entdeckt, die vor kurzem hier vorbeigekommen ist. Ihre Markierungen sind noch deutlich zu erkennen. Wie können wir sie nutzen?" #deepl:2282852152
- gate_dungeon_delve_10_f: "Kreidepfeile an der Wand, eine erloschene Fackel in einer Halterung, an jeder Weggabelung ein ordentlicher kleiner Steinhaufen. Wer auch immer hier vorbeigekommen war, hatte gewusst, was er tat, und sich die Mühe gemacht, den Weg hinter sich zu markieren. Das war das, was einer Freundlichkeit am nächsten kam, die jemand gesehen hatte, seit sich die Barriere hinter ihnen geschlossen hatte." #deepl:2139562807
- gate_dungeon_delve_10_a: "Folge ihrer Spur." #deepl:27888709
- gate_dungeon_delve_10_b: "Sie haben ein Versteck mit Vorräten zurückgelassen. Bedienen wir uns." #deepl:3607561192
- gate_dungeon_delve_10_c: "Das sind Gildenzeichen. Wir wissen genau, wohin sie führen." #deepl:1983287632
- gate_dungeon_delve_11_t: "Der Spiegelteich" #deepl:1168754427
- gate_dungeon_delve_11_d: "Ein stiller, von Mana erfüllter Teich spiegelt die [concept_gate_dungeon_party] wider, wenn auch nicht ganz so, wie sie wirklich sind. Was sollen wir damit machen?" #deepl:2653778706
- gate_dungeon_delve_11_f: "Die Oberfläche kräuselte sich nicht, als ein Stein hineingeworfen wurde. Sie nahm den Stein einfach auf und spiegelte die Gesichter der Männer wider, die um sie herumstanden: manche älter, manche vernarbt, und einer trug eine Krone. Die Luft über dem Teich roch nach Kupfer und Blitz. Jeder, der jemals eine Geschichte über einen Kerker gehört hatte, wusste, dass man ihn in Ruhe lassen sollte. Niemand machte Anstalten, zu gehen." #deepl:908434388
- gate_dungeon_delve_11_a: "Trink daraus und schau, was es uns zeigt." #deepl:2678965085
- gate_dungeon_delve_11_b: "Füllt ein paar Fläschchen. Das Mana könnte unsere Ausrüstung wiederherstellen." #deepl:681492015
- gate_dungeon_delve_11_c: "Unsere Veteranen kennen solche Schwimmbäder. Lassen wir sie uns erzählen, was das für sie bedeutet." #deepl:2775076160
+ gate_dungeon_delve_1_t: "Etwas unter unseren Füßen" #loc:e84d84c5:9a01afd9
+ gate_dungeon_delve_1_d: "Die Späher der [concept_gate_dungeon_party] haben eine Falle entdeckt. Wie gehen wir damit um?" #loc:1030b185:92d84daa
+ gate_dungeon_delve_1_f: "Der Gang vor uns sah nicht anders aus als die letzten zwanzig Abschnitte – bis unsere Späherin die Faust hob und die Kolonne ohne ein Wort zum Stehen kam. Zuerst hatte sie den Stolperdraht gefunden, dann die Druckplatte unter einer Unregelmäßigkeit im Staub, die nicht hätte da sein dürfen. Speere, den in die Wände gehauenen Gehäusen nach zu urteilen: alte Arbeit, aber nicht verfallen – so wie in einem Dungeon nichts verfällt, bis wieder jemand hindurchgeht." #loc:8a5d5eb3:486a8384
+ gate_dungeon_delve_1_a: "Unsere erfahrenen Späher können sie entschärfen." #loc:58a1b956:5e167609
+ gate_dungeon_delve_1_b: "Jemanden vorschicken, der sie auslöst und den Speeren ausweicht." #loc:a5c886c0:8744066c
+ gate_dungeon_delve_1_c: "Einen Teil unserer Ausrüstung nutzen, um die Falle unschädlich zu machen." #loc:2da5b8ab:74624b01
+ gate_dungeon_delve_2_t: "Der Weg ist versperrt" #loc:aa3173ae:11b1af29
+ gate_dungeon_delve_2_d: "Der Gang vor uns ist eingestürzt, und die [concept_gate_dungeon_party] steht vor einer Wand aus zerbrochenem Stein. Wie kommen wir daran vorbei?" #loc:fa0cedc3:1b5fb92f
+ gate_dungeon_delve_2_f: "Der Schutt war frisch. Staub hing noch im Laternenlicht, und manche Steine hatten Kanten, scharf genug, um einen Handschuh aufzuschlitzen. Niemand hatte den Einsturz gehört – das beunruhigte die Männer am meisten. Hinter dem Geröll wehte, schwach, aber unverkennbar, ein Luftzug aus den Tiefen der Ebene." #loc:e7752c68:be55b52f
+ gate_dungeon_delve_2_a: "Unser Werkzeug einsetzen und uns hindurchgraben." #loc:0b195e8a:49c97b81
+ gate_dungeon_delve_2_b: "Unter der Decke ist eine Lücke. Einer nach dem anderen hindurchzwängen." #loc:aa16da35:a60457b0
+ gate_dungeon_delve_2_c: "Solche Einstürze haben wir schon gesehen. Es gibt immer einen Weg drumherum." #loc:708ad876:d24010ef
+ gate_dungeon_delve_3_t: "Ein Sturz im Dunkeln" #loc:45ea637b:90610bac
+ gate_dungeon_delve_3_d: "Ein Mitglied der [concept_gate_dungeon_party] ist schwer gestürzt und kann kaum noch gehen. Was sollen wir mit ihm tun?" #loc:ac42e84c:59571f85
+ gate_dungeon_delve_3_f: "Eine lockere Stufe, ein kurzer Schrei und dann das Geräusch, das jeder Dungeon-Gänger fürchten lernt: ein Körper, der falsch aufschlägt. Als die anderen hinabgeklettert waren, war der Knöchel schon über den Stiefel hinaus angeschwollen. Er beharrte darauf, laufen zu können. Er konnte es nicht, und alle um ihn herum wussten es." #loc:2bd2c3dc:a364731c
+ gate_dungeon_delve_3_a: "Niemand wird zurückgelassen. Wir tragen ihn." #loc:66085cba:42543c25
+ gate_dungeon_delve_3_b: "Das Bein mit dem schienen, was wir haben, und weiterziehen." #loc:ff48da2b:6890a364
+ gate_dungeon_delve_3_c: "Ihn an einer markierten Stelle zurücklassen. Auf dem Rückweg holen wir ihn ab." #loc:0e9b0e4b:cdd5afdb
+ gate_dungeon_delve_4_t: "Eine stille Quelle" #loc:9729313c:ecb5c610
+ gate_dungeon_delve_4_d: "Die [concept_gate_dungeon_party] ist in einer Kammer, die vom Rest des [concept_gate_dungeon]s unberührt scheint, auf eine klare Quelle gestoßen. Wie sollen wir sie nutzen?" #loc:b45f6c57:04f1eede
+ gate_dungeon_delve_4_f: "Zuerst traute niemand der Sache. Sauberes Wasser, eine Decke aus blassem Moos, das sanftes Licht verströmte, und keine einzige Spur im Sand rund um das Becken. Die Späherin verbrachte fast eine Stunde damit, die Wände abzusuchen, bevor sie irgendjemanden trinken ließ. Als sie die anderen schließlich heranwinkte, ging eine Erleichterung durch die Kolonne, die man beinahe hören konnte." #loc:f074597b:d18b1219
+ gate_dungeon_delve_4_a: "Die Wasserschläuche auffüllen und unsere Ausrüstung reinigen." #loc:ab0754af:2d2980e6
+ gate_dungeon_delve_4_b: "Hier ein Lager aufschlagen und alle ausruhen lassen." #loc:71a7cdd4:e4f2e7d1
+ gate_dungeon_delve_4_c: "Das Zeichen unserer Gruppe über der Quelle einritzen – für alle, die nach uns kommen." #loc:e4768765:cd3832d7
+ gate_dungeon_delve_5_t: "Aus der Decke" #loc:90e030a1:4e0fde53
+ gate_dungeon_delve_5_d: "Aus der Dunkelheit über uns sind Kreaturen auf die [concept_gate_dungeon_party] herabgefallen. Diesem Kampf ist nicht auszuweichen – wir können nur wählen, wie wir ihn überleben." #loc:651ef17a:4bf28f86
+ gate_dungeon_delve_5_f: "Die erste Warnung war ein Schrei vom Ende der Kolonne. Als die Laternen nach oben schwenkten, bewegte sich die Decke: blasse, vielbeinige Wesen, die die ganze Zeit am Fels gehangen und darauf gewartet hatten, dass die Gruppe unter ihnen hindurchzog. Sie stürzten in einem Regen aus Klauen und Chitin herab, und in dem engen Gang gab es kein Entkommen." #loc:ffdbe157:a8cdd67a
+ gate_dungeon_delve_5_a: "Die Stellung halten und sie zurückschlagen, egal, was es unsere Ausrüstung kostet." #loc:13b302ac:8cb72a37
+ gate_dungeon_delve_5_b: "Auseinanderstieben und uns weiter hinten im Gang neu sammeln." #loc:1990a06d:42abede9
+ gate_dungeon_delve_5_c: "Unsere Veteranen fangen das Schlimmste ab. Sie haben das schon einmal gemacht." #loc:f16d2afa:d49b44cb
+ gate_dungeon_delve_6_t: "Ein schlafender Riese" #loc:7992a759:2da2f10c
+ gate_dungeon_delve_6_d: "Etwas Gewaltiges schläft quer über dem einzigen Weg nach vorn. Wie soll die [concept_gate_dungeon_party] daran vorbeikommen?" #loc:4e898a3c:2909e36e
+ gate_dungeon_delve_6_f: "Zuerst hielten sie es für einen Steinschlag. Dann atmete der Steinschlag. Die Kreatur füllte die Halle von Wand zu Wand, ihre Flanken hoben und senkten sich langsam wie die Gezeiten, und jeder Atemzug wirbelte den Staub am Boden auf. Zwischen ihrem Rücken und der Decke blieb ein Spalt, so breit wie ein Mann. Dahinter führte der Gang weiter in die Tiefe." #loc:bb9c7c83:b061146a
+ gate_dungeon_delve_6_a: "Leise und einzeln über sie hinwegklettern." #loc:82da408f:bc3bb9e1
+ gate_dungeon_delve_6_b: "Sie im Schlaf töten." #loc:064f71e8:19a62b20
+ gate_dungeon_delve_6_c: "Warten, bis sie erwacht und davonzieht, egal wie lange es dauert." #loc:6c719036:aa1bd436
+ gate_dungeon_delve_7_t: "Die flüsternde Halle" #loc:30377ece:162c0cd8
+ gate_dungeon_delve_7_d: "Die Wände dieser Halle flüstern der [concept_gate_dungeon_party] zu, und die Stimmen wissen Dinge, die sie nicht wissen dürften. Wie kommen wir hindurch?" #loc:cff1adc1:e4a605af
+ gate_dungeon_delve_7_f: "Es begann als Murmeln an der Grenze des Hörbaren, wie ein Gespräch im Nebenzimmer. Dann wurde ein Name ausgesprochen, der Name eines Mannes, mit der Stimme seiner Mutter. Dann noch einer. Die Wände wussten, wer sich vor der Dunkelheit fürchtete und wer daheim über seine Schulden gelogen hatte, und sie erzählten es allen. Gelehrte streiten noch immer darüber, ob ein Dungeon denken kann. In jener Halle stritt niemand darüber." #loc:513ff54c:d4543248
+ gate_dungeon_delve_7_a: "Unsere Veteranen haben Schlimmeres gehört. Ihnen folgen und die Stimmen ignorieren." #loc:f6f92e05:42f2ca9f
+ gate_dungeon_delve_7_b: "So schnell wie möglich hindurchrennen." #loc:1abdeba5:e57981de
+ gate_dungeon_delve_7_c: "Die Ohren mit Wachs und Stoff verstopfen und langsam vorangehen." #loc:a9bd448f:c201e2e5
+ gate_dungeon_delve_8_t: "Diebe in der Nacht" #loc:28c81bc5:1f92b023
+ gate_dungeon_delve_8_d: "Über Nacht hat sich etwas ins Lager der [concept_gate_dungeon_party] geschlichen und einen guten Teil unserer Vorräte gestohlen. Was nun?" #loc:e9bca49f:e4f05f89
+ gate_dungeon_delve_8_f: "Der Wachposten schwor, er habe nicht geschlafen. Doch am Morgen waren die Rucksäcke aufgeschlitzt, die Rationsdosen durchgenagt, und eine Spur aus Krümeln und zerrissenem Segeltuch führte in einen Spalt in der Wand, viel zu klein, als dass ihr jemand hätte folgen können. Irgendwo in der Dunkelheit hielt etwas Kleines und Gerissenes auf Kosten der Gruppe ein Festmahl." #loc:f9a5960f:6675a7ab
+ gate_dungeon_delve_8_a: "Es auf sich beruhen lassen und den Gürtel enger schnallen." #loc:a16e811e:1bda9e5f
+ gate_dungeon_delve_8_b: "Den Wachposten bestrafen, als Warnung für die anderen." #loc:deedca36:1ab979c1
+ gate_dungeon_delve_8_c: "Den Spalt verbreitern und zurückholen, was wir können." #loc:476dbedc:970f3f21
+ gate_dungeon_delve_9_t: "Steigendes Wasser" #loc:1dbeaa32:562ba73a
+ gate_dungeon_delve_9_desc: "Der Gang vor uns ist überflutet, und das Wasser steigt weiter. Wie soll die [concept_gate_dungeon_party] vorgehen?" #loc:ee144a8a:c3a46019
+ gate_dungeon_delve_9_f: "Das Wasser war schwarz und so kalt, dass die Zähne schmerzten. Es füllte den Gang bis zur Brust eines Mannes und stieg mit jeder Minute weiter, gespeist von irgendwo, wo es niemand sah. Auf der anderen Seite, vielleicht vierzig Schritte entfernt, stieg der Boden wieder aus dem Wasser. Vierzig Schritte sind nicht weit. Im Dunkeln und mit einem Rucksack auf dem Rücken sind sie es doch." #loc:c8ef18f8:a88aa323
+ gate_dungeon_delve_9_a: "Die Rucksäcke zusammenbinden und hindurchwaten." #loc:46e3923c:83a6e51c
+ gate_dungeon_delve_9_b: "Auf höherem Grund warten, bis das Wasser sinkt." #loc:ca56de0e:d8d4e8ab
+ gate_dungeon_delve_9_c: "Wir haben Schlimmeres durchquert. Unsere besten Schwimmer spannen ein Seil hinüber." #loc:4d8d9da7:c6f48ae5
+ gate_dungeon_delve_9_d: "Umkehren und einen anderen Weg nach unten suchen." #loc:ff28a730:30212a4c
+ gate_dungeon_delve_10_t: "Frische Spuren" #loc:a2950340:2052c013
+ gate_dungeon_delve_10_d: "Die [concept_gate_dungeon_party] hat die Spur einer anderen Gruppe gefunden, die vor Kurzem hier durchgekommen ist. Ihre Markierungen sind noch deutlich zu erkennen. Wie nutzen wir sie?" #loc:c94d6038:6f141c3f
+ gate_dungeon_delve_10_f: "Kreidepfeile an der Wand, eine abgebrannte Fackel in einer Halterung, ein ordentliches kleines Steinmännchen an jeder Abzweigung. Wer auch immer hier durchgekommen war, wusste, was er tat, und hatte sich die Mühe gemacht, den Weg hinter sich zu markieren. Es war das Freundlichste, was irgendjemand gesehen hatte, seit sich die Barriere hinter ihnen geschlossen hatte." #loc:5fbcc735:d9095dfb
+ gate_dungeon_delve_10_a: "Ihrer Spur folgen." #loc:a0a2d8eb:21a72002
+ gate_dungeon_delve_10_b: "Sie haben ein Vorratslager zurückgelassen. Bedienen wir uns." #loc:a0bfcc19:46fa6656
+ gate_dungeon_delve_10_c: "Das sind Gildenzeichen. Wir wissen genau, wohin sie führen." #loc:e9ff0240:6fb1cb87
+ gate_dungeon_delve_11_t: "Der Spiegelteich" #loc:b363c196:6770625d
+ gate_dungeon_delve_11_d: "Ein stiller, manadurchtränkter Teich spiegelt die [concept_gate_dungeon_party] – wenn auch nicht ganz so, wie sie ist. Was sollen wir damit tun?" #loc:316588c1:019b2cd4
+ gate_dungeon_delve_11_f: "Die Oberfläche kräuselte sich nicht, als ein Stein hineingeworfen wurde. Sie nahm den Stein einfach auf und zeigte die Gesichter der Männer, die um sie herumstanden: manche älter, andere vernarbt und einer mit einer Krone. Die Luft über dem Teich schmeckte nach Kupfer und Blitz. Jeder, der je eine Geschichte über einen Dungeon gehört hatte, wusste, dass man ihn in Ruhe lassen sollte. Niemand rührte sich, um zu gehen." #loc:d6a3591f:a88bf4f3
+ gate_dungeon_delve_11_a: "Daraus trinken und sehen, was er uns zeigt." #loc:19b7b1bb:c8df98fa
+ gate_dungeon_delve_11_b: "Ein paar Flaschen füllen. Das Mana könnte unsere Ausrüstung wiederherstellen." #loc:2cd7679f:697e9b6f
+ gate_dungeon_delve_11_c: "Unsere Veteranen kennen solche Teiche. Sie sollen uns sagen, was er bedeutet." #loc:6272ae87:ba0be289

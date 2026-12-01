@@ -1,75 +1,75 @@
 ﻿l_german:
- trigger_has_magic_gate: "Steuert eine [GetBuildingType('building_gate_alxa').GetName]" #deepl:2728419724
- trigger_has_magic_gate_not: "Steuert „#bold “ nicht „#!“ auf „[GetBuildingType('building_gate_alxa').GetName]“?" #deepl:2572303860
- trigger_has_magic_gate_third: "[COUNTRY.GetNameNoFlag] steuert eine [GetBuildingType('building_gate_alxa').GetName]" #deepl:3482540568
- trigger_has_magic_gate_third_not: "[COUNTRY.GetNameNoFlag] #bold , nicht #! steuert [GetBuildingType('building_gate_alxa').GetName]" #deepl:3722190554
+ trigger_has_magic_gate: "Kontrolliert ein [GetBuildingType('building_gate_alxa').GetName]" #loc:7f81c6a2:5fdd245e
+ trigger_has_magic_gate_not: "Kontrolliert #bold kein#! [GetBuildingType('building_gate_alxa').GetName]" #loc:a3e41221:ac15f3ef
+ trigger_has_magic_gate_third: "[COUNTRY.GetNameNoFlag] kontrolliert ein [GetBuildingType('building_gate_alxa').GetName]" #loc:6842030d:ebf314d3
+ trigger_has_magic_gate_third_not: "[COUNTRY.GetNameNoFlag] kontrolliert #bold kein#! [GetBuildingType('building_gate_alxa').GetName]" #loc:6fed69ed:a01b5428
 
- trigger_is_gate_planet_country: "Ist ein Land aus [concept_gate_planet]" #deepl:1127581163
- trigger_is_gate_planet_country_not: "Ist #bold  nicht #! ein Land aus [concept_gate_planet]" #deepl:2955442265
- trigger_is_gate_planet_country_third: "[COUNTRY.GetNameNoFlag] ist ein Land aus [concept_gate_planet]" #deepl:498334440
- trigger_is_gate_planet_country_third_not: "[COUNTRY.GetNameNoFlag] Ist #bold  nicht #! ein Land aus [concept_gate_planet]" #deepl:4077905385
+ trigger_is_gate_planet_country: "Ist ein Land von [concept_gate_planet]" #loc:cb87ca79:3b72e59a
+ trigger_is_gate_planet_country_not: "Ist #bold kein#! Land von [concept_gate_planet]" #loc:07ed935b:360adc7d
+ trigger_is_gate_planet_country_third: "[COUNTRY.GetNameNoFlag] ist ein Land von [concept_gate_planet]" #loc:2fc28e25:70f9b216
+ trigger_is_gate_planet_country_third_not: "[COUNTRY.GetNameNoFlag] ist #bold kein#! Land von [concept_gate_planet]" #loc:4744f2b8:0606915e
 
- trigger_gate_is_magic_country: "Hat [concept_gate_magic_knowledge]" #deepl:3565200313
- trigger_gate_is_magic_country_not: "Gibt es #bold  nicht unter #! unter [concept_gate_magic_knowledge]" #deepl:3625515335
- trigger_gate_is_magic_country_third: "[COUNTRY.GetNameNoFlag] [concept_gate_magic_knowledge]" #deepl:1515518016
- trigger_gate_is_magic_country_third_not: "[COUNTRY.GetNameNoFlag] Liegt es an #bold  oder #!, dass [concept_gate_magic_knowledge] nicht funktioniert?" #deepl:392760331
+ trigger_gate_is_magic_country: "Besitzt [concept_gate_magic_knowledge]" #loc:ec212bb8:b3d4dd04
+ trigger_gate_is_magic_country_not: "Besitzt #bold kein#! [concept_gate_magic_knowledge]" #loc:1530e37e:976d76f1
+ trigger_gate_is_magic_country_third: "[COUNTRY.GetNameNoFlag] besitzt [concept_gate_magic_knowledge]" #loc:69b69212:f85f8a88
+ trigger_gate_is_magic_country_third_not: "[COUNTRY.GetNameNoFlag] besitzt #bold kein#! [concept_gate_magic_knowledge]" #loc:2c73f9dd:d7c41712
 
- trigger_gate_has_magic_researcher: "Verfügt über eine [concept_gate_magic_researcher]" #deepl:4174480570
- trigger_gate_has_magic_researcher_not: "Hat #bold  nicht #! eine [concept_gate_magic_researcher]" #deepl:3127072738
- trigger_gate_has_magic_researcher_third: "[COUNTRY.GetNameNoFlag] hat eine [concept_gate_magic_researcher]" #deepl:1951031833
- trigger_gate_has_magic_researcher_third_not: "[COUNTRY.GetNameNoFlag] Hat #bold  nicht #! eine [concept_gate_magic_researcher]" #deepl:653512239
+ trigger_gate_has_magic_researcher: "Hat einen [concept_gate_magic_researcher]" #loc:105ee3a5:3a3a0889
+ trigger_gate_has_magic_researcher_not: "Hat #bold keinen#! [concept_gate_magic_researcher]" #loc:4b7cfc2f:211acec1
+ trigger_gate_has_magic_researcher_third: "[COUNTRY.GetNameNoFlag] hat einen [concept_gate_magic_researcher]" #loc:5bd5b429:5d857b1d
+ trigger_gate_has_magic_researcher_third_not: "[COUNTRY.GetNameNoFlag] hat #bold keinen#! [concept_gate_magic_researcher]" #loc:8142f8ac:57704b2b
 
- trigger_gate_has_active_magic_project: "Hat eine aktive [concept_gate_project]" #deepl:4219602973
- trigger_gate_has_active_magic_project_not: "Hat #bold  nicht #! eine aktive [concept_gate_project]" #deepl:3505193838
- trigger_gate_has_active_magic_project_third: "[COUNTRY.GetNameNoFlag] hat eine aktive [concept_gate_project]" #deepl:3559282227
- trigger_gate_has_active_magic_project_third_not: "[COUNTRY.GetNameNoFlag] Hat #bold  oder #! eine aktive [concept_gate_project]" #deepl:1517764777
+ trigger_gate_has_active_magic_project: "Hat ein aktives [concept_gate_project]" #loc:208f8b84:672a3631
+ trigger_gate_has_active_magic_project_not: "Hat #bold kein#! aktives [concept_gate_project]" #loc:289048df:58c01a81
+ trigger_gate_has_active_magic_project_third: "[COUNTRY.GetNameNoFlag] hat ein aktives [concept_gate_project]" #loc:c6da5158:2ca161bd
+ trigger_gate_has_active_magic_project_third_not: "[COUNTRY.GetNameNoFlag] hat #bold kein#! aktives [concept_gate_project]" #loc:50d867cc:68cc57a2
 
- trigger_gate_expedition_budget: "#default_text Hat eine [concept_gate_expedition_budget] von [SCOPE.GetValue('budget_cost')|0v] oder mehr.#!" #deepl:2216446202
- trigger_gate_expedition_has_covered: "#default_text Hat einen unerforschten Teil der [concept_gate_expedition] Karte.#!" #deepl:663241663
- trigger_gate_expedition_has_no_activity: "#default_text Wir führen derzeit noch kein [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] durch.#!" #deepl:360759734
+ trigger_gate_expedition_budget: "#default_text Hat einen [concept_gate_expedition_budget] von [SCOPE.GetValue('budget_cost')|0v] oder mehr.#!" #loc:02a4b376:22e1ea79
+ trigger_gate_expedition_has_covered: "#default_text Hat einen unerkundeten Teil der [concept_gate_expedition]-Karte.#!" #loc:0f08dfe2:902c3d9b
+ trigger_gate_expedition_has_no_activity: "#default_text Wir führen nicht bereits eine [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] durch.#!" #loc:4e1f3803:532882b0
 
- trigger_gate_requirement_low_mana_density: "Um diese [concept_building] einzurichten, muss ein Bundesstaat über eine [concept_gate_mana_density] mit der Adresse [TopScope.ScriptValue('gate_low_mana_density_threshhold')] verfügen." #deepl:2132890702
- trigger_gate_requirement_medium_mana_density: "Um diese [concept_building] zu erstellen, muss ein Bundesstaat über eine [concept_gate_mana_density] von mindestens [TopScope.ScriptValue('gate_medium_mana_density_threshhold')] verfügen." #deepl:2646883508
- trigger_gate_requirement_max_mana_density: "Um diese [concept_building] zu erstellen, muss ein Bundesstaat über eine [concept_gate_mana_density] mit mindestens [TopScope.ScriptValue('gate_maximum_mana_density')] verfügen." #deepl:3902263656
+ trigger_gate_requirement_low_mana_density: "Um dieses [concept_building] zu bauen, muss ein Staat eine [concept_gate_mana_density] von mindestens [TopScope.ScriptValue('gate_low_mana_density_threshhold')] haben." #loc:e19e01a4:7e98eee5
+ trigger_gate_requirement_medium_mana_density: "Um dieses [concept_building] zu bauen, muss ein Staat eine [concept_gate_mana_density] von mindestens [TopScope.ScriptValue('gate_medium_mana_density_threshhold')] haben." #loc:f24b2d6c:bd28450c
+ trigger_gate_requirement_max_mana_density: "Um dieses [concept_building] zu bauen, muss ein Staat eine [concept_gate_mana_density] von mindestens [TopScope.ScriptValue('gate_maximum_mana_density')] haben." #loc:46987832:ffd6db47
 
- trigger_gate_ethic_has_all: "Es wurden alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] ausgewählt." #deepl:1330937301
- trigger_gate_ethic_has_all_not: "Es wurden nicht alle möglichen Optionen ausgewählt: [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]" #deepl:2343287031
- trigger_gate_ethic_has_all_third: "[COUNTRY.GetNameNoFlag] hat alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] ausgewählt" #deepl:1609356044
- trigger_gate_ethic_has_all_third_not: "[COUNTRY.GetNameNoFlag] hat nicht alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] ausgewählt" #deepl:3370599694
+ trigger_gate_ethic_has_all: "Hat alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] gewählt" #loc:97f36277:ed8d096f
+ trigger_gate_ethic_has_all_not: "Hat nicht alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] gewählt" #loc:e3cd052c:9414fc65
+ trigger_gate_ethic_has_all_third: "[COUNTRY.GetNameNoFlag] hat alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] gewählt" #loc:52207b09:bf3ce7b6
+ trigger_gate_ethic_has_all_third_not: "[COUNTRY.GetNameNoFlag] hat nicht alle möglichen [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] gewählt" #loc:39786ac5:fc371b1d
 
- trigger_gate_is_arcane_council_leader: "Leitet den Arkanen Rat [concept_com_international_organization]" #deepl:684660458
- trigger_gate_is_arcane_council_leader_not: "Leitet nicht #bold  #! den Arkanen Rat [concept_com_international_organization]" #deepl:2885476714
- trigger_gate_is_arcane_council_leader_third: "[COUNTRY.GetNameNoFlag] leitet den Arkanen Rat [concept_com_international_organization]" #deepl:3627784794
- trigger_gate_is_arcane_council_leader_third_not: "[COUNTRY.GetNameNoFlag] Leitet nicht #bold  #! den Arkanen Rat [concept_com_international_organization]" #deepl:4073069933
+ trigger_gate_is_arcane_council_leader: "Führt die [concept_com_international_organization] Arkaner Rat an" #loc:7cd7abbc:115577cc
+ trigger_gate_is_arcane_council_leader_not: "Führt die [concept_com_international_organization] Arkaner Rat #bold nicht#! an" #loc:d4bed1e5:036e6272
+ trigger_gate_is_arcane_council_leader_third: "[COUNTRY.GetNameNoFlag] führt die [concept_com_international_organization] Arkaner Rat an" #loc:ef6a7a11:b9a11548
+ trigger_gate_is_arcane_council_leader_third_not: "[COUNTRY.GetNameNoFlag] führt die [concept_com_international_organization] Arkaner Rat #bold nicht#! an" #loc:d92bfe5a:fb2be3f8
 
- trigger_gate_is_arcane_council_member: "Ist Mitglied des Arkanen Rates [concept_com_international_organization]" #deepl:1911391672
- trigger_gate_is_arcane_council_member_not: "Ist #bold  nicht #! ein Mitglied des Arkanen Rates [concept_com_international_organization]" #deepl:1651142944
- trigger_gate_is_arcane_council_member_third: "[COUNTRY.GetNameNoFlag] ist Mitglied des Arkanen Rates [concept_com_international_organization]" #deepl:1165631019
- trigger_gate_is_arcane_council_member_third_not: "[COUNTRY.GetNameNoFlag] Ist #bold  (nicht #!) Mitglied des Arkanen Rates? [concept_com_international_organization]" #deepl:359315930
+ trigger_gate_is_arcane_council_member: "Ist Mitglied der [concept_com_international_organization] Arkaner Rat" #loc:19eba74d:38d61f2c
+ trigger_gate_is_arcane_council_member_not: "Ist #bold kein#! Mitglied der [concept_com_international_organization] Arkaner Rat" #loc:1fc4e620:9d3bd364
+ trigger_gate_is_arcane_council_member_third: "[COUNTRY.GetNameNoFlag] ist Mitglied der [concept_com_international_organization] Arkaner Rat" #loc:1ce7fef9:33f193f8
+ trigger_gate_is_arcane_council_member_third_not: "[COUNTRY.GetNameNoFlag] ist #bold kein#! Mitglied der [concept_com_international_organization] Arkaner Rat" #loc:3b74c2db:c6e8e856
 
- trigger_gate_recently_joined_arcane_council: "Ist kürzlich dem Arkanen Rat beigetreten [concept_com_international_organization]" #deepl:3170588523
- trigger_gate_recently_joined_arcane_council_not: "Ist #bold  nicht #! vor Kurzem dem Arcane Council beigetreten [concept_com_international_organization]" #deepl:2576317359
- trigger_gate_recently_joined_arcane_council_third: "[COUNTRY.GetNameNoFlag] ist kürzlich dem Arcane Council beigetreten [concept_com_international_organization]" #deepl:682054670
- trigger_gate_recently_joined_arcane_council_third_not: "[COUNTRY.GetNameNoFlag] #bold , nicht #!, ist kürzlich dem Arcane Council beigetreten [concept_com_international_organization]" #deepl:1575520797
+ trigger_gate_recently_joined_arcane_council: "Ist kürzlich der [concept_com_international_organization] Arkaner Rat beigetreten" #loc:0558c44c:150a93aa
+ trigger_gate_recently_joined_arcane_council_not: "Ist #bold nicht#! kürzlich der [concept_com_international_organization] Arkaner Rat beigetreten" #loc:6358ca7f:6b92088e
+ trigger_gate_recently_joined_arcane_council_third: "[COUNTRY.GetNameNoFlag] ist kürzlich der [concept_com_international_organization] Arkaner Rat beigetreten" #loc:22772791:4ed9a898
+ trigger_gate_recently_joined_arcane_council_third_not: "[COUNTRY.GetNameNoFlag] ist #bold nicht#! kürzlich der [concept_com_international_organization] Arkaner Rat beigetreten" #loc:475a8cec:b1276767
 
- trigger_gate_arcane_council_recently_changed_military_regulations: "Hat kürzlich im Arkanen Rat Vorschriften eingeführt [concept_com_international_organization]" #deepl:3484248743
- trigger_gate_arcane_council_recently_changed_military_regulations_not: "Hat #bold  nicht #! kürzlich im Arkanen Rat Vorschriften eingeführt [concept_com_international_organization]" #deepl:3684220206
- trigger_gate_arcane_council_recently_changed_military_regulations_third: "[COUNTRY.GetNameNoFlag] hat kürzlich im Arkanen Rat Vorschriften erlassen [concept_com_international_organization]" #deepl:3170767611
- trigger_gate_arcane_council_recently_changed_military_regulations_third_not: "[COUNTRY.GetNameNoFlag] Hat #bold  (nicht #!) kürzlich im Arkanen Rat Vorschriften eingeführt? [concept_com_international_organization]" #deepl:1947453675
+ trigger_gate_arcane_council_recently_changed_military_regulations: "Hat kürzlich Regeln in der [concept_com_international_organization] Arkaner Rat eingeführt" #loc:d4052135:f3b448bf
+ trigger_gate_arcane_council_recently_changed_military_regulations_not: "Hat #bold nicht#! kürzlich Regeln in der [concept_com_international_organization] Arkaner Rat eingeführt" #loc:31681c68:d5177bd5
+ trigger_gate_arcane_council_recently_changed_military_regulations_third: "[COUNTRY.GetNameNoFlag] hat kürzlich Regeln in der [concept_com_international_organization] Arkaner Rat eingeführt" #loc:86b4cfec:9a968807
+ trigger_gate_arcane_council_recently_changed_military_regulations_third_not: "[COUNTRY.GetNameNoFlag] hat #bold nicht#! kürzlich Regeln in der [concept_com_international_organization] Arkaner Rat eingeführt" #loc:b8ae1243:0c9f97d3
 
- trigger_has_finished_monster_congress: "Hat seine „#yellow “ veröffentlicht #tooltip: [GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$ #! #!" #deepl:2950009714
- trigger_has_finished_monster_congress_not: "Hatten #bold  und #! ihren #yellow  #tooltip: [GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$ #! #! noch nicht?" #deepl:2159240394
- trigger_has_finished_monster_congress_third: "[COUNTRY.GetNameNoFlag] hat seine „#yellow “ veröffentlicht #tooltip: [GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$ #! #!" #deepl:3095940376
- trigger_has_finished_monster_congress_third_not: "[COUNTRY.GetNameNoFlag] Hatten #bold  und #! ihren #yellow  #tooltip: [GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$ #! #! noch nicht?" #deepl:1240828539
+ trigger_has_finished_monster_congress: "Hat den #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! abgehalten" #loc:74a40dec:f7535cdc
+ trigger_has_finished_monster_congress_not: "Hat den #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! #bold noch nicht#! abgehalten" #loc:b966f07a:27bcd760
+ trigger_has_finished_monster_congress_third: "[COUNTRY.GetNameNoFlag] hat den #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! abgehalten" #loc:f7f8ec01:3cdc65b3
+ trigger_has_finished_monster_congress_third_not: "[COUNTRY.GetNameNoFlag] hat den #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! #bold noch nicht#! abgehalten" #loc:9d1bb983:d01fefd9
 
- trigger_gate_dungeon_has_cohesion: "[concept_gate_dungeon_party] hat einen [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')] von mindestens [SCOPE.GetValue('temp_cohesion')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|b1])" #deepl:2828517866
- trigger_gate_dungeon_has_condition: "[concept_gate_dungeon_party] hat eine [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] von mindestens [SCOPE.GetValue('temp_condition')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|b1])" #deepl:1939407723
- trigger_gate_dungeon_has_renown: "[concept_gate_dungeon_party] verfügt über einen [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')] von mindestens [SCOPE.GetValue('temp_renown')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|b1])" #deepl:2632016912
+ trigger_gate_dungeon_has_cohesion: "[concept_gate_dungeon_party] hat einen [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')] von mindestens [SCOPE.GetValue('temp_cohesion')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|b1])" #loc:6514f0e0:222033e0
+ trigger_gate_dungeon_has_condition: "[concept_gate_dungeon_party] hat einen [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] von mindestens [SCOPE.GetValue('temp_condition')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|b1])" #loc:8e808863:16e44b05
+ trigger_gate_dungeon_has_renown: "[concept_gate_dungeon_party] hat einen [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')] von mindestens [SCOPE.GetValue('temp_renown')|v1] (derzeit [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|b1])" #loc:f61ef955:7cd6337f
 
- trigger_gate_project_has_any_selector_open: "Alle „[concept_gate_project]“-Selektoren sind offen" #deepl:3160324065
- trigger_gate_project_has_any_selector_open_not: "Es sind keine „[concept_gate_project]“-Selektoren geöffnet" #deepl:2867891
+ trigger_gate_project_has_any_selector_open: "Eine Auswahl für [concept_gate_project] ist geöffnet" #loc:4ea0ff0c:e0bf509d
+ trigger_gate_project_has_any_selector_open_not: "Keine Auswahl für [concept_gate_project] ist geöffnet" #loc:e9f0fe2a:b02b6b5d
 
- trigger_gate_is_not_magic_researcher: "Ist das nicht schon unser „[concept_gate_magic_researcher]“?" #deepl:2797499724
+ trigger_gate_is_not_magic_researcher: "Ist nicht bereits unser [concept_gate_magic_researcher]" #loc:a0b9b878:a644287e
 
- trigger_has_gate_max_mana_density: "[STATE_REGION.GetName] hat die maximale Anzahl von [concept_gate_mana_density] unter [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0] erreicht" #deepl:3472218671
- trigger_has_gate_max_mana_density_not: "[STATE_REGION.GetName] Hat #bold  (nicht #!) die maximale Anzahl [concept_gate_mana_density] von [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0] erreicht?" #deepl:1399762633
+ trigger_has_gate_max_mana_density: "[STATE_REGION.GetName] hat die maximale [concept_gate_mana_density] von [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0] erreicht" #loc:a88669d0:c703eb1f
+ trigger_has_gate_max_mana_density_not: "[STATE_REGION.GetName] hat die maximale [concept_gate_mana_density] von [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0] #bold nicht#! erreicht" #loc:f774173d:86e3ccf7

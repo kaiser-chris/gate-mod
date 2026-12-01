@@ -1,0 +1,42 @@
+﻿l_german:
+ gg_designer_fortress_title: "Festungsdesigner" #loc:64cda7e6:9e72055e
+ gg_designer_fortress_sub_title: "Eine [concept_gate_flying_fortress] für unseren [concept_power_bloc] entwerfen" #loc:3ef5ca2f:8084d7f6
+ gg_designer_fortress_info: "[Concept('concept_gate_flying_fortress', '$concept_gate_flying_fortresses|q$')] sind in einem [concept_state] stationiert und gewähren dem Staat selbst sowie den [Concept('concept_unit', '$concept_units|q$')], die in dem Staat kämpfen, Boni." #loc:f0ff1f36:d8645515
+ gg_designer_button_finish: "Festung fertigstellen" #loc:e136d86f:30353895
+ gg_designer_button_cancel: "Abbrechen" #loc:51bac044:6be8bcdf
+ gg_designer_button_reset: "[Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')] zurücksetzen" #loc:89969ee4:1d308055
+ gg_designer_button_reset_confirm_title: "[Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')] zurücksetzen" #loc:89969ee4:1d308055
+ gg_designer_button_reset_confirm_text: "Sollen die ausgewählten [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')] wirklich zurückgesetzt werden?" #loc:bb996c2c:76324155
+ gg_designer_element_tooltip: "#header [Scope.Var('name').GetFlagName]#!\n[Scope.Var('desc').GetFlagName]"
+ gg_designer_modifier_tooltip: "#header [ModifierEntry.GetName]#!\n[ModifierEntry.GetDesc]"
+ gg_designer_modules_info: "Belegte [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_module_simple|q$')]-Plätze: [Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_selected_modules')|0v]/[Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_available_modules')|0v]" #loc:b8ee9043:b674867c
+ gg_designer_modules_info_tooltip: "#header Belegte [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots_simple|q$')]#!\n[GetScriptedGui('gg_designer_used_modules').ExecuteTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:33f9150c:525f2415
+ gg_designer_modules_base: "$gate_designer_base_name$"
+ gg_designer_modules_dynamic: "[THIS.Var('name').GetFlagName]"
+ decision_gate_create_flying_fortress: "$concept_gate_flying_fortress$ erschaffen" #loc:56918cd7:d2fe4947
+ decision_gate_create_flying_fortress_desc: "Eine neue [concept_gate_flying_fortress] für unseren [concept_power_bloc] erschaffen." #loc:95715a63:a509d49c
+ decision_gate_edit_flying_fortress: "$concept_gate_flying_fortress$ verändern" #loc:0920fae3:147134be
+ decision_gate_edit_flying_fortress_desc: "Die [concept_gate_flying_fortress] unseres [concept_power_bloc]s verändern." #loc:b5840abc:b0ade25c
+
+# Fortress Designer - Elements
+ gate_flying_fortess_debug: "Debug-Module" #loc:677bec8c:c81b510e
+ gate_designer_fortress_base: "base" #loc:c0b4fe61:c0b4fe61
+ gate_designer_fortress_base_name: "Kern" #loc:cbbf2a71:944e5ec0
+ gate_designer_fortress_base_desc: "Das grundlegende, unveränderte Element." #loc:485ea4a9:ca779dbb
+ gate_designer_fortress_base_modifier: "gate_flying_fortress_core" #loc:701dde07:701dde07
+ gate_flying_fortress_core: "[concept_gate_flying_fortress]: Kern" #loc:a8110ac5:f7e07e74
+ gate_designer_fortress_armored: "armored" #loc:f180e6d1:f180e6d1
+ gate_designer_fortress_armored_name: "Panzerplatten" #loc:48d311dd:9c68cef0
+ gate_designer_fortress_armored_desc: "Ermöglicht es der Festung, mehr Schaden einzustecken, bevor sie ausgeschaltet wird." #loc:561b6b18:8cc8e1e3
+ gate_designer_fortress_armored_modifier: "gate_flying_fortress_armored" #loc:26492d69:26492d69
+ gate_flying_fortress_armored: "[concept_gate_flying_fortress]: $gate_designer_fortress_armored_name$"
+ gate_designer_fortress_cannons: "cannons" #loc:6898f657:6898f657
+ gate_designer_fortress_cannons_name: "Kanonen" #loc:a725cfcb:ad4639ec
+ gate_designer_fortress_cannons_desc: "Ermöglicht es der Festung, selbst Schaden zu verursachen." #loc:97228dd3:4b0bbd93
+ gate_designer_fortress_cannons_modifier: "gate_flying_fortress_cannons" #loc:bf513def:bf513def
+ gate_flying_fortress_cannons: "[concept_gate_flying_fortress]: $gate_designer_fortress_cannons_name$"
+ gate_designer_fortress_weather: "weather" #loc:4cd0d36e:4cd0d36e
+ gate_designer_fortress_weather_name: "Wetterlenkung" #loc:8cc994d8:263c2319
+ gate_designer_fortress_weather_desc: "Diese Lenkung reguliert das Wetter in dem [concept_state], in dem die Festung stationiert ist." #loc:317649df:d5eb5e45
+ gate_designer_fortress_weather_modifier: "gate_flying_fortress_weather" #loc:9b1918d6:9b1918d6
+ gate_flying_fortress_weather: "[concept_gate_flying_fortress]: $gate_designer_fortress_weather_name$"

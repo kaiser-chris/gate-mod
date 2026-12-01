@@ -1,60 +1,62 @@
 ﻿l_german:
 # Placeholders
- gate_create_bug_report: "ERSTELLEN SIE EINEN FEHLERBERICHT, WENN SIE DIES SEHEN" #deepl:581024195
- orphan_fix.1: "$gate_create_bug_report$" #deepl:33573425
- idle: "$gate_create_bug_report$" #deepl:33573425
- commander_vs_left: "$gate_create_bug_report$" #deepl:33573425
- commander_vs_right: "$gate_create_bug_report$" #deepl:33573425
+ gate_create_bug_report: "ERSTELLE EINEN FEHLERBERICHT, WENN DU DAS SIEHST" #loc:31beb797:a6e8b26e
+ orphan_fix.1: "$gate_create_bug_report$" #loc:ad59286b:ad59286b
+ idle: "$gate_create_bug_report$" #loc:ad59286b:ad59286b
+ commander_vs_left: "$gate_create_bug_report$" #loc:ad59286b:ad59286b
+ commander_vs_right: "$gate_create_bug_report$" #loc:ad59286b:ad59286b
 # Debug Decisions
- debug_decision_gate_mana_saturation_decision: "DEBUG: Vollständiger Text unter $je_gate_mana_saturation$" #deepl:1638206971
- debug_decision_gate_mana_saturation_decision_desc: "Vollständiger Eintrag im „$je_gate_mana_saturation$“-Tagebuch." #deepl:1679800254
- debug_decision_gate_complete_sg_magic_knowledge: "DEBUG: Vollständig $je_obj_gate_magic_knowledge$" #deepl:355723446
- debug_decision_gate_complete_sg_magic_knowledge_desc: "Vollständige $je_obj_gate_magic_knowledge$ Zielsetzung." #deepl:488042211
- debug_decision_gate_complete_sg_magic_academy: "DEBUG: Vollständig $je_obj_gate_magic_academy$" #deepl:1392035428
- debug_decision_gate_complete_sg_magic_academy_desc: "Vollständige $je_obj_gate_magic_academy$ Zielsetzung." #deepl:1473481461
- debug_decision_gate_dragon_greenland_decision: "DEBUG: Auslöser Grönlanddrache" #deepl:2810204955
- debug_decision_gate_dragon_greenland_decision_desc: "Auslöser $gate_dragon.t$ Ereignis in Grönland." #deepl:317552081
- debug_decision_gate_dragon_california_decision: "DEBUG: Auslöser California Dragon" #deepl:2629053244
- debug_decision_gate_dragon_california_decision_desc: "Auslöser $gate_dragon.t$ Ereignis in Kalifornien." #deepl:203162433
- debug_decision_gate_dragon_kolyma_decision: "DEBUG: Auslöser Sibirischer Drache" #deepl:1033829079
- debug_decision_gate_dragon_kolyma_decision_desc: "Auslöser $gate_dragon.t$ Ereignis in Sibirien." #deepl:332934845
- debug_decision_gate_dragon_himalaya_decision: "DEBUG: Auslöser Himalaya-Drache" #deepl:916027558
- debug_decision_gate_dragon_himalaya_decision_desc: "Auslöser $gate_dragon.t$ Ereignis im Himalaya." #deepl:3267910223
- debug_decision_gate_magic_growing_decision: "DEBUG: Auslöser $gate_mana_saturation.3.t$" #deepl:3102526913
- debug_decision_gate_magic_growing_decision_desc: "Auslöser $gate_mana_saturation.3.t$ Ereignis." #deepl:1414771556
- debug_decision_gate_monster_horde_decision: "DEBUG: Auslöser $gate_gate_monster_attack.1.t$" #deepl:4049363566
- debug_decision_gate_monster_horde_decision_desc: "Auslöser $gate_gate_monster_attack.1.t$ Ereignis." #deepl:2577002312
- debug_decision_gate_monster_attack_decision: "DEBUG: Trigger „$gate_monster_attack$“" #deepl:895631360
- debug_decision_gate_monster_attack_decision_desc: "Auslöser$gate_monster_attack$-Erntebedingungen in unserer Hauptstadt." #deepl:882327363
- debug_decision_gate_toggle_busy_researcher_decision: "DEBUG: Arkanist umschalten Beschäftigt" #deepl:767390061
- debug_decision_gate_toggle_busy_researcher_decision_desc: "Das macht unsere Länder [concept_gate_magic_researcher] – ob viel los ist oder nicht." #deepl:4154228807
- debug_decision_gate_trigger_ethics_decision: "DEBUG: Magische Ethik wählen" #deepl:2317249057
- debug_decision_gate_trigger_ethics_decision_desc: "Wählen Sie ein neues magisches Ethos" #deepl:2845178760
- debug_decision_gate_increase_magical_innovation_decision: "DEBUG: Magische Innovation hinzufügen" #deepl:3281996766
- debug_decision_gate_increase_magical_innovation_decision_desc: "Fügt „#v “, „10000“, „#!“ und „[concept_gate_magic_innovation]“ hinzu, wobei das Banklimit ignoriert wird." #deepl:533578562
- debug_decision_gate_accept_vampires: "DEBUG: Vampire akzeptieren" #deepl:198253640
- debug_decision_gate_accept_vampires_desc: "Startet die Bewegung [concept_gate_vampirism]." #deepl:2374500357
- debug_decision_gate_enact_vampire_monarchy: "DEBUG: Ewige Monarchie einführen" #deepl:639900410
- debug_decision_gate_enact_vampire_monarchy_desc: "Nehmen Sie [concept_gate_vampirism] an." #deepl:1394733100
- debug_decision_gate_reset_reytu: "DEBUG: Reytu-Expedition zurücksetzen" #deepl:3409579785
- debug_decision_gate_reset_reytu_desc: "Laden Sie die Konfiguration von Reytu Expedition neu." #deepl:2907062808
- debug_decision_gate_start_reytu: "DEBUG: Reytu-Expedition starten" #deepl:736139186
- debug_decision_gate_start_reytu_desc: "Starten Sie direkt die Reytu-Expedition." #deepl:2271213561
- debug_decision_gate_join_mage_council: "DEBUG: Melde dich bei „$io_gate_arcane_council$“ an" #deepl:3074797784
- debug_decision_gate_join_mage_council_desc: "Gründe diese Organisation und trete ihr bei." #deepl:3320028284
+ debug_decision_gate_mana_saturation_decision: "DEBUG: $je_gate_mana_saturation$ abschließen" #loc:52f7d099:5cdcc683
+ debug_decision_gate_mana_saturation_decision_desc: "Journaleintrag $je_gate_mana_saturation$ abschließen." #loc:710dcc45:c5adf290
+ debug_decision_gate_complete_sg_magic_knowledge: "DEBUG: $je_obj_gate_magic_knowledge$ abschließen" #loc:6857f0f3:34fb0d72
+ debug_decision_gate_complete_sg_magic_knowledge_desc: "Ziel $je_obj_gate_magic_knowledge$ abschließen." #loc:e85e3990:542404fc
+ debug_decision_gate_complete_sg_magic_academy: "DEBUG: $je_obj_gate_magic_academy$ abschließen" #loc:cddeeb3f:b5d86751
+ debug_decision_gate_complete_sg_magic_academy_desc: "Ziel $je_obj_gate_magic_academy$ abschließen." #loc:cf6a78f0:b1b87c79
+ debug_decision_gate_dragon_greenland_decision: "DEBUG: Grönland-Drachen auslösen" #loc:f5c720e4:981e88c2
+ debug_decision_gate_dragon_greenland_decision_desc: "Ereignis $gate_dragon.t$ in Grönland auslösen." #loc:1b0b30ff:47c6132c
+ debug_decision_gate_dragon_california_decision: "DEBUG: Kalifornien-Drachen auslösen" #loc:89f2b130:2a82af6d
+ debug_decision_gate_dragon_california_decision_desc: "Ereignis $gate_dragon.t$ in Kalifornien auslösen." #loc:4983fd80:93efffc6
+ debug_decision_gate_dragon_kolyma_decision: "DEBUG: Sibirien-Drachen auslösen" #loc:4259809e:48a92f9c
+ debug_decision_gate_dragon_kolyma_decision_desc: "Ereignis $gate_dragon.t$ in Sibirien auslösen." #loc:1a3c9284:baf61dd4
+ debug_decision_gate_dragon_himalaya_decision: "DEBUG: Himalaja-Drachen auslösen" #loc:a84aefa8:de9e2517
+ debug_decision_gate_dragon_himalaya_decision_desc: "Ereignis $gate_dragon.t$ im Himalaja auslösen." #loc:546e4f14:026040c3
+ debug_decision_gate_magic_growing_decision: "DEBUG: $gate_mana_saturation.3.t$ auslösen" #loc:aec761be:6364287d
+ debug_decision_gate_magic_growing_decision_desc: "Ereignis $gate_mana_saturation.3.t$ auslösen." #loc:bf0b019f:5b2f3a3b
+ debug_decision_gate_monster_horde_decision: "DEBUG: $gate_monster_attack.1.t$ auslösen" #loc:5870fe68:a32566dc
+ debug_decision_gate_monster_horde_decision_desc: "Ereignis $gate_monster_attack.1.t$ auslösen." #loc:208f8020:1c882711
+ debug_decision_gate_monster_attack_decision: "DEBUG: $gate_monster_attack$ auslösen" #loc:dacbd155:ab0968fb
+ debug_decision_gate_monster_attack_decision_desc: "Erntebedingung $gate_monster_attack$ in unserer Hauptstadt auslösen." #loc:6ae87ee0:ca42858a
+ debug_decision_gate_toggle_busy_researcher_decision: "DEBUG: Arkanist beschäftigt umschalten" #loc:1a5a17de:568f04df
+ debug_decision_gate_toggle_busy_researcher_decision_desc: "Schaltet um, ob der [concept_gate_magic_researcher] unseres Landes beschäftigt ist." #loc:34448015:31f795a0
+ debug_decision_gate_trigger_ethics_decision: "DEBUG: Arkane Domäne wählen" #loc:73c2347b:1c324062
+ debug_decision_gate_trigger_ethics_decision_desc: "Eine neue Arkane Domäne wählen" #loc:a3936781:d32dcdaf
+ debug_decision_gate_increase_magical_innovation_decision: "DEBUG: Magieinnovation hinzufügen" #loc:b134eec8:227265ff
+ debug_decision_gate_increase_magical_innovation_decision_desc: "Fügt #v 10000#! [concept_gate_magic_innovation] hinzu und ignoriert dabei die Speichergrenze." #loc:4e330ddd:decf6c72
+ debug_decision_gate_accept_vampires: "DEBUG: Vampire akzeptieren" #loc:af589a83:69055f3c
+ debug_decision_gate_accept_vampires_desc: "Startet die Bewegung für [concept_gate_vampirism]." #loc:0a0a082a:f61ab64a
+ debug_decision_gate_enact_vampire_monarchy: "DEBUG: Ewige Monarchie beschließen" #loc:7b9688f2:fffbc319
+ debug_decision_gate_enact_vampire_monarchy_desc: "[concept_gate_vampirism] annehmen." #loc:bc2960b0:a2a98d7a
+ debug_decision_gate_reset_reytu: "DEBUG: Reytu-Expedition zurücksetzen" #loc:8bd6adea:30676339
+ debug_decision_gate_reset_reytu_desc: "Die Konfiguration der Reytu-Expedition neu laden." #loc:c11c9e71:bfb69f7e
+ debug_decision_gate_start_reytu: "DEBUG: Reytu-Expedition starten" #loc:3bb435b0:9c24f375
+ debug_decision_gate_start_reytu_desc: "Die Reytu-Expedition direkt starten." #loc:1fc91fd9:485f6e77
+ debug_decision_gate_join_mage_council: "DEBUG: $io_gate_arcane_council$ beitreten" #loc:829c8954:bbcdf643
+ debug_decision_gate_join_mage_council_desc: "Diese Organisation gründen und ihr beitreten." #loc:77d1ad92:edeff030
+ debug_decision_gate_open_fortress_designer: "DEBUG: Designer für Fliegende Festungen öffnen" #loc:aea8fc72:46c4ddf4
+ debug_decision_gate_open_fortress_designer_desc: "Das Designerfenster für Fliegende Festungen öffnen." #loc:0c79813b:265efa97
 # Debug Alerts
- alert_alert_gate_debug_base_panel_name: "Base Panel" #TODO: Write alert_gate_space_alert_name
- alert_alert_gate_debug_base_panel_desc: "TODO" #TODO: Write alert_gate_space_alert_desc
- alert_alert_gate_debug_base_panel_hint: "TODO" #TODO: Write alert_gate_space_alert_hint
- alert_alert_gate_debug_base_panel_action: "$gg_panel_base_action$" #deepl:3768099815
- alert_gate_debug_base_panel_setting_name: "Space has Action" #TODO: Write gate_space_alert_setting_name
- alert_expedition_alert_name: "Expedition" #TODO: Write alert_expedition_alert_name
- alert_expedition_alert_desc: "TODO" #TODO: Write alert_expedition_alert_desc
- alert_expedition_alert_hint: "TODO" #TODO: Write alert_expedition_alert_hint
- alert_expedition_alert_action: "$gg_panel_expedition_action$" #deepl:4261063976
- expedition_alert_setting_name: "Expedition has Action" #TODO: Write expedition_alert_setting_name
- alert_gate_space_alert_name: "Space" #TODO: Write alert_gate_space_alert_name
- alert_gate_space_alert_desc: "TODO" #TODO: Write alert_gate_space_alert_desc
- alert_gate_space_alert_hint: "TODO" #TODO: Write alert_gate_space_alert_hint
- alert_gate_space_alert_action: "$gg_panel_space_action$" #deepl:2975879105
- gate_space_alert_setting_name: "Der Weltraum hat Action" #deepl:747096029
+ alert_alert_gate_debug_base_panel_name: "Basistafel" #loc:6b6ed11d:1c86194c #TODO: Write alert_gate_space_alert_name
+ alert_alert_gate_debug_base_panel_desc: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_gate_space_alert_desc
+ alert_alert_gate_debug_base_panel_hint: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_gate_space_alert_hint
+ alert_alert_gate_debug_base_panel_action: "$gg_panel_base_action$"
+ alert_gate_debug_base_panel_setting_name: "Weltraum hat eine Aktion" #loc:0a18f7e4:d85080f6 #TODO: Write gate_space_alert_setting_name
+ alert_expedition_alert_name: "Expedition" #loc:49cf93ae:49cf93ae #TODO: Write alert_expedition_alert_name
+ alert_expedition_alert_desc: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_expedition_alert_desc
+ alert_expedition_alert_hint: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_expedition_alert_hint
+ alert_expedition_alert_action: "$gg_panel_expedition_action$"
+ expedition_alert_setting_name: "Expedition hat eine Aktion" #loc:a0c8df4b:d5b7f383 #TODO: Write expedition_alert_setting_name
+ alert_gate_space_alert_name: "Weltraum" #loc:e8b3ee3e:7943968c #TODO: Write alert_gate_space_alert_name
+ alert_gate_space_alert_desc: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_gate_space_alert_desc
+ alert_gate_space_alert_hint: "TODO" #loc:6c9b5b14:6c9b5b14 #TODO: Write alert_gate_space_alert_hint
+ alert_gate_space_alert_action: "$gg_panel_space_action$"
+ gate_space_alert_setting_name: "Weltraum hat eine Aktion" #loc:0a18f7e4:d85080f6 #TODO: Write gate_space_alert_setting_name

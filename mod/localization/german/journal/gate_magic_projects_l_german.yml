@@ -1,77 +1,170 @@
 ﻿l_german:
 # Shared
- gate_project_button_stop: "Projekt stoppen" #deepl:2081085240
- gate_project_button_stop_desc: "Beendet diese [concept_gate_project] und lasst unsere [concept_gate_magic_researcher] eine neue starten." #deepl:2180833960
- gate_project_button_pause: "Pause Projekt" #deepl:2307779866
- gate_project_button_pause_desc: "Unterbrechen Sie diese [concept_gate_project] und ihre laufenden Kosten für eine gewisse Zeit." #deepl:3859155914
- gate_project_button_continue: "Projekt fortsetzen" #deepl:2263740318
- gate_project_button_continue_desc: "Setzen Sie diese [concept_gate_project] fort." #deepl:973786552
- modifier_gate_project_cost: "[concept_gate_project] Kosten" #deepl:3133146564
- modifier_gate_project_infrastructure_cost: "Projekt Baukosten" #deepl:1189034740
- gate_project_goal: "Die Website [concept_gate_project] hat ihr Ziel erreicht." #deepl:4264757170
+ gate_project_button_stop: "Projekt beenden" #loc:2a90a790:d6752524
+ gate_project_button_stop_desc: "Dieses [concept_gate_project] beenden, damit unser [concept_gate_magic_researcher] ein neues beginnen kann." #loc:be696eb8:e7cd363a
+ gate_project_button_pause: "Projekt pausieren" #loc:b5e2010f:7af355f5
+ gate_project_button_pause_desc: "Dieses [concept_gate_project] und seine laufenden Kosten für eine Weile pausieren." #loc:73a1d125:d0810804
+ gate_project_button_continue: "Projekt fortsetzen" #loc:f5697652:eb1d0819
+ gate_project_button_continue_desc: "Dieses [concept_gate_project] fortsetzen." #loc:d8639f81:1fef9b77
+ pb_gate_project_tick_name: "Projekttakt" #loc:ecbf530c:e8b2802a
+ pb_gate_project_tick_desc: "Nächster Schritt in [JournalEntry.MakeScope.ScriptValue('gate_ticks_to_progress')|0] Wochen (#v +[JournalEntry.MakeScope.ScriptValue('gate_project_implementation_tick')|v] %#!)" #loc:0ff7aa57:dd126374
+ pb_gate_project_tick_tooltip: "#header $pb_gate_project_tick_name$ ($gate_journal_name$)#!\nDas Projekttempo beträgt wöchentlich [JournalEntry.GetCountry.MakeScope.ScriptValue('gate_project_tick_speed')|v]#v %#!:#indent_newline:3 \n[ScriptedProgressBar.GetAdvanceConditions]#!#indent_newline:3 \n[ScriptedProgressBar.GetDepleteConditions]#!" #loc:f1cf1308:af4d91be
+ pb_gate_project_progress_name: "Projektumsetzung" #loc:3c462cd4:5e5a391c
+ pb_gate_project_progress_desc: "$pb_gate_project_progress_name$: [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|v2] %" #loc:d4e70d0e:031d0585
+ pb_gate_project_progress_tooltip: "#header $pb_gate_project_progress_name$ ($gate_journal_name$)#!\nDas [concept_gate_project] schreitet mit jedem abgeschlossenen Takt um [JournalEntry.MakeScope.ScriptValue('gate_project_implementation_tick')|v]#v %#! voran:#indent_newline:3 \n[JournalEntry.MakeScope.GetScriptValueDesc('gate_project_implementation_tick')]#!" #loc:e5d09486:12e58ab4
+ pb_gate_project_progress_complete_tooltip: "$pb_gate_project_progress_name$ hat #v 100 %#! erreicht" #loc:ea4a17c4:e5683fb6
+ pb_gate_project_tick_format: "$VALUE|0v$ % wöchentlich durch $KEY$" #loc:b405e2a9:c3d319ac
+ pb_gate_project_progress_base: "Grundwert" #loc:6086515f:a0069319
+ pb_gate_project_progress_magic_researcher_basic: "[concept_gate_magic_researcher] ([GetCharacterTrait('character_trait_gate_arcanist_basic').GetName])" #loc:b774b2b0:be4a26d5
+ pb_gate_project_progress_magic_researcher_experienced: "[concept_gate_magic_researcher] ([GetCharacterTrait('character_trait_gate_arcanist_experienced').GetName])" #loc:21a18c4c:276dbdb7
+ pb_gate_project_progress_magic_researcher_expert: "[concept_gate_magic_researcher] ([GetCharacterTrait('character_trait_gate_arcanist_expert').GetName])" #loc:778cf2ec:b8d66597
+ pb_gate_project_progress_magic_researcher_mage: "[concept_gate_magic_researcher] ([GetCharacterTrait('character_trait_gate_mage').GetName])" #loc:dccd3338:abd50a61
+ pb_gate_project_progress_magic_researcher_druid: "[concept_gate_magic_researcher] ([GetCharacterTrait('character_trait_gate_druid').GetName])" #loc:6a673b63:a8c94d7e
+ pb_gate_project_progress_magic_researcher_magic_sight: "[concept_gate_magic_researcher] ([GetCharacterTrait('gate_arcanist_magic_sight').GetName])" #loc:80716771:e5626a99
+ pb_gate_project_progress_magic_researcher_magic_voice: "[concept_gate_magic_researcher] ([GetCharacterTrait('gate_arcanist_magic_voice').GetName])" #loc:b21f1140:8987b336
+ pb_gate_project_progress_magic_researcher_split_mind: "[concept_gate_magic_researcher] ([GetCharacterTrait('gate_arcanist_split_mind').GetName])" #loc:e4cbe676:92440616
+ pb_gate_project_progress_modifier: "[Concept('concept_modifier','$concept_modifiers|q$')] auf unseren [concept_gate_magic_researcher]" #loc:4969d4e1:21adcb4b
+ modifier_gate_project_cost: "[concept_gate_project]-Kosten" #loc:87a955e6:6df85457
+ modifier_gate_project_infrastructure_cost: "Baukosten des Projekts" #loc:80d234b5:6637d854
 # Expand Magic Research Institute
- button_project_expand_research_institute: "[GetBuildingType('building_gate_magic_research_institute').GetNameNoFormatting] erweitern" #deepl:15809546
- je_gate_project_expand_research_institute: "Erweiterung unseres „[GetBuildingType('building_gate_magic_research_institute').GetNameNoFormatting]“" #deepl:816186865
- je_gate_project_expand_research_institute_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_expand_research_institute_description$" #deepl:3818452816
- je_gate_project_expand_research_institute_description: "Das „[GetBuildingType('building_gate_magic_research_institute').GetName]“ ist das Herzstück unserer Bemühungen, neue Wege zur Anwendung von Magie zu erforschen. Dieses Projekt wird die maximale Menge an „#!“, die wir jeden Monat verdienen können, erhöhen." #deepl:1061585402
- modifier_gate_project_institute_new_wing: "Neuer Forschungstrakt" #deepl:1936772017
- modifier_gate_project_institute_improved_instruments: "Verbesserte Instrumente" #deepl:900242831
- modifier_gate_project_institute_better_mana_conduits: "Bessere Mana-Leitungen" #deepl:2850600925
+ button_project_expand_research_institute: "[GetBuildingType('building_gate_magic_research_institute').GetNameNoFormatting] erweitern" #loc:2c766285:407ee697
+ je_gate_project_expand_research_institute: "Erweiterung unseres [GetBuildingType('building_gate_magic_research_institute').GetNameNoFormatting]s" #loc:b5f4d02b:ba0d246d
+ je_gate_project_expand_research_institute_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_expand_research_institute_description$" #loc:d9b79eae:d9b79eae
+ je_gate_project_expand_research_institute_description: "Das [GetBuildingType('building_gate_magic_research_institute').GetName] ist das Herz unserer Bemühungen, neue Anwendungen der Magie zu erforschen. Dieses Projekt erhöht die #bold maximale#! Menge an [concept_gate_magic_innovation], die wir jeden Monat erlangen können." #loc:640c8c95:a6fc5ed0
+ modifier_gate_project_institute_new_wing: "Neuer Forschungsflügel" #loc:4ca471e3:aea6ebf2
+ modifier_gate_project_institute_improved_instruments: "Verbesserte Instrumente" #loc:a4959837:15fc59d2
+ modifier_gate_project_institute_better_mana_conduits: "Bessere Manaleitungen" #loc:ba0748a6:024a1123
 # Research Arcane Domains
- button_project_domain: "Forschungs-$concept_gate_magic_ethics$" #deepl:3174790821
- je_gate_project_domain: "Forschungs-$concept_gate_magic_ethics$" #deepl:3174790821
- je_gate_project_domain_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_domain_description$" #deepl:3778819820
- je_gate_project_domain_description: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] spiegeln unsere Sichtweise auf Magie in unserer Gesellschaft wider und verleihen unserem Land enorme Impulse. Dieses Projekt ermöglicht es uns, ein weiteres [concept_gate_magic_ethic] auszuwählen." #deepl:3947376978
- je_gate_project_domain_condition_not_researched: "[THIS.GetCountry.GetNameNoFlag] noch keine Nachforschungen zu einem neuen [concept_gate_magic_ethic] angestellt hat" #deepl:3134692073
- je_gate_project_domain_condition_domain_slot: "[THIS.GetCountry.GetNameNoFlag] verfügt über mindestens einen freien „[concept_gate_magic_ethic]“-Platz" #deepl:3894320359
+ button_project_domain: "$concept_gate_magic_ethics$ erforschen" #loc:e533d0c7:5f5839d1
+ je_gate_project_domain: "$concept_gate_magic_ethics$ erforschen" #loc:e533d0c7:5f5839d1
+ je_gate_project_domain_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_domain_description$" #loc:046d2e6a:046d2e6a
+ je_gate_project_domain_description: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] stehen für unsere Sicht auf die Magie in unserer Gesellschaft und verleihen unserem Land gewaltige Vorteile. Mit diesem Projekt können wir eine zusätzliche [concept_gate_magic_ethic] wählen." #loc:7d284205:543a9ee4
+ je_gate_project_domain_condition_not_researched: "[THIS.GetCountry.GetNameNoFlag] hat noch keine neue [concept_gate_magic_ethic] erforscht" #loc:9ccbd264:9d7f08b1
+ je_gate_project_domain_condition_domain_slot: "[THIS.GetCountry.GetNameNoFlag] hat mindestens einen freien Platz für eine [concept_gate_magic_ethic]" #loc:8d107977:350a1210
  # Change Arcane Domains
- button_project_change_domain: "Änderungs-$concept_gate_magic_ethics$" #deepl:211201186
- je_gate_project_change_domain: "Änderungs-$concept_gate_magic_ethics$" #deepl:211201186
- je_gate_project_change_domain_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_change_domain_description$" #deepl:229067263
- je_gate_project_change_domain_description: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] spiegeln unsere Sichtweise auf Magie in unserer Gesellschaft wider und verleihen unserem Land enorme Impulse. Dieses Projekt ermöglicht es uns, unsere aktiven [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] zu verändern. #r Wir können unsere [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]-Domänen nur einmal ändern!#!" #deepl:2963146786
- je_gate_project_change_domain_condition_max_domains: "[THIS.GetCountry.GetNameNoFlag] nutzt alle drei „[concept_gate_magic_ethic]“-Steckplätze" #deepl:4252664512
- je_gate_project_change_domain_condition_not_researched: "[THIS.GetCountry.GetNameNoFlag] hat sein [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] noch nicht geändert" #deepl:827335679
+ button_project_change_domain: "$concept_gate_magic_ethics$ ändern" #loc:f7457fc4:3170b750
+ je_gate_project_change_domain: "$concept_gate_magic_ethics$ ändern" #loc:f7457fc4:3170b750
+ je_gate_project_change_domain_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_change_domain_description$" #loc:051fdea3:051fdea3
+ je_gate_project_change_domain_description: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] stehen für unsere Sicht auf die Magie in unserer Gesellschaft und verleihen unserem Land gewaltige Vorteile. Mit diesem Projekt können wir unsere aktiven [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] ändern. #r Wir können unsere [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] nur ein einziges Mal ändern!#!" #loc:50960a65:0f2124f1
+ je_gate_project_change_domain_condition_max_domains: "[THIS.GetCountry.GetNameNoFlag] nutzt alle drei Plätze für [concept_gate_magic_ethic]" #loc:47aa5fae:38b97d00
+ je_gate_project_change_domain_condition_not_researched: "[THIS.GetCountry.GetNameNoFlag] hat seine [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] noch nicht geändert" #loc:8c2bfd46:5ac32520
 # Improve Mana Extraction
- button_project_improve_mana_extraction: "Verbesserte Mana-Extraktion" #deepl:4188291293
- je_gate_project_improve_mana_extraction: "Verbesserte Mana-Extraktion" #deepl:4188291293
- je_gate_project_improve_mana_extraction_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_improve_mana_extraction_description$" #deepl:3740677213
- je_gate_project_improve_mana_extraction_description: "Die Mana-Gewinnung ist unsere wichtigste Quelle für „[GetGoods('gate_mana').GetName]“, die für das Gedeihen der magischen Industrie unerlässlich sind. Im Rahmen dieses Projekts wird die „$modifier_gate_project_improved_mana_extraction_with_tooltip$“ [concept_modifier] in eine unserer „[GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName]“ integriert." #deepl:490992710
- modifier_gate_project_improved_mana_extraction: "Verbesserte Extraktion" #deepl:4056629473
- modifier_gate_project_improved_mana_extraction_tooltip: "#V $modifier_gate_project_improved_mana_extraction$#!\n[GetStaticModifier('modifier_gate_project_improved_mana_extraction').GetDesc]" #deepl:2013810492
- modifier_gate_project_improved_mana_extraction_with_tooltip: "#bold  #tooltip: [GetRawTextTooltipTag('modifier_gate_project_improved_mana_extraction_tooltip')] #underline  $modifier_gate_project_improved_mana_extraction$ #! #! #!" #deepl:3387076307
- trigger_gate_project_can_has_unimproved_mana_extraction: "Besuchen Sie [GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName] [concept_building] ohne $modifier_gate_project_improved_mana_extraction_with_tooltip$ [concept_modifier]" #deepl:3221857824
- gate_project_select_improve_mana_extraction_window: "Wählen Sie das Gebäude „[GetGoods('gate_mana').GetNameNoFormatting]“ aus" #deepl:3712715145
- gate_project_select_improve_mana_extraction_window_select: "#header  [Building.GetName] in [Building.GetState.GetName] #! \n Wählen Sie dieses Gebäude für die „#V “ aus $je_gate_project_improve_mana_extraction$ #! [concept_gate_project]." #deepl:311904596
+ button_project_improve_mana_extraction: "Managewinnung verbessern" #loc:7e5b87f3:788caab6
+ je_gate_project_improve_mana_extraction: "Managewinnung verbessern" #loc:7e5b87f3:788caab6
+ je_gate_project_improve_mana_extraction_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_improve_mana_extraction_description$" #loc:6639e1f0:6639e1f0
+ je_gate_project_improve_mana_extraction_description: "Die Managewinnung ist unsere wichtigste Quelle für [GetGoods('gate_mana').GetName], die für das Gedeihen der magischen Industrie unverzichtbar sind. Dieses Projekt fügt einem unserer [GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName] den [concept_modifier] $modifier_gate_project_improved_mana_extraction_with_tooltip$ hinzu." #loc:35e47797:98bbfc8d
+ modifier_gate_project_improved_mana_extraction: "Verbesserte Gewinnung" #loc:4d55f638:bcf23d03
+ modifier_gate_project_improved_mana_extraction_tooltip: "#V $modifier_gate_project_improved_mana_extraction$#!\n[GetStaticModifier('modifier_gate_project_improved_mana_extraction').GetDesc]" #loc:44e7aa13:44e7aa13
+ modifier_gate_project_improved_mana_extraction_with_tooltip: "#bold #tooltip:[GetRawTextTooltipTag('modifier_gate_project_improved_mana_extraction_tooltip')] #underline $modifier_gate_project_improved_mana_extraction$#!#!#!" #loc:77df99a9:77df99a9
+ trigger_gate_project_can_has_unimproved_mana_extraction: "Hat ein [concept_building] der Gruppe [GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName] ohne den [concept_modifier] $modifier_gate_project_improved_mana_extraction_with_tooltip$" #loc:d32de532:5ff05f17
+ gate_project_select_improve_mana_extraction_window: "[GetGoods('gate_mana').GetNameNoFormatting]-Gebäude auswählen" #loc:6e6d4de1:4a396942
+ gate_project_select_improve_mana_extraction_window_select: "#header [Building.GetName] in [Building.GetState.GetName]#!\nDieses Gebäude für das [concept_gate_project] #V $je_gate_project_improve_mana_extraction$#! auswählen." #loc:005e183d:3d69ccff
 # Modernizing Seed Selection
- button_project_modernize_seed_selection: "Saatgutauswahl modernisieren" #deepl:2922325633
- je_gate_project_modernize_seed_selection: "Modernisierung der Saatgutauswahl" #deepl:1714033401
- je_gate_project_modernize_seed_selection_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_modernize_seed_selection_description$" #deepl:2155225454
- je_gate_project_modernize_seed_selection_description: "[GetGoods('gate_magic_seed').GetName] werden zur Steigerung des Ernteertrags eingesetzt. Eine Modernisierung der Auswahl dieser Samen für einen besseren Ertrag wird unsere Produktion verbessern. Dieses Projekt ergänzt die Website $modifier_gate_project_modernize_seed_selection_with_tooltip$ um eine unserer Seiten [GetBuildingType('building_gate_druid_grove').GetBuildingGroupName]." #deepl:3246138200
- modifier_gate_project_modernize_seed_selection: "Moderne Saatgutauswahl" #deepl:1094148601
- modifier_gate_project_modernize_seed_selection_tooltip: "#V $modifier_gate_project_modernize_seed_selection$#!\n[GetStaticModifier('modifier_gate_project_modernize_seed_selection').GetDesc]" #deepl:1162349713
- modifier_gate_project_modernize_seed_selection_with_tooltip: "#bold  #tooltip: [GetRawTextTooltipTag('modifier_gate_project_modernize_seed_selection_tooltip')] #underline  $modifier_gate_project_modernize_seed_selection$ #! #! #!" #deepl:1221189027
- trigger_gate_project_can_has_unimproved_magic_seed: "Besuchen Sie [GetBuildingType('building_gate_druid_grove').GetBuildingGroupName] [concept_building] ohne $modifier_gate_project_modernize_seed_selection_with_tooltip$ [concept_modifier]" #deepl:3857931699
- gate_project_select_modernize_seed_selection_window: "Wählen Sie das Gebäude „[GetGoods('gate_magic_seed').GetNameNoFormatting]“ aus" #deepl:488013266
- gate_project_select_modernize_seed_selection_window_select: "#header  [Building.GetName] in [Building.GetState.GetName] #! \n Wählen Sie dieses Gebäude für die „#V “ aus $je_gate_project_modernize_seed_selection$ #! [concept_gate_project]." #deepl:3259136530
- # Modernizing Seed Selection
- button_project_investigate_magic_gate: "$building_gate$ untersuchen" #deepl:123163404
- je_gate_project_investigate_magic_gate: "Untersuchung zu „$building_gate$“" #deepl:557002480
- je_gate_project_investigate_magic_gate_description: "Die Gebäude [GetBuildingType('building_gate_alxa').GetName] sind Verbindungen zu [concept_gate_planet]. Je nachdem, womit sie verbunden sind, ermöglichen sie uns den Handel, die Erkundung oder die Aufnahme von Migranten von der anderen Seite. Dieses Projekt schaltet das $building_gate$ frei." #deepl:993983357
- je_gate_project_investigate_magic_gate_alxa: "Untersuchung von [GetStateRegion('STATE_ALXA').GetNameNoFormatting] $building_gate$" #deepl:527164972
- je_gate_project_investigate_magic_gate_alxa_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- je_gate_project_investigate_magic_gate_tyrol: "Untersuchung von [GetStateRegion('STATE_TYROL').GetNameNoFormatting] $building_gate$" #deepl:2216351361
- je_gate_project_investigate_magic_gate_tyrol_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- je_gate_project_investigate_magic_gate_zambia: "[GetStateRegion('STATE_ZAMBIA').GetNameNoFormatting] untersuchen $building_gate$" #deepl:3867592549
- je_gate_project_investigate_magic_gate_zambia_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- je_gate_project_investigate_magic_gate_equateur: "Abfrage von [GetStateRegion('STATE_EQUATEUR').GetNameNoFormatting] $building_gate$" #deepl:4149597471
- je_gate_project_investigate_magic_gate_equateur_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- je_gate_project_investigate_magic_gate_yukon: "Abfrage von [GetStateRegion('STATE_YUKON_TERRITORY').GetNameNoFormatting] $building_gate$" #deepl:3157023531
- je_gate_project_investigate_magic_gate_yukon_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- je_gate_project_investigate_magic_gate_eastern_new_guinea: "Abfrage von [GetStateRegion('STATE_EASTERN_NEW_GUINEA').GetNameNoFormatting] $building_gate$" #deepl:922839585
- je_gate_project_investigate_magic_gate_eastern_new_guinea_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$" #deepl:2475108248
- trigger_gate_project_can_has_locked_gate: "Es gibt ein gesperrtes [GetBuildingType('building_gate_alxa').GetName] [concept_building]." #deepl:366402738
-# Artificial Ecosystem
- button_project_artificial_ecosystem: "Konstruieren Sie ein künstliches Ökosystem" #deepl:1402757762
- je_gate_project_artificial_ecosystem: "Aufbau eines künstlichen Ökosystems" #deepl:2735770378
- je_gate_project_artificial_ecosystem_reason: "[concept_gate_magic_researcher] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName] arbeitet derzeit an #bold  $je_gate_project_artificial_ecosystem$ #!. \n $gate_journal_delimiter$ \n $je_gate_project_artificial_ecosystem_description$" #deepl:1713630536
- je_gate_project_artificial_ecosystem_description: "[GetGoods('gate_magic_seed').GetName] werden zur Steigerung des Ernteertrags eingesetzt. Eine Modernisierung der Auswahl dieser Samen für einen besseren Ertrag wird unsere Produktion verbessern. Im Rahmen dieses Projekts wird die Website $modifier_gate_project_modernize_seed_selection_with_tooltip$ in eine unserer Websites [GetBuildingType('building_gate_druid_grove').GetBuildingGroupName] integriert." #deepl:3246138200
+ button_project_modernize_seed_selection: "Saatgutauswahl modernisieren" #loc:e35c1a5e:ed96b8e8
+ je_gate_project_modernize_seed_selection: "Modernisierung der Saatgutauswahl" #loc:540f9fbc:7b9371d5
+ je_gate_project_modernize_seed_selection_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_modernize_seed_selection_description$"
+ je_gate_project_modernize_seed_selection_description: "[GetGoods('gate_magic_seed').GetName] steigert die Ernteerträge. Eine modernisierte Auswahl dieses Saatguts für bessere Erträge verbessert unsere Produktion. Dieses Projekt fügt einem unserer [GetBuildingType('building_gate_druid_grove').GetBuildingGroupName] den [concept_modifier] $modifier_gate_project_modernize_seed_selection_with_tooltip$ hinzu." #loc:bd753b26:c82fcdf4
+ modifier_gate_project_modernize_seed_selection: "Moderne Saatgutauswahl" #loc:4bbe43d9:f449c8de
+ modifier_gate_project_modernize_seed_selection_tooltip: "#V $modifier_gate_project_modernize_seed_selection$#!\n[GetStaticModifier('modifier_gate_project_modernize_seed_selection').GetDesc]"
+ modifier_gate_project_modernize_seed_selection_with_tooltip: "#bold #tooltip:[GetRawTextTooltipTag('modifier_gate_project_modernize_seed_selection_tooltip')] #underline $modifier_gate_project_modernize_seed_selection$#!#!#!"
+ trigger_gate_project_can_has_unimproved_magic_seed: "Hat ein [concept_building] der Gruppe [GetBuildingType('building_gate_druid_grove').GetBuildingGroupName] ohne den [concept_modifier] $modifier_gate_project_modernize_seed_selection_with_tooltip$" #loc:13be1678:f4cea1f9
+ gate_project_select_modernize_seed_selection_window: "[GetGoods('gate_magic_seed').GetNameNoFormatting]-Gebäude auswählen" #loc:52c97eeb:4ddd5251
+ gate_project_select_modernize_seed_selection_window_select: "#header [Building.GetName] in [Building.GetState.GetName]#!\nDieses Gebäude für das [concept_gate_project] #V $je_gate_project_modernize_seed_selection$#! auswählen." #loc:e574bffd:f70bb710
+# Investigate Magic Gate
+ button_project_investigate_magic_gate: "$building_gate$ untersuchen" #loc:a5147997:ee7e36a1
+ je_gate_project_investigate_magic_gate: "Untersuchung des $building_gate$es" #loc:5ebba983:7acb01f6
+ je_gate_project_investigate_magic_gate_description: "Die Gebäude vom Typ [GetBuildingType('building_gate_alxa').GetName] sind Verbindungen nach [concept_gate_planet] und erlauben uns – je nachdem, wohin sie führen –, Handel zu treiben, zu erkunden oder Einwanderer von der anderen Seite aufzunehmen. Dieses Projekt schaltet das $building_gate$ frei." #loc:ad9b6632:096984a8
+ je_gate_project_investigate_magic_gate_alxa: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_ALXA').GetNameNoFormatting]" #loc:5bc13aa8:e7e7ee37
+ je_gate_project_investigate_magic_gate_alxa_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ je_gate_project_investigate_magic_gate_tyrol: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_TYROL').GetNameNoFormatting]" #loc:2da4725c:bb3dea45
+ je_gate_project_investigate_magic_gate_tyrol_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ je_gate_project_investigate_magic_gate_zambia: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_ZAMBIA').GetNameNoFormatting]" #loc:3d28280b:d48bade7
+ je_gate_project_investigate_magic_gate_zambia_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ je_gate_project_investigate_magic_gate_equateur: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_EQUATEUR').GetNameNoFormatting]" #loc:b1d0e48e:64f22e42
+ je_gate_project_investigate_magic_gate_equateur_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ je_gate_project_investigate_magic_gate_yukon: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_YUKON_TERRITORY').GetNameNoFormatting]" #loc:eb8f125e:6aab4b17
+ je_gate_project_investigate_magic_gate_yukon_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ je_gate_project_investigate_magic_gate_eastern_new_guinea: "Untersuchung: $building_gate$ in [GetStateRegion('STATE_EASTERN_NEW_GUINEA').GetNameNoFormatting]" #loc:72a75ee3:16e41916
+ je_gate_project_investigate_magic_gate_eastern_new_guinea_reason: "$gg_projects_active_project_desc$\n$gate_journal_delimiter$\n$je_gate_project_investigate_magic_gate_description$"
+ trigger_gate_project_can_has_locked_gate: "Hat ein verschlossenes [concept_building] vom Typ [GetBuildingType('building_gate_alxa').GetName]." #loc:ad725d6d:5ebd9854
+# Greenvein Network
+ button_project_greenvein_network: "Das Grünadernetz errichten" #loc:baf69288:f3a58bef
+ je_gate_project_greenvein_network: "Errichtung des Grünadernetzes" #loc:3725f613:6b87f633
+ je_gate_project_greenvein_network_reason: "[concept_gate_magic_researcher] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName] arbeitet derzeit an #bold $je_gate_project_greenvein_network$#!.\n$gate_journal_delimiter$\n$je_gate_project_greenvein_network_description$" #loc:56f2f7e8:0127bf6a
+ je_gate_project_greenvein_network_description: "TODO." #loc:1462ad64:1462ad64
+ gate_project_select_greenvein_network_window: "[concept_state] für den Bau auswählen" #loc:5c7a259b:dada8d31
+ gate_project_select_greenvein_network_window_select: "#header [State.GetName]#!\nDiesen [concept_state] für das [concept_gate_project] #V $je_gate_project_greenvein_network$#! auswählen." #loc:18c98d72:819e4205
+# Event Modifier
+ modifier_gate_project_impressive_demonstration: "[concept_gate_project]: Eindrucksvolle Vorführung" #loc:dc240a1f:e808ae14
+ modifier_gate_project_replaced_equipment: "[concept_gate_project]: Ersetzte Ausrüstung" #loc:4cb4f153:9b1609ad
+ modifier_gate_project_exhausted: "[concept_gate_project]: Erschöpft" #loc:43cac5fd:3e5594c3
+# Generic Events
+ gate_arcanist_project.1.t: "Magisches Experiment" #loc:1d2fff96:47e10951
+ gate_arcanist_project.1.d: "Unser [concept_gate_magic_researcher] hat im Rahmen seines aktuellen [concept_gate_project]s ein riskantes Experiment vorgeschlagen." #loc:f1ebb7a1:7b4ed536
+ gate_arcanist_project.1.f: "[SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] kam mit einer Bitte und einer dicken Mappe voller Notizen ins Ministerium. Die Arbeit sei ins Stocken geraten, sagte [SCOPE.sCharacter('gate_project_researcher').GetSheHe], und die sicheren Methoden gäben nichts mehr her. Ein weiterer Versuch mit höherer Leistung und weniger Sicherungen würde die Sache entweder klären oder zeigen, dass sie sich nicht klären lässt." #loc:a0b6fa65:b567b6d2
+ gate_arcanist_project.1.a: "Der Fortschritt verlangt es." #loc:d4ada225:2c70c5f7
+ gate_arcanist_project.1.a.result_tooltip: "Das Experiment wird entweder #g gelingen#! oder #r scheitern#!" #loc:4f65ce86:f7d165c0
+ gate_arcanist_project.1.a.fail.t: "$gate_arcanist_project.1.t$: Fehlschlag" #loc:1656adda:e0f617be
+ gate_arcanist_project.1.a.fail.d: "Das Experiment ist gescheitert.\n[GetScriptedGui('gate_arcanist_project_1_fail').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" #loc:23fa29e4:0596ce1c
+ gate_arcanist_project.1.a.success.t: "$gate_arcanist_project.1.t$: Erfolg" #loc:58cd71a9:3824939c
+ gate_arcanist_project.1.a.success.d: "Das Experiment war ein Erfolg.\n[GetScriptedGui('gate_arcanist_project_1_success').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" #loc:f9b5cbe7:748c7f0e
+ gate_arcanist_project.1.b: "Das ist zu riskant." #loc:f4397ffc:dd9b16f7
+ # Generic Events: Positive
+ gate_arcanist_project.2.t: "Ein plötzlicher Einfall" #loc:257c83d1:547f063e
+ gate_arcanist_project.2.d: "Unser [concept_gate_magic_researcher] hat einen weit einfacheren Weg gefunden, einen Teil des aktuellen [concept_gate_project]s anzugehen." #loc:ad3ff346:ed6864e4
+ gate_arcanist_project.2.f: "[SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] hatte wochenlang am selben Problem festgesteckt. Die Lösung kam beim Frühstück, und die erste Hälfte schrieb [SCOPE.sCharacter('gate_project_researcher').GetSheHe] auf die Tischdecke. Bis zum Abend hatten die Assistenten sie dreimal geprüft und keinen Fehler gefunden. Ein ganzer Abschnitt von #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! kann nun übersprungen werden." #loc:b45b6c35:f261bec6
+ gate_arcanist_project.2.a: "Sofort umsetzen." #loc:10033738:9ad064f6
+ gate_arcanist_project.2.b: "Erst ordentlich ausarbeiten lassen." #loc:c8398a1b:eccac6a4
+ gate_arcanist_project.3.t: "Ein begabter Assistent" #loc:4c3ea216:55ca558c
+ gate_arcanist_project.3.d: "Einer der Assistenten an unserem [concept_gate_project] hat sich als weit fähiger erwiesen als erwartet." #loc:f0c31727:f301b48d
+ gate_arcanist_project.3.f: "Der junge Assistent wurde eingestellt, um Notizen abzuschreiben und Instrumente zu reinigen. Letzte Woche fand [SCOPE.sCharacter('gate_project_researcher').GetLastName] eine Korrektur am Rand der Notizen – und die Korrektur war richtig. Seitdem bekommt der Assistent echte Aufgaben und hat sie alle vorzeitig erledigt. [SCOPE.sCharacter('gate_project_researcher').GetLastNameNoFormatting] fragt, wie ein solches Talent genutzt werden soll." #loc:2b3a48c5:9c632485
+ gate_arcanist_project.3.a: "Ihm mehr von der Arbeit übertragen." #loc:56a9f13b:0bf7e3af
+ gate_arcanist_project.3.b: "[SCOPE.sCharacter('gate_project_researcher').GetLastName] soll ihn persönlich unterrichten." #loc:bb168f55:f52830e8
+ gate_arcanist_project.4.t: "Notizen aus dem Archiv" #loc:e37b0385:735b2c2f
+ gate_arcanist_project.4.d: "Es wurden alte Aufzeichnungen gefunden, die unser aktuelles [concept_gate_project] unmittelbar betreffen." #loc:9d90bcc2:e7d9b3aa
+ gate_arcanist_project.4.f: "Ein Schreiber, der nach etwas ganz anderem suchte, fand im Keller des Archivs eine Kiste mit unsignierten Notizbüchern. Jemand hatte vor Jahren an einem Problem gearbeitet, das #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! sehr nahekommt, und war weiter gekommen, als irgendwer wusste. [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] hat zwei Nächte lang darin gelesen und sagt, das meiste davon halte stand." #loc:78ecee2b:c2e9fe8c
+ gate_arcanist_project.4.a: "Nutzen, was dem Projekt hilft." #loc:6822bb98:096ee618
+ gate_arcanist_project.4.b: "Die ganze Kiste katalogisieren lassen." #loc:83e9166a:1bf335c7
+ # Generic Events: Negative
+ gate_arcanist_project.5.t: "Eine fehlerhafte Annahme" #loc:e1ee0a4c:9912528b
+ gate_arcanist_project.5.d: "Eine Annahme, auf der ein Teil unseres [concept_gate_project]s beruht, hat sich als falsch erwiesen." #loc:f63d1eaf:f0987041
+ gate_arcanist_project.5.f: "Einen Monat lang wollten die Zahlen nicht zusammenpassen. Schließlich führte [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] den Fehler auf einen Wert zurück, den alle aus demselben Lehrbuch übernommen hatten – und das Lehrbuch lag falsch. Jedes Ergebnis, das seitdem darauf aufgebaut wurde, muss verworfen werden. [SCOPE.sCharacter('gate_project_researcher').GetSheHe|U] überbrachte die Nachricht persönlich und versuchte nicht, sie zu beschönigen." #loc:718f5c58:7831c8fc
+ gate_arcanist_project.5.a: "Die Arbeit neu machen und weitermachen." #loc:f1c077f9:2c32e576
+ gate_arcanist_project.5.b: "Genau herausfinden, warum es falsch war." #loc:5c2cac74:e750a6b8
+ gate_arcanist_project.6.t: "Manaentladung" #loc:9e0a2e32:a4a52efb
+ gate_arcanist_project.6.d: "Eine unkontrollierte Entladung von [GetGoods('gate_mana').GetName] hat Ausrüstung zerstört, auf die unser [concept_gate_project] angewiesen ist." #loc:cf68539c:a0e19d80
+ gate_arcanist_project.6.f: "Niemand wurde verletzt, was [SCOPE.sCharacter('gate_project_researcher').GetLastNameNoFormatting] zuerst und immer wieder betont. Die Entladung dauerte weniger als eine Sekunde. Sie schmolz die Messingbeschläge, sprengte jede Linse im Raum, und die Tapete hat eine Farbe angenommen, die niemand benennen kann. Die Instrumente wurden für #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! gebaut und lassen sich nicht einfach anderswo ausleihen." #loc:ca886eeb:df0e33ee
+ gate_arcanist_project.6.a: "Mit den Mitteln des Instituts neu bauen." #loc:42f6b723:16b5dd96
+ gate_arcanist_project.6.b: "Sofort Ersatz kaufen." #loc:33b6ec41:b0cdff17
+ gate_arcanist_project.7.t: "Ein erschöpfter Arkanist" #loc:19b47eee:135dcaa8
+ gate_arcanist_project.7.d: "Unser [concept_gate_magic_researcher] arbeitet ohne Pause, und das macht sich langsam bemerkbar." #loc:7ee11e08:ced5d29d
+ gate_arcanist_project.7.f: "[SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] wurde den dritten Morgen in Folge schlafend an der Werkbank gefunden. Die Assistenten sagen, [SCOPE.sCharacter('gate_project_researcher').GetSheHe] vergesse die Mahlzeiten und wiederhole [SCOPE.sCharacter('gate_project_researcher').GetHerHis]e Anweisungen, und gestern unterschrieb [SCOPE.sCharacter('gate_project_researcher').GetSheHe] eine Anforderung mit dem falschen Namen. [SCOPE.sCharacter('gate_project_researcher').GetSheHe|U] beharrt darauf, dass es [SCOPE.sCharacter('gate_project_researcher').GetSheHe] bestens gehe." #loc:634a6e80:2a2396a9
+ gate_arcanist_project.7.a: "Ein paar Wochen Ruhe. Das ist ein Befehl." #loc:237edf8a:fda91443
+ gate_arcanist_project.7.b: "Die Arbeit kann nicht warten." #loc:82fbd1c7:714c0443
+ # Generic Events: Choice
+ gate_arcanist_project.8.t: "Rückgriff auf die Reserven" #loc:a79b7147:d080a144
+ gate_arcanist_project.8.d: "Unser [concept_gate_magic_researcher] schlägt vor, angesammelte [concept_gate_magic_innovation] einzusetzen, um das aktuelle [concept_gate_project] zu beschleunigen." #loc:834c5269:2736217a
+ gate_arcanist_project.8.f: "Das Institut hält einen Vorrat an fertigen Studien, vorbereiteten Reagenzien und halb erprobten Ideen für später bereit. [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] will einen guten Teil davon jetzt nutzen. Damit, sagt [SCOPE.sCharacter('gate_project_researcher').GetSheHe], ließen sich Monate der Vorbereitung für #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! überspringen. Den Vorrat wieder aufzubauen, würde lange dauern." #loc:852c2051:698f5be8
+ gate_arcanist_project.8.a: "Dafür sind die Reserven da." #loc:c99cf836:a97bf6a4
+ gate_arcanist_project.8.b: "Die Reserven bleiben, wo sie sind." #loc:ebb7f809:6a9e44fc
+ gate_arcanist_project.9.t: "Ein interessanter Umweg" #loc:175a1a39:f310e3e7
+ gate_arcanist_project.9.d: "Die Arbeit an unserem [concept_gate_project] hat ein Ergebnis hervorgebracht, nach dem niemand gesucht hat." #loc:d00870c1:a010342f
+ gate_arcanist_project.9.f: "Das Ergebnis hat nichts mit #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! zu tun, was [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] auch zugibt. Es ist zugleich das Interessanteste, was das Institut in diesem Jahr gesehen hat. [SCOPE.sCharacter('gate_project_researcher').GetSheHe|U] bittet um ein paar Wochen, um der Spur zu folgen, bevor sie kalt wird. Das Projekt müsste so lange warten." #loc:762622de:440341c9
+ gate_arcanist_project.9.a: "Der Spur folgen und sehen, wohin sie führt." #loc:5aa49a86:ddbec32d
+ gate_arcanist_project.9.b: "Es notieren und beim Projekt bleiben." #loc:bde8d1c6:d8487ef2
+ gate_arcanist_project.10.t: "Antrag auf zusätzliche Mittel" #loc:548db69b:7f02e62c
+ gate_arcanist_project.10.d: "Unser [concept_gate_magic_researcher] bittet um mehr Geld, als für das aktuelle [concept_gate_project] veranschlagt war." #loc:4cb66efa:481f87f5
+ gate_arcanist_project.10.f: "Dem Antrag lag eine vierseitige Aufstellung bei. [SCOPE.sCharacter('gate_project_researcher').GetFullName] will bessere Instrumente, zwei weitere Assistenten und einen Lieferanten, der pünktlich liefert. Mit alledem wäre #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! spürbar früher fertig. Die Landeskasse weist darauf hin, dass das Projekt bereits einen Etat hat und dieser aus gutem Grund bewilligt wurde." #loc:f6e4bb63:3fe66dc4
+ gate_arcanist_project.10.a: "Den Antrag vollständig bewilligen." #loc:73ccea55:96656352
+ gate_arcanist_project.10.b: "Das Institut kann es aus eigenen Mitteln bezahlen." #loc:56c30033:e51e0171
+ gate_arcanist_project.10.c: "Der Etat bleibt, wie er ist." #loc:f8133262:608c0de4
+ gate_arcanist_project.11.t: "Eine öffentliche Vorführung" #loc:debeeee9:1d96cb79
+ gate_arcanist_project.11.d: "Es wird gefordert, der Öffentlichkeit zu zeigen, was unser aktuelles [concept_gate_project] bisher erreicht hat." #loc:c2a537bb:93a550a9
+ gate_arcanist_project.11.f: "Die Zeitungen fragen, was das Institut mit seinem Geld anstellt, und mehrere Minister hätten gern eine Antwort darauf. Sie schlagen eine öffentliche Vorführung von #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! mit geladenen Gästen und der Presse vor. [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] entgegnet, die Vorbereitungen würden Wochen kosten, und halbfertige Arbeit sehe selten nach viel aus." #loc:ca4e054b:0fb010f8
+ gate_arcanist_project.11.a: "Das Volk soll sehen, was wir können." #loc:eb0828c9:c1789d09
+ gate_arcanist_project.11.b: "Sie können es sehen, wenn es fertig ist." #loc:3d9e287a:a99a02d2
+ gate_arcanist_project.12.t: "Briefwechsel mit dem Ausland" #loc:84c6ec77:bebf32cf
+ gate_arcanist_project.12.d: "Ein Gelehrter aus [SCOPE.sCountry('other_country').GetName] bietet an, Erkenntnisse auszutauschen, die unserem aktuellen [concept_gate_project] helfen würden." #loc:a368547a:3bb91bbe
+ gate_arcanist_project.12.f: "Der Brief ist höflich und sachkundig. Sein Verfasser hat an einem verwandten Problem gearbeitet und einen Teil davon gelöst, der #bold [SCOPE.sJournalEntry('gate_project_je').GetName]#! noch immer zu schaffen macht. Im Gegenzug bittet er um einige unserer eigenen unveröffentlichten Ergebnisse. [SCOPE.sCharacter('gate_project_researcher').GetFullNameNoFormatting] würde gern annehmen, gibt aber zu bedenken, dass wir nicht kontrollieren können, wohin diese Ergebnisse danach gelangen." #loc:fad20f42:966eb0af
+ gate_arcanist_project.12.a: "Ein fairer Tausch. Schickt ihm, was er verlangt." #loc:d7ec212d:72a23dcd
+ gate_arcanist_project.12.b: "Unsere Erkenntnisse bleiben im Land." #loc:78fd167f:f2c0445a

@@ -1,0 +1,225 @@
+# Mod glossary for german. See references/glossary.md in the pdx-translate skill.
+# The game's own vocabulary comes from the game glossary shipped with
+# pdx-translate; entries here add the mod's terms and override game entries
+# with the same source.
+language: german
+# Style rules for this mod in this language, shown with every translation batch.
+notes:
+  - "Fantasy races: die Elfen, die Orks, die Zwerge; adjectives elfisch, orkisch, zwergisch. Ankaris is the planet beyond the Magic Gate (das Magische Tor)."
+  - "Address the player impersonally, or speak as wir (the nation) as the game does; never du: „Über X lässt sich Y freischalten“, not „Du kannst Y freischalten“."
+  - Fantasy and in-world names (places, dungeons, characters, councils like Mbudye) stay untranslated unless the glossary gives a translation.
+# $keys$ whose text must be declined in this language. A translation may
+# replace the reference with one of the forms instead of keeping it, e.g.
+#   orcish:
+#     forms: [orkisch, orkische, orkischen, orkischer, orkisches]
+#     note: Adjective; decline it, or rephrase as "der Orks".
+placeholders:
+  elven:
+    forms: [elfisch, elfische, elfischen, elfischer, elfisches]
+    note: Adjective; decline it, or rephrase with „der Elfen“.
+  orcish:
+    forms: [orkisch, orkische, orkischen, orkischer, orkisches]
+    note: Adjective; decline it, or rephrase with „der Orks“.
+  dwarven:
+    forms: [zwergisch, zwergische, zwergischen, zwergischer, zwergisches]
+    note: Adjective; decline it, or rephrase with „der Zwerge“.
+  gnomish:
+    forms: [gnomisch, gnomische, gnomischen, gnomischer, gnomisches]
+    note: Adjective; decline it, or rephrase with „der Gnome“.
+# One entry per mod term; add them with: pdx-translate glossary add. E.g.
+#   - source: Supremacy
+#     target: Vorherrschaft
+#     forms: [Vorherrschaften]
+#     avoid: [Vormachtstellung]
+#     note: Used for the elven social law group.
+#   - source: Manaflow
+#     keep: true
+terms:
+  - source: Magic Gate
+    target: Magisches Tor
+    forms: [Magische Tor, Magischen Tor, Magischen Tores, Magischen Tors, Magischen Tore, Magischer Tore]
+    note: the gate to Ankaris; das Magische Tor, die Magischen Tore
+  - source: Gate
+    target: Tor
+    forms: [Tores, Tors]
+    case_sensitive: true
+    note: the magic gate; the mod's name GATE stays as is
+  - source: Earth
+    target: Erde
+    forms: [irdisch]
+    case_sensitive: true
+  - source: Magic
+    source_forms: [Magical]
+    target: Magie
+    forms: [magisch]
+    case_sensitive: true
+  - source: Magic Technology
+    source_forms: [Magic Technologies]
+    target: Magietechnik
+    forms: [Magietechniken]
+    avoid: [Magische Technologie]
+  - source: Magic Innovation
+    target: Magieinnovation
+  - source: Magic Research Institute
+    target: Magieforschungsinstitut
+  - source: Arcane Council
+    target: Arkaner Rat
+    forms: [Arkanen Rat, Arkanen Rates, Arkanen Rats]
+  - source: High Mage
+    target: Hochmagier
+  - source: Arcanist
+    target: Arkanist
+    forms: [Arkanisten]
+  - source: Arcanist Project
+    target: Arkanistenprojekt
+    forms: [Arkanistenprojekte]
+  - source: Arcane Knowledge
+    target: Arkanes Wissen
+    forms: [Arkanen Wissen, Arkanen Wissens, arkane Wissen]
+  - source: Arcane Domain
+    target: Arkane Domäne
+    forms: [Arkanen Domäne, Arkanen Domänen]
+  - source: Arcane Country
+    source_forms: [Arcane Countries]
+    target: Arkanes Land
+    forms: [Arkane Länder, Arkanen Land, Arkanen Länder]
+  - source: Spellcaster
+    target: Zauberwirker
+  - source: Magical Phenomena
+    target: Magische Phänomene
+    forms: [Magischen Phänomene, Magischen Phänomenen]
+  - source: Mana
+    keep: true
+    note: 'Mana-compounds: Manadichte, Manaquelle'
+  - source: Mana Density
+    target: Manadichte
+  - source: Mana Saturation
+    target: Manasättigung
+  - source: Mana Well
+    target: Manaquelle
+  - source: Mana Extraction
+    target: Managewinnung
+  - source: Ley Line
+    target: Leylinie
+  - source: Manaflow
+    keep: true
+  - source: Dungeon
+    keep: true
+    note: 'compounds with hyphen: Dungeon-Ebene'
+  - source: Dungeon Layer
+    target: Dungeon-Ebene
+    forms: [Dungeon-Ebenen]
+  - source: Dungeon Delve
+    target: Dungeon-Erkundung
+  - source: Dungeon Party
+    target: Dungeon-Gruppe
+    forms: [Dungeon-Gruppen]
+  - source: Party
+    source_forms: [Parties]
+    target: Gruppe
+    forms: [Gruppen]
+    avoid: [Dungeon-Party]
+    case_sensitive: true
+    note: the dungeon party, not a political party
+  - source: Party Leader
+    target: Gruppenanführer
+  - source: Party Cohesion
+    target: Gruppenzusammenhalt
+  - source: Party Condition
+    target: Gruppenzustand
+  - source: Party Points
+    target: Gruppenpunkte
+  - source: Renown
+    target: Ruhm
+  - source: Expedition Leader
+    target: Expeditionsleiter
+  - source: Expedition Log
+    target: Expeditionsprotokoll
+  - source: Flying Fortress
+    source_forms: [Flying Fortresses]
+    target: Fliegende Festung
+    forms: [Fliegenden Festung, Fliegenden Festungen]
+  - source: Module Slot
+    target: Modulplatz
+    forms: [Modulplätze]
+  - source: Harmony Pledge
+    target: Harmoniegelöbnis
+    forms: [Harmoniegelöbnisse]
+  - source: Harmony
+    target: Harmonie
+  - source: Disharmony
+    target: Disharmonie
+  - source: Monster Horde
+    target: Monsterhorde
+  - source: Monster Attack
+    target: Monsterangriff
+    forms: [Monsterangriffe]
+  - source: Golem
+    target: Golem
+  - source: Shaman
+    target: Schamane
+  - source: Vampirism
+    target: Vampirismus
+  - source: Masquerade
+    target: Maskerade
+  - source: Supremacy
+    target: Vorherrschaft
+    avoid: [Vormachtstellung]
+    note: Überlegenheit only for 'superiority'
+  - source: Elves
+    target: Elfen
+    case_sensitive: true
+  - source: Orcs
+    source_forms: [Orks, Ork]
+    target: Ork
+    case_sensitive: true
+  - source: Dwarves
+    source_forms: [Dwarf]
+    target: Zwerg
+    case_sensitive: true
+  - source: Golden Blessing
+    target: Goldener Segen
+    forms: [Goldenen Segen, Goldenen Segens]
+  - source: Citadel
+    target: Zitadelle
+  - source: German-speaking
+    target: deutschsprachig
+  - source: Ankaris
+    keep: true
+    case_sensitive: true
+  - source: Mbudye
+    keep: true
+    case_sensitive: true
+  - source: Bambudye
+    keep: true
+    case_sensitive: true
+  - source: Samadore
+    keep: true
+    case_sensitive: true
+  - source: Deephold
+    keep: true
+    case_sensitive: true
+  - source: Reytu
+    keep: true
+    case_sensitive: true
+  - source: Arcturian
+    source_forms: [Arcturians]
+    target: arkturisch
+    forms: [Arkturier, Arkturianer]
+    note: Arcturian Dominion = Arkturisches Dominion
+  - source: Damavand
+    keep: true
+    case_sensitive: true
+  - source: Barhut
+    keep: true
+    case_sensitive: true
+  - source: Flying Fortress Module
+    target: Festungsmodul
+    forms: [Festungsmodule]
+    note: short form; Flying Fortress Module Slot = Festungsmodulplatz
+  - source: Flying Fortress Module Slot
+    target: Festungsmodulplatz
+    forms: [Festungsmodulplätze]
+  - source: Murk Way
+    target: Düsterpfad
+    forms: [Düsterpfade]

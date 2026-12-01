@@ -1,48 +1,48 @@
 ﻿l_german:
- decision_gate_start_expedition_reytu: "Start einer $concept_gate_expedition$" #deepl:2036704531
- decision_gate_start_expedition_reytu_desc: "Besuchen Sie [GetBuildingType('building_gate_alxa').GetName] in der Region [GetStateRegion('STATE_ALXA').GetName]." #deepl:819952118
- decision_gate_start_expedition_reytu_possible: "Steuert das Magische Tor in der Region [GetStateRegion('STATE_ALXA').GetName]." #deepl:1282493707
- je_gate_expedition_preparation: "Vorbereitungen für die Expedition" #deepl:1262535496
- je_gate_expedition_preparation_reason: "Nachdem die Entscheidung gefallen ist, beginnen die Vorbereitungen ernsthaft. Es werden Karten erstellt, Vorräte beschafft, und eifrige Abenteurer melden sich freiwillig. Gelehrte debattieren über die möglichen Gefahren und Chancen, die dahinter liegen, während Ingenieure und Logistiker dafür sorgen, dass die Reise gut ausgerüstet ist. Die magische Pforte liegt vor uns, ein Tor zum Unbekannten - bald wird es Zeit sein, den ersten Schritt zu tun." #deepl:3725050251
- je_gate_expedition_preparation_goal: "Wir haben unsere Vorbereitungen abgeschlossen." #deepl:3451756210
- je_gate_expedition_preparation_no_leader: "Wir haben eine [concept_gate_expedition_leader]." #deepl:1647671458
- je_gate_expedition_preparation_hiring_leader: "Wir sind derzeit auf der Suche nach einem [concept_gate_expedition_leader]." #deepl:734714800
- je_gate_expedition_preparation_not_started_progess: "Wir müssen mit unseren Vorbereitungen beginnen." #deepl:2275362365
- je_gate_expedition_preparation_in_progess: "Wir bereiten derzeit die Expedition vor." #deepl:2562597712
- je_gate_expedition_preparation_fail_tooltip: "Steuert nicht die [GetBuildingType('building_gate_alxa').GetName] in der Region [GetStateRegion('STATE_ALXA').GetName]." #deepl:2492892956
- je_gate_expedition_preparation_button_hire_leader: "Expeditionsleiter anheuern" #deepl:1543565473
- je_gate_expedition_preparation_button_hire_leader_desc: "Wir werden einen Leiter für die Expedition suchen." #deepl:2118497909
- je_gate_expedition_preparation_button_hire_leader_trigger_search: "derzeit nicht auf der Suche nach einem Expeditionsleiter sind." #deepl:1414086464
- je_gate_expedition_preparation_button_hire_leader_trigger_done: "Es gibt keinen Expeditionsleiter." #deepl:4125505397
- je_gate_expedition_preparation_button_hire_leader_effect: "Beginnt die Suche nach einem Expeditionsleiter." #deepl:675279365
- je_gate_expedition_preparation_button_start_preparations: "Beginn der Vorbereitungen" #deepl:13145887
- je_gate_expedition_preparation_button_start_preparations_desc: "Wir werden uns aktiv auf die Expedition vorbereiten." #deepl:615458894
- je_gate_expedition_preparation_button_start_preparations_effect: "Wir beginnen mit den Vorbereitungen." #deepl:559694610
- je_gate_expedition_preparation_button_stop_preparations: "Pause Vorbereitungen" #deepl:468916531
- je_gate_expedition_preparation_button_stop_preparations_desc: "Wir werden unsere Vorbereitungen unterbrechen." #deepl:1304732987
- je_gate_expedition_preparation_button_stop_preparations_effect: "Unterbricht unsere Vorbereitungen." #deepl:1686301413
- je_gate_expedition_preparation_button_cancel: "Expedition abbrechen" #deepl:131191061
- je_gate_expedition_preparation_button_cancel_desc: "Wir werden die gesamte Expedition absagen." #deepl:774493766
- je_gate_expedition_active: "$concept_gate_expedition$" #deepl:2980131449
- je_gate_expedition_active_idle: "Unsere Expedition ist derzeit in Bereitschaft." #deepl:959888078
- je_gate_expedition_active_activity: "Unsere Expedition ist derzeit [Scope.Var('gate_expedition').Var('activity').Var('name').GetFlagName]." #deepl:3461872375
- je_gate_expedition_active_reason: "Nachdem die Entscheidung gefallen ist, beginnen die Vorbereitungen ernsthaft. Es werden Karten erstellt, Vorräte beschafft, und eifrige Abenteurer melden sich freiwillig. Gelehrte debattieren über die möglichen Gefahren und Chancen, die dahinter liegen, während Ingenieure und Logistiker dafür sorgen, dass die Reise gut ausgerüstet ist. Die magische Pforte liegt vor uns, ein Tor zum Unbekannten - bald wird es Zeit sein, den ersten Schritt zu tun." #deepl:3725050251
- je_gate_expedition_button_open_map: "Expeditionskarte öffnen" #deepl:537625907
- je_gate_expedition_button_open_map_desc: "Öffnet die [concept_gate_expedition_map]." #deepl:3073493927
- modifier_gate_expedition_preparation: "Vorbereitung Kosten" #deepl:2202863878
- gate_expedition.1.t: "Die Auswahl eines $concept_gate_expedition_leader$" #deepl:3052020482
- gate_expedition.1.d: "Wir haben diese drei möglichen [Concept('concept_gate_expedition_leader','$concept_gate_expedition_leaders|q$')] für unser [concept_gate_expedition] gefunden. Jetzt müssen wir uns für eines entscheiden.\n" #deepl:1476840634
- gate_expedition.1.f: "Nach intensiven politischen Manövern und Hinterzimmerabsprachen haben sich drei Kandidaten als potenzielle Anführer für unsere Expedition zur Magischen Pforte herauskristallisiert. Einer von ihnen ist ein gewiefter Industrieller mit engen Beziehungen zur Wirtschaft, der die dortigen Ressourcen ausbeuten möchte. Ein anderer ist ein dekorierter Militäroffizier, der sich darauf konzentriert, Fuß zu fassen und unsere Vorherrschaft zu sichern. Der letzte Kandidat ist ein geschickter Politiker, der sich für vorsichtige Diplomatie und langfristige Stabilität einsetzt. Die Wahl, die wir treffen, wird über die Zukunft unserer Präsenz auf $gate_planet$ entscheiden." #deepl:1367357098
- gate_expedition.1.a: "[concept_gate_expedition_leader_militarist]: [SCOPE.sCharacter('expedition_militarist').GetFullName]" #deepl:809118842
- gate_expedition.1.b: "[concept_gate_expedition_leader_politician]: [SCOPE.sCharacter('expedition_politician').GetFullName]" #deepl:546454634
- gate_expedition.1.c: "[concept_gate_expedition_leader_industrialist]: [SCOPE.sCharacter('expedition_industrialist').GetFullName]" #deepl:3051857995
- gate_expedition.1.cancel: "Keiner von ihnen wird ausreichen." #deepl:652779195
- gate_expedition.1.cancel.tt: "Wir beenden unsere Suche nach einer [concept_gate_expedition_leader] für den Moment und können es später noch einmal versuchen." #deepl:3941738911
- gate_expedition.2.t: "Planung der $concept_gate_expedition$" #deepl:733394989
- gate_expedition.2.d: "Wir müssen entscheiden, wie groß unsere Expedition [concept_gate_expedition] sein soll. Die Vorbereitungen für die Expedition werden #bold kostspielig#!." #deepl:2369326501
- gate_expedition.2.f: "Nachdem die Entscheidung gefallen war, die Magische Pforte zu durchschreiten, bestand die nächste Herausforderung darin, den Umfang unserer Expedition festzulegen. Eine kleine, wendige Gruppe könnte diskret erkunden und dabei Risiken und Kosten minimieren. Eine ausgewogene Truppe aus Siedlern, Gelehrten und Soldaten bietet eine sichere und dennoch flexible Vorgehensweise. Alternativ könnte eine große Expedition mit überwältigenden Ressourcen und Arbeitskräften einen unbestreitbaren Anspruch erheben - allerdings zu großen Kosten. Das Schicksal unseres Unternehmens hängt von dieser wichtigen Entscheidung ab." #deepl:1308442514
- gate_expedition.2.a: "Kleine Expedition." #deepl:3357700448
- gate_expedition.2.b: "Normale Expedition." #deepl:1709548526
- gate_expedition.2.c: "Lange Expedition." #deepl:3688515342
- gate_expedition.2.cancel: "Vergessen Sie's." #deepl:3430506882
- gate_expedition.2.cancel.tt: "Wir werden unsere [concept_gate_expedition] kündigen." #deepl:615383399
+ decision_gate_start_expedition_reytu: "Eine $concept_gate_expedition$ beginnen" #loc:c067071d:6f17c7f7
+ decision_gate_start_expedition_reytu_desc: "Ins [GetBuildingType('building_gate_alxa').GetName] in der Region [GetStateRegion('STATE_ALXA').GetName] vordringen." #loc:ea284b14:aadc3e3f
+ decision_gate_start_expedition_reytu_possible: "Kontrolliert das Magische Tor in der Region [GetStateRegion('STATE_ALXA').GetName]." #loc:89903161:341f409b
+ je_gate_expedition_preparation: "Vorbereitung der Expedition" #loc:2c5e310b:9e1bb3b1
+ je_gate_expedition_preparation_reason: "Nun, da die Entscheidung gefallen ist, beginnen die Vorbereitungen mit vollem Ernst. Karten werden gezeichnet, Vorräte angefordert, und eifrige Abenteurer melden sich freiwillig. Gelehrte erörtern die möglichen Gefahren und Chancen, die jenseits warten, während Ingenieure und Logistiker dafür sorgen, dass die Reise gut ausgerüstet ist. Vor uns ragt das Magische Tor auf, ein Portal ins Unbekannte – bald wird es Zeit sein, den ersten Schritt zu tun." #loc:b6f76a32:36e9f087
+ je_gate_expedition_preparation_goal: "Wir haben unsere Vorbereitungen abgeschlossen." #loc:5339ffee:c385d04f
+ je_gate_expedition_preparation_no_leader: "Wir haben einen [concept_gate_expedition_leader]." #loc:fb3444a9:fb3a93fb
+ je_gate_expedition_preparation_hiring_leader: "Wir suchen derzeit einen [concept_gate_expedition_leader]." #loc:14c06409:4503f198
+ je_gate_expedition_preparation_not_started_progess: "Wir müssen mit unserer Vorbereitung beginnen." #loc:6ca2fa94:1f73f049
+ je_gate_expedition_preparation_in_progess: "Wir bereiten derzeit die Expedition vor." #loc:745fe3f3:d56d1bd1
+ je_gate_expedition_preparation_fail_tooltip: "Kontrolliert nicht das [GetBuildingType('building_gate_alxa').GetName] in der Region [GetStateRegion('STATE_ALXA').GetName]." #loc:df9a0d19:5a5cf6fd
+ je_gate_expedition_preparation_button_hire_leader: "Expeditionsleiter anheuern" #loc:d6e5299a:e399786c
+ je_gate_expedition_preparation_button_hire_leader_desc: "Wir suchen einen Leiter für die Expedition." #loc:f70e42f9:d9807a81
+ je_gate_expedition_preparation_button_hire_leader_trigger_search: "Sucht derzeit keinen Expeditionsleiter." #loc:78bafbdf:82320e3f
+ je_gate_expedition_preparation_button_hire_leader_trigger_done: "Hat keinen Expeditionsleiter." #loc:986631b6:f111fa94
+ je_gate_expedition_preparation_button_hire_leader_effect: "Beginnt die Suche nach einem Expeditionsleiter." #loc:ac3479f4:68f90c70
+ je_gate_expedition_preparation_button_start_preparations: "Vorbereitungen beginnen" #loc:b582c358:115dabd0
+ je_gate_expedition_preparation_button_start_preparations_desc: "Wir beginnen mit der aktiven Vorbereitung der Expedition." #loc:8780e1fd:886fda78
+ je_gate_expedition_preparation_button_start_preparations_effect: "Beginnt unsere Vorbereitungen." #loc:9934a84c:09ff0e92
+ je_gate_expedition_preparation_button_stop_preparations: "Vorbereitungen pausieren" #loc:ccab1f20:3506d395
+ je_gate_expedition_preparation_button_stop_preparations_desc: "Wir pausieren unsere Vorbereitungen." #loc:9ffce902:3ecbe577
+ je_gate_expedition_preparation_button_stop_preparations_effect: "Pausiert unsere Vorbereitungen." #loc:b45a06d3:9772e29e
+ je_gate_expedition_preparation_button_cancel: "Expedition abbrechen" #loc:1db61874:955b60dc
+ je_gate_expedition_preparation_button_cancel_desc: "Wir brechen die gesamte Expedition ab." #loc:e24cc1e5:96a1b6e8
+ je_gate_expedition_active: "$concept_gate_expedition$" #loc:53964c8b:53964c8b
+ je_gate_expedition_active_idle: "Unsere Expedition ist derzeit in Bereitschaft." #loc:15d622bb:c8d0b359
+ je_gate_expedition_active_activity: "Unsere Expedition ist derzeit mit Folgendem beschäftigt: [Scope.Var('gate_expedition').Var('activity').Var('name').GetFlagName]." #loc:8f9f1eb5:99981ea4
+ je_gate_expedition_active_reason: "Nun, da die Entscheidung gefallen ist, beginnen die Vorbereitungen mit vollem Ernst. Karten werden gezeichnet, Vorräte angefordert, und eifrige Abenteurer melden sich freiwillig. Gelehrte erörtern die möglichen Gefahren und Chancen, die jenseits warten, während Ingenieure und Logistiker dafür sorgen, dass die Reise gut ausgerüstet ist. Vor uns ragt das Magische Tor auf, ein Portal ins Unbekannte – bald wird es Zeit sein, den ersten Schritt zu tun." #loc:b6f76a32:36e9f087
+ je_gate_expedition_button_open_map: "Expeditionskarte öffnen" #loc:1e55bf77:c198e5c7
+ je_gate_expedition_button_open_map_desc: "Öffnet die [concept_gate_expedition_map]." #loc:4a2cf989:cc345214
+ modifier_gate_expedition_preparation: "Vorbereitungskosten" #loc:66546162:f6eb69ab
+ gate_expedition.1.t: "Wahl eines $concept_gate_expedition_leader$s" #loc:a38dee91:0fc0a193
+ gate_expedition.1.d: "Wir haben diese drei möglichen [Concept('concept_gate_expedition_leader','$concept_gate_expedition_leaders|q$')] für unsere [concept_gate_expedition] gefunden. Nun müssen wir einen auswählen.\n\n@warning! Dies ist eine wichtige Wahl, die bestimmt, welche [concept_gate_expedition_activities] wir auf der [concept_gate_expedition_map] beginnen können." #loc:a096f0fb:1e461648
+ gate_expedition.1.f: "Nach heftigem politischem Taktieren und Hinterzimmerabsprachen haben sich drei Kandidaten als mögliche Leiter unserer Expedition durch das Magische Tor herauskristallisiert. Der eine ist ein gerissener Industrieller mit engen Verbindungen zur Wirtschaft, begierig darauf, alle Ressourcen auszubeuten, die jenseits liegen. Ein anderer ist ein ordensgeschmückter Offizier, dem es darum geht, Fuß zu fassen und unsere Vorherrschaft zu sichern. Der letzte Kandidat ist ein geschickter Politiker, der sich für umsichtige Diplomatie und langfristige Stabilität einsetzt. Unsere Wahl wird die Zukunft unserer Präsenz auf $gate_planet$ prägen." #loc:2ad62496:44d7dd72
+ gate_expedition.1.a: "[concept_gate_expedition_leader_militarist]: [SCOPE.sCharacter('expedition_militarist').GetFullName]" #loc:aac2ebcd:aac2ebcd
+ gate_expedition.1.b: "[concept_gate_expedition_leader_politician]: [SCOPE.sCharacter('expedition_politician').GetFullName]" #loc:cc01f552:cc01f552
+ gate_expedition.1.c: "[concept_gate_expedition_leader_industrialist]: [SCOPE.sCharacter('expedition_industrialist').GetFullName]" #loc:1e1ca904:1e1ca904
+ gate_expedition.1.cancel: "Keiner davon taugt." #loc:600a86ed:86d27b7a
+ gate_expedition.1.cancel.tt: "Wir beenden die Suche nach einem [concept_gate_expedition_leader] vorerst und können es später erneut versuchen." #loc:8797fb15:05eed35b
+ gate_expedition.2.t: "Planung der $concept_gate_expedition$" #loc:4c845dbd:903b2214
+ gate_expedition.2.d: "Wir müssen entscheiden, wie groß unsere [concept_gate_expedition] sein soll. Die Vorbereitung der Expedition wird #bold kostspielig#!." #loc:555666af:3830b439
+ gate_expedition.2.f: "Nachdem beschlossen ist, sich durch das Magische Tor zu wagen, besteht die nächste Herausforderung darin, den Umfang unserer Expedition festzulegen. Eine kleine, wendige Gruppe könnte unauffällig erkunden und Risiken und Kosten gering halten. Eine ausgewogene Truppe aus Siedlern, Gelehrten und Soldaten bietet einen sicheren und doch flexiblen Ansatz. Oder aber eine große Expedition mit überwältigenden Mitteln und Mannstärke könnte einen unbestreitbaren Anspruch erheben – zu hohen Kosten. Das Schicksal unseres Vorhabens hängt an dieser entscheidenden Wahl." #loc:78e760bb:2ebea2d5
+ gate_expedition.2.a: "Kleine Expedition." #loc:6588b3ee:a9378bcf
+ gate_expedition.2.b: "Normale Expedition." #loc:5ef4ac3a:903eeeeb
+ gate_expedition.2.c: "Lange Expedition." #loc:0bd2279c:8f5c3816
+ gate_expedition.2.cancel: "Lieber doch nicht." #loc:38d48222:87c9cf8e
+ gate_expedition.2.cancel.tt: "Wir brechen unsere [concept_gate_expedition] ab." #loc:93a0f7d4:188e7336

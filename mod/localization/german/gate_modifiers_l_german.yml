@@ -1,147 +1,151 @@
 ﻿l_german:
- dwarven_coal_mine_modifier: "Zwergenkohlenbergwerk" #deepl:2368509502
- dwarven_iron_mine_modifier: "Eisenbergwerk der Zwerge" #deepl:1140080328
- dwarven_lead_mine_modifier: "Zwergen-Bleimine" #deepl:3801737638
- dwarven_sulfur_mine_modifier: "Zwergen-Schwefelmine" #deepl:543331667
- dwarven_gold_mine_modifier: "Goldmine der Zwerge" #deepl:435594347
- medium_mana_density_modifier: "Mittlere Mana-Dichte" #deepl:3062542059
- high_mana_density_modifier: "Hohe Mana-Dichte" #deepl:2154748921
- country_gate_magical_innovation_add: "Magische Innovation" #deepl:1198585357
- country_gate_magical_innovation_add_desc: "Der monatliche Gewinn oder Verlust bei @magic_innovation! [concept_gate_magic_innovation]." #deepl:2143283955
- country_gate_magical_innovation_mult: "Magische Technologie Forschungsgeschwindigkeit" #deepl:3803581211
- country_gate_magical_innovation_mult_desc: "Ein Bonus oder Malus auf die Geschwindigkeit, mit der „[concept_gate_magic_technology]“ erforscht wird, wenn „[concept_gate_magic_innovation]“ eingesetzt wird." #deepl:2844276605
- country_gate_magical_innovation_max_add: "Maximale magische Innovation" #deepl:3926949426
- country_gate_magical_innovation_max_add_desc: "Ein Bonus oder Malus auf den Höchstbetrag von @magic_innovation! [concept_gate_magic_innovation], der jeden Monat erzielt werden kann." #deepl:191871875
- state_gate_monthly_dwarven_immigration_add: "Monatliche [GetCulture('dwarven').GetNameNoFormatting] Migration" #deepl:1347623357
- state_gate_monthly_dwarven_immigration_add_desc: "Die Höhe der monatlichen Zuwanderung [GetCulture('dwarven').GetName]." #deepl:3399433168
- state_gate_monthly_orcish_immigration_add: "Monatliche [GetCulture('orcish').GetNameNoFormatting] Migration" #deepl:2436410465
- state_gate_monthly_orcish_immigration_add_desc: "Die Höhe der monatlichen Zuwanderung [GetCulture('orcish').GetName]." #deepl:1800484899
- state_gate_monthly_elven_immigration_add: "Monatliche [GetCulture('elven').GetNameNoFormatting] Migration" #deepl:3017860544
- state_gate_monthly_elven_immigration_add_desc: "Die Höhe der monatlichen Zuwanderung [GetCulture('elven').GetName]." #deepl:2508932495
- state_gate_monthly_gnomish_immigration_add: "Monatliche [GetCulture('gnomish').GetNameNoFormatting] Migration" #deepl:2360512022
- state_gate_monthly_gnomish_immigration_add_desc: "Die Höhe der monatlichen Zuwanderung [GetCulture('gnomish').GetName]." #deepl:228990100
- state_gate_monthly_ogre_immigration_add: "Monatliche Ogerwanderung" #deepl:2291141582
- state_gate_monthly_ogre_immigration_add_desc: "Die Zahl der Ogre, die jeden Monat einwandern." #deepl:4252672408
- country_institution_gate_monster_hunting_max_investment_add: "Max $institution_gate_monster_hunting$ [concept_institution] Investition" #deepl:3754212322
- country_institution_gate_monster_hunting_max_investment_add_desc: "Ein Bonus oder ein Malus auf die maximale Investitionshöhe des $institution_gate_monster_hunting$. [concept_institution]." #deepl:387573991
- country_institution_cost_institution_gate_monster_hunting_mult: "@bur![Nbsp][concept_bureaucracy] Kosten für [GetInstitutionType('institution_gate_monster_hunting').GetName]" #deepl:858265553
- country_institution_cost_institution_gate_monster_hunting_mult_desc: "Eine Erhöhung oder Senkung der @bur![Nbsp][concept_bureaucracy] Kosten für die Bereitstellung von [GetInstitutionType('institution_gate_monster_hunting').GetName] für die Bürger" #deepl:347235714
- country_institution_gate_magical_focus_max_investment_add: "Max $institution_gate_magical_focus$ [concept_institution] Investition" #deepl:1782548353
- country_institution_gate_magical_focus_max_investment_add_desc: "Ein Bonus oder ein Malus auf die maximale Investitionshöhe des $institution_gate_magical_focus$. [concept_institution]." #deepl:1829967456
- country_institution_cost_institution_gate_magical_focus_mult: "@bur![Nbsp][concept_bureaucracy] Kosten für [GetInstitutionType('institution_gate_magical_focus').GetName]" #deepl:3879610120
- country_institution_cost_institution_gate_magical_focus_mult_desc: "Eine Erhöhung oder Senkung der @bur![Nbsp][concept_bureaucracy] Kosten für die Bereitstellung von [GetInstitutionType('institution_gate_magical_focus').GetName] für die Bürger" #deepl:2565207131
- ig_variant_magic_users: "[GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant]" #deepl:2226626709
- interest_group_ig_gate_magic_users_pol_str_mult: "$ig_variant_magic_users$ [concept_political_strength]" #deepl:2069624553
- interest_group_ig_gate_magic_users_pol_str_mult_desc: "Ein Bonus oder eine Strafe auf die gesamte [concept_political_strength] der $ig_variant_magic_users$ [concept_interest_group]" #deepl:772853015
- interest_group_ig_gate_magic_users_pop_attraction_mult: "$ig_variant_magic_users$ Pop-Attraktion" #deepl:1046659908
- interest_group_ig_gate_magic_users_pop_attraction_mult_desc: "Ein Bonus oder Malus dafür, wie sehr sich Pops von der „$ig_variant_magic_users$“ angezogen fühlen [concept_interest_group]" #deepl:2767742789
- interest_group_ig_gate_magic_users_approval_add: "$ig_variant_magic_users$ [concept_approval]" #deepl:2554779543
- interest_group_ig_gate_magic_users_approval_add_desc: "Ein Bonus oder Malus auf die Gesamt[concept_approval] der $ig_variant_magic_users$ [concept_interest_group]" #deepl:1240015381
- state_gate_arable_land_add: "Ackerland" #deepl:3395429023
- state_gate_arable_land_add_desc: "Eine Erhöhung oder Verringerung der Menge von [concept_arable_land] in einer [concept_state_region]." #deepl:842137069
- state_harvest_condition_gate_monster_attack_impact_mult: "Auswirkung von [Concept('concept_gate_monster_attack','$concept_gate_monster_attacks|q$')]" #deepl:2473051260
- state_harvest_condition_gate_monster_attack_impact_mult_desc: "Eine Erhöhung oder Verringerung der Auswirkung von [Concept('concept_gate_monster_attack','$concept_gate_monster_attacks|q$')]." #deepl:4091702625
- state_harvest_condition_gate_monster_horde_impact_mult: "Auswirkungen von [Concept('concept_gate_monster_horde','$concept_gate_monster_hordes|q$')]" #deepl:3467293468
- state_harvest_condition_gate_monster_horde_impact_mult_desc: "Eine Erhöhung oder Verringerung der Auswirkung von [Concept('concept_gate_monster_horde','$concept_gate_monster_hordes|q$')]." #deepl:2900631255
- character_gate_immortal: "Unsterblich" #deepl:1782754612
- character_gate_immortal_desc: "Diese [concept_character] ist unsterblich." #deepl:1627159641
- country_gate_military_formation_forbid_no_magic_user_regulations: "Verbieten [GetMobilizationOption('mobilization_option_gate_no_regulations').GetNameNoFormatting] [concept_mobilization_option]" #deepl:1314032214
- country_gate_military_formation_forbid_no_magic_user_regulations_desc: "Verbietet dem Land die Nutzung der Website [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName]" #deepl:2764280692
- country_gate_military_formation_forbid_basic_magic_user_regulations: "Verbieten [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetNameNoFormatting] [concept_mobilization_option]" #deepl:1811768055
- country_gate_military_formation_forbid_basic_magic_user_regulations_desc: "Verbietet dem Land die Nutzung der Website [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName]" #deepl:619416017
- country_gate_military_formation_forbid_strict_magic_user_regulations: "Verbieten [GetMobilizationOption('mobilization_option_gate_strict_regulations').GetNameNoFormatting] [concept_mobilization_option]" #deepl:2384373141
- country_gate_military_formation_forbid_strict_magic_user_regulations_desc: "Verbietet dem Land die Nutzung der Website [GetMobilizationOption('mobilization_option_gate_strict_regulations').GetName]" #deepl:616856323
- character_gate_expedition_interaction_success_chance_industrial_add: "Erfolgschance für ein Industrieprojekt [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #deepl:2539866559
- character_gate_expedition_interaction_success_chance_industrial_add_desc: "Ein Anstieg der Erfolgswahrscheinlichkeit bei einer Industrie-[Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] um einen ganzen Prozentpunkt." #deepl:4012271136
- character_gate_expedition_interaction_success_chance_military_add: "Erfolgschancen einer militärischen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #deepl:943470460
- character_gate_expedition_interaction_success_chance_military_add_desc: "Ein Anstieg der Erfolgswahrscheinlichkeit bei einer militärischen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] um einen ganzen Prozentpunkt." #deepl:1498113378
- character_gate_expedition_interaction_success_chance_political_add: "Erfolgschance für eine politische [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #deepl:1522341857
- character_gate_expedition_interaction_success_chance_political_add_desc: "Ein Anstieg der Erfolgswahrscheinlichkeit bei einer politischen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] um einen ganzen Prozentpunkt." #deepl:3146181902
- character_gate_experience_gain_mult: "[concept_gate_character_experience]" #deepl:3056872711
- character_gate_experience_gain_mult_desc: "Wie schnell ein „[concept_character]“ den Titel „[concept_gate_character_experience]“ verdient." #deepl:3284296799
- character_gate_dungeon_party_points: "[concept_gate_dungeon_party_points]" #deepl:3104624788
- character_gate_dungeon_party_points_desc: "Eine Erhöhung oder Verringerung der Anzahl der [Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')], die beim Einrichten eines [concept_gate_dungeon_party] zur Verfügung stehen." #deepl:2313799739
- character_gate_dungeon_party_cohesion: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')]" #deepl:1161149870
- character_gate_dungeon_party_cohesion_desc: "Eine Erhöhung oder Verringerung des Startwerts von [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')], der beim Einrichten eines [concept_gate_dungeon_party] verfügbar ist." #deepl:1848642910
- character_gate_dungeon_party_condition: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')]" #deepl:1138185070
- character_gate_dungeon_party_condition_desc: "Eine Erhöhung oder Verringerung des Startwerts von [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')], der beim Einrichten eines [concept_gate_dungeon_party] verfügbar ist." #deepl:2080974724
- character_gate_dungeon_party_renown: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')]" #deepl:3330955743
- character_gate_dungeon_party_renown_desc: "Eine Erhöhung oder Verringerung des Startwerts von [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')], der bei der Einrichtung eines [concept_gate_dungeon_party] verfügbar ist." #deepl:3315493267
- country_gate_harmony_pledge_society_drift_center: "„Harmony Drift“ von „[concept_gate_harmony_pledge_society]“" #deepl:22187047
- country_gate_harmony_pledge_society_drift_center_desc: "Jährliche Annäherung der „[concept_gate_harmony_pledge_society]“ an den Zustand der Harmonie." #deepl:4248025924
- country_gate_harmony_pledge_economy_drift_center: "„Harmony Drift“ von „[concept_gate_harmony_pledge_economy]“" #deepl:1681607904
- country_gate_harmony_pledge_economy_drift_center_desc: "Jährliche Annäherung des „[concept_gate_harmony_pledge_economy]“ an den Zustand der Harmonie." #deepl:1214084391
- country_gate_harmony_pledge_legislative_drift_center: "„Harmony Drift“ von „[concept_gate_harmony_pledge_legislative]“" #deepl:625369974
- country_gate_harmony_pledge_legislative_drift_center_desc: "Jährliche Annäherung des „[concept_gate_harmony_pledge_legislative]“ an den Zustand der Harmonie." #deepl:2611826622
- country_gate_veiled_interior_negotiation_speed_mult: "$je_gate_veiled_interior$: Verhandlungsgeschwindigkeit" #deepl:1614337404
- country_gate_veiled_interior_negotiation_speed_mult_desc: "Beschleunigung der Verhandlungen unter #v  $je_gate_veiled_interior$ #! [concept_journal_entry]." #deepl:1237287482
- state_gate_mana_density_increase_add: "Mana-Dichte" #deepl:906003755
- state_gate_mana_density_increase_add_desc: "Eine Erhöhung oder Verringerung der Menge an „[concept_gate_mana_density]“ in einem „[concept_state_region]“." #deepl:1340820506
- state_gate_situation_golden_religion_conversion: "[GetReligion('gate_golden_religion').GetNameNoFormatting] $concept_conversion$" #deepl:4129165283
- state_gate_situation_golden_religion_conversion_desc: "[GetReligion('gate_golden_religion').GetName] ermöglicht es, unsere Bevölkerung in diesem [concept_state] [Concept('concept_conversion', '$concept_convers|q$')] zu [Concept('concept_conversion', '$concept_convers|q$')]." #deepl:2227502793
- unit_gate_combat_unit_type_dragon_spawn_offense_mult: "$gate_combat_unit_type_dragon_spawn$ $unit_offense_mult$" #deepl:1662839498
- unit_gate_combat_unit_type_dragon_spawn_offense_mult_desc: "$gate_combat_unit_type_dragon_spawn$ $unit_offense_mult_desc$" #deepl:4029883174
- unit_combat_unit_type_gate_mage_infantry_defense_add: "$combat_unit_type_gate_mage_infantry$ $unit_defense_add$" #deepl:1035359422
- unit_combat_unit_type_gate_mage_infantry_defense_add_desc: "$combat_unit_type_gate_mage_infantry$ $unit_defense_add_desc$" #deepl:2002860873
- unit_combat_unit_type_gate_mage_infantry_defense_mult: "$combat_unit_type_gate_mage_infantry$ $unit_defense_mult$" #deepl:523175940
- unit_combat_unit_type_gate_mage_infantry_defense_mult_desc: "$combat_unit_type_gate_mage_infantry$ $unit_defense_mult_desc$" #deepl:362829851
- unit_combat_unit_type_gate_mage_infantry_offense_add: "$combat_unit_type_gate_mage_infantry$ $unit_offense_add$" #deepl:3037306795
- unit_combat_unit_type_gate_mage_infantry_offense_add_desc: "$combat_unit_type_gate_mage_infantry$ $unit_offense_add_desc$" #deepl:1604314499
- unit_combat_unit_type_gate_mage_infantry_offense_mult: "$combat_unit_type_gate_mage_infantry$ $unit_offense_mult$" #deepl:2378796017
- unit_combat_unit_type_gate_mage_infantry_offense_mult_desc: "$combat_unit_type_gate_mage_infantry$ $unit_offense_mult_desc$" #deepl:2058615195
- unit_combat_unit_type_gate_arcane_vangard_defense_add: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_add$" #deepl:571206966
- unit_combat_unit_type_gate_arcane_vangard_defense_add_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_add_desc$" #deepl:1795917716
- unit_combat_unit_type_gate_arcane_vangard_defense_mult: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_mult$" #deepl:1467558949
- unit_combat_unit_type_gate_arcane_vangard_defense_mult_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_mult_desc$" #deepl:1893225664
- unit_combat_unit_type_gate_arcane_vangard_offense_add: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_add$" #deepl:2863932963
- unit_combat_unit_type_gate_arcane_vangard_offense_add_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_add_desc$" #deepl:1140152670
- unit_combat_unit_type_gate_arcane_vangard_offense_mult: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_mult$" #deepl:3315576784
- unit_combat_unit_type_gate_arcane_vangard_offense_mult_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_mult_desc$" #deepl:533460288
- unit_combat_unit_type_gate_mana_rifle_infantry_defense_add: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_add$" #deepl:2111129214
- unit_combat_unit_type_gate_mana_rifle_infantry_defense_add_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_add_desc$" #deepl:172818551
- unit_combat_unit_type_gate_mana_rifle_infantry_defense_mult: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_mult$" #deepl:1974348374
- unit_combat_unit_type_gate_mana_rifle_infantry_defense_mult_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_mult_desc$" #deepl:2448438627
- unit_combat_unit_type_gate_mana_rifle_infantry_offense_add: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_add$" #deepl:4117400939
- unit_combat_unit_type_gate_mana_rifle_infantry_offense_add_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_add_desc$" #deepl:582213309
- unit_combat_unit_type_gate_mana_rifle_infantry_offense_mult: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_mult$" #deepl:3880298915
- unit_combat_unit_type_gate_mana_rifle_infantry_offense_mult_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_mult_desc$" #deepl:4276327651
- unit_combat_unit_type_gate_rune_guard_infantry_defense_add: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_add$" #deepl:1197665198
- unit_combat_unit_type_gate_rune_guard_infantry_defense_add_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_add_desc$" #deepl:1789745248
- unit_combat_unit_type_gate_rune_guard_infantry_defense_mult: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_mult$" #deepl:2412179338
- unit_combat_unit_type_gate_rune_guard_infantry_defense_mult_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_mult_desc$" #deepl:2614094850
- unit_combat_unit_type_gate_rune_guard_infantry_offense_add: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_add$" #deepl:3487375547
- unit_combat_unit_type_gate_rune_guard_infantry_offense_add_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_add_desc$" #deepl:1112770218
- unit_combat_unit_type_gate_rune_guard_infantry_offense_mult: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_mult$" #deepl:488664191
- unit_combat_unit_type_gate_rune_guard_infantry_offense_mult_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_mult_desc$" #deepl:4108078466
- unit_combat_unit_type_gate_thaumaturgic_commandos_defense_add: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_add$" #deepl:1740261265
- unit_combat_unit_type_gate_thaumaturgic_commandos_defense_add_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_add_desc$" #deepl:2655398021
- unit_combat_unit_type_gate_thaumaturgic_commandos_defense_mult: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_mult$" #deepl:2454812263
- unit_combat_unit_type_gate_thaumaturgic_commandos_defense_mult_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_mult_desc$" #deepl:2032413276
- unit_combat_unit_type_gate_thaumaturgic_commandos_offense_add: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_add$" #deepl:4010118276
- unit_combat_unit_type_gate_thaumaturgic_commandos_offense_add_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_add_desc$" #deepl:3065574991
- unit_combat_unit_type_gate_thaumaturgic_commandos_offense_mult: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_mult$" #deepl:12055954
- unit_combat_unit_type_gate_thaumaturgic_commandos_offense_mult_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_mult_desc$" #deepl:372739036
- unit_combat_unit_type_gate_mage_artillery_defense_add: "$combat_unit_type_gate_mage_artillery$ $unit_defense_add$" #deepl:3484128952
- unit_combat_unit_type_gate_mage_artillery_defense_add_desc: "$combat_unit_type_gate_mage_artillery$ $unit_defense_add_desc$" #deepl:3067176420
- unit_combat_unit_type_gate_mage_artillery_defense_mult: "$combat_unit_type_gate_mage_artillery$ $unit_defense_mult$" #deepl:478879692
- unit_combat_unit_type_gate_mage_artillery_defense_mult_desc: "$combat_unit_type_gate_mage_artillery$ $unit_defense_mult_desc$" #deepl:3589676467
- unit_combat_unit_type_gate_mage_artillery_offense_add: "$combat_unit_type_gate_mage_artillery$ $unit_offense_add$" #deepl:1192517037
- unit_combat_unit_type_gate_mage_artillery_offense_add_desc: "$combat_unit_type_gate_mage_artillery$ $unit_offense_add_desc$" #deepl:2653928238
- unit_combat_unit_type_gate_mage_artillery_offense_mult: "$combat_unit_type_gate_mage_artillery$ $unit_offense_mult$" #deepl:2389548089
- unit_combat_unit_type_gate_mage_artillery_offense_mult_desc: "$combat_unit_type_gate_mage_artillery$ $unit_offense_mult_desc$" #deepl:3135618099
- unit_combat_unit_type_gate_mana_artillery_defense_add: "$combat_unit_type_gate_mana_artillery$ $unit_defense_add$" #deepl:3240244562
- unit_combat_unit_type_gate_mana_artillery_defense_add_desc: "$combat_unit_type_gate_mana_artillery$ $unit_defense_add_desc$" #deepl:1394397715
- unit_combat_unit_type_gate_mana_artillery_defense_mult: "$combat_unit_type_gate_mana_artillery$ $unit_defense_mult$" #deepl:4187859536
- unit_combat_unit_type_gate_mana_artillery_defense_mult_desc: "$combat_unit_type_gate_mana_artillery$ $unit_defense_mult_desc$" #deepl:1068419868
- unit_combat_unit_type_gate_mana_artillery_offense_add: "$combat_unit_type_gate_mana_artillery$ $unit_offense_add$" #deepl:1235091015
- unit_combat_unit_type_gate_mana_artillery_offense_add_desc: "$combat_unit_type_gate_mana_artillery$ $unit_offense_add_desc$" #deepl:2078411993
- unit_combat_unit_type_gate_mana_artillery_offense_mult: "$combat_unit_type_gate_mana_artillery$ $unit_offense_mult$" #deepl:1803233701
- unit_combat_unit_type_gate_mana_artillery_offense_mult_desc: "$combat_unit_type_gate_mana_artillery$ $unit_offense_mult_desc$" #deepl:1354590876
- unit_combat_unit_type_gate_wraithwalkers_defense_add: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_add$" #deepl:2432708153
- unit_combat_unit_type_gate_wraithwalkers_defense_add_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_add_desc$" #deepl:3492172665
- unit_combat_unit_type_gate_wraithwalkers_defense_mult: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_mult$" #deepl:1355626231
- unit_combat_unit_type_gate_wraithwalkers_defense_mult_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_mult_desc$" #deepl:263671587
- unit_combat_unit_type_gate_wraithwalkers_offense_add: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_add$" #deepl:432006444
- unit_combat_unit_type_gate_wraithwalkers_offense_add_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_add_desc$" #deepl:4174941619
- unit_combat_unit_type_gate_wraithwalkers_offense_mult: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_mult$" #deepl:3257644290
- unit_combat_unit_type_gate_wraithwalkers_offense_mult_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_mult_desc$" #deepl:1621421731
+ dwarven_coal_mine_modifier: "Zwergische Kohlemine" #loc:47d99eb6:12a9df0e
+ dwarven_iron_mine_modifier: "Zwergische Eisenmine" #loc:28beea84:2902a5f6
+ dwarven_lead_mine_modifier: "Zwergische Bleimine" #loc:e5f3cfc2:51ab7c7e
+ dwarven_sulfur_mine_modifier: "Zwergische Schwefelmine" #loc:b61daf34:39ff2fa0
+ dwarven_gold_mine_modifier: "Zwergische Goldmine" #loc:97b12c17:f73cfdfe
+ medium_mana_density_modifier: "Mittlere Manadichte" #loc:2ae08f7b:961f7cab
+ high_mana_density_modifier: "Hohe Manadichte" #loc:93e97811:bc124d31
+ country_gate_magical_innovation_add: "Magieinnovation" #loc:7e1b7829:84dd6357
+ country_gate_magical_innovation_add_desc: "Die Menge an @magic_innovation![concept_gate_magic_innovation], die das Land jeden Monat erhält oder verliert." #loc:546a8a91:d83a4b38
+ country_gate_magical_innovation_mult: "Magietechnik-Forschungstempo" #loc:6ad65b5e:95a7b3fb
+ country_gate_magical_innovation_mult_desc: "Ein Bonus oder Abzug auf das Tempo, mit dem [concept_gate_magic_technology] erforscht wird, wenn man [concept_gate_magic_innovation] einsetzt." #loc:68cff63b:4628823f
+ country_gate_magical_innovation_max_add: "Maximale Magieinnovation" #loc:07b3d03d:b578ca6a
+ country_gate_magical_innovation_max_add_desc: "Ein Bonus oder Abzug auf die maximale Menge an @magic_innovation![concept_gate_magic_innovation], die jeden Monat erlangt werden kann." #loc:342f19b7:7e5a2059
+ state_gate_monthly_dwarven_immigration_add: "Monatliche Migration: [GetCulture('dwarven').GetNameNoFormatting]" #loc:1dfe057b:cb3c0a72
+ state_gate_monthly_dwarven_immigration_add_desc: "Die Menge an Einwanderung der Kultur [GetCulture('dwarven').GetName] pro Monat." #loc:e1b8be5a:ed126e92
+ state_gate_monthly_orcish_immigration_add: "Monatliche Migration: [GetCulture('orcish').GetNameNoFormatting]" #loc:f04a17e4:3325f50d
+ state_gate_monthly_orcish_immigration_add_desc: "Die Menge an Einwanderung der Kultur [GetCulture('orcish').GetName] pro Monat." #loc:096a078b:e52d2497
+ state_gate_monthly_elven_immigration_add: "Monatliche Migration: [GetCulture('elven').GetNameNoFormatting]" #loc:6849c844:c667becc
+ state_gate_monthly_elven_immigration_add_desc: "Die Menge an Einwanderung der Kultur [GetCulture('elven').GetName] pro Monat." #loc:20b63a77:1ae8e947
+ state_gate_monthly_gnomish_immigration_add: "Monatliche Migration: [GetCulture('gnomish').GetNameNoFormatting]" #loc:60ce0c14:26f7776c
+ state_gate_monthly_gnomish_immigration_add_desc: "Die Menge an Einwanderung der Kultur [GetCulture('gnomish').GetName] pro Monat." #loc:5528b9df:9eec5012
+ state_gate_monthly_ogre_immigration_add: "Monatliche Oger-Migration" #loc:e192f31b:eb9c3142
+ state_gate_monthly_ogre_immigration_add_desc: "Die Menge an Oger-Einwanderung pro Monat." #loc:d49d0b2e:da9e3931
+ country_institution_gate_monster_hunting_max_investment_add: "Max. Investition in [concept_institution] $institution_gate_monster_hunting$" #loc:765d4c65:ae6cd78c
+ country_institution_gate_monster_hunting_max_investment_add_desc: "Ein Bonus oder Abzug auf die maximale Investitionsstufe der [concept_institution] $institution_gate_monster_hunting$." #loc:06265768:1fc9401a
+ country_institution_cost_institution_gate_monster_hunting_mult: "@bur![Nbsp][concept_bureaucracy]-Kosten von [GetInstitutionType('institution_gate_monster_hunting').GetName]" #loc:480e2d92:f392a5fe
+ country_institution_cost_institution_gate_monster_hunting_mult_desc: "Eine Erhöhung oder Verringerung der @bur![Nbsp][concept_bureaucracy]-Kosten, um den Bürgern [GetInstitutionType('institution_gate_monster_hunting').GetName] zu bieten" #loc:a30e3c2f:5c105d7d
+ country_institution_gate_magical_focus_max_investment_add: "Max. Investition in [concept_institution] $institution_gate_magical_focus$" #loc:829e633f:7ab8fefe
+ country_institution_gate_magical_focus_max_investment_add_desc: "Ein Bonus oder Abzug auf die maximale Investitionsstufe der [concept_institution] $institution_gate_magical_focus$." #loc:24baa43a:2c73fa1e
+ country_institution_cost_institution_gate_magical_focus_mult: "@bur![Nbsp][concept_bureaucracy]-Kosten von [GetInstitutionType('institution_gate_magical_focus').GetName]" #loc:a885e936:b533d43d
+ country_institution_cost_institution_gate_magical_focus_mult_desc: "Eine Erhöhung oder Verringerung der @bur![Nbsp][concept_bureaucracy]-Kosten, um den Bürgern [GetInstitutionType('institution_gate_magical_focus').GetName] zu bieten" #loc:f9c70b98:ea5bc61c
+ ig_variant_magic_users: "[GetInterestGroupVariant('ig_gate_magic_users',GetPlayer).GetNameWithCountryVariant]"
+ interest_group_ig_gate_magic_users_pol_str_mult: "$ig_variant_magic_users$ [concept_political_strength]"
+ interest_group_ig_gate_magic_users_pol_str_mult_desc: "Ein Bonus oder Abzug auf die gesamte [concept_political_strength] der [concept_interest_group] $ig_variant_magic_users$" #loc:95c5d03f:5b04323f
+ interest_group_ig_gate_magic_users_pop_attraction_mult: "Pop-Anziehung: $ig_variant_magic_users$" #loc:718a2dd2:563a5e1b
+ interest_group_ig_gate_magic_users_pop_attraction_mult_desc: "Ein Bonus oder Abzug darauf, wie sehr sich Pops von der [concept_interest_group] $ig_variant_magic_users$ angezogen fühlen" #loc:f51b2718:a483e47a
+ interest_group_ig_gate_magic_users_approval_add: "$ig_variant_magic_users$ [concept_approval]"
+ interest_group_ig_gate_magic_users_approval_add_desc: "Ein Bonus oder Abzug auf die gesamte [concept_approval] der [concept_interest_group] $ig_variant_magic_users$" #loc:63ed3afb:1961f029
+ state_gate_arable_land_add: "Ackerland" #loc:abb322c1:aa5a9b2f
+ state_gate_arable_land_add_desc: "Eine Erhöhung oder Verringerung der Menge an [concept_arable_land] in einer [concept_state_region]." #loc:f2323071:8f3e2caf
+ state_harvest_condition_gate_monster_attack_impact_mult: "Auswirkung von [Concept('concept_gate_monster_attack','$concept_gate_monster_attacks|q$')]" #loc:86ec8975:c6a999e3
+ state_harvest_condition_gate_monster_attack_impact_mult_desc: "Eine Erhöhung oder Verringerung der Auswirkung von [Concept('concept_gate_monster_attack','$concept_gate_monster_attacks|q$')]." #loc:b00ec214:d672d0dc
+ state_harvest_condition_gate_monster_horde_impact_mult: "Auswirkung von [Concept('concept_gate_monster_horde','$concept_gate_monster_hordes|q$')]" #loc:90707ade:3433265f
+ state_harvest_condition_gate_monster_horde_impact_mult_desc: "Eine Erhöhung oder Verringerung der Auswirkung von [Concept('concept_gate_monster_horde','$concept_gate_monster_hordes|q$')]." #loc:db554f9f:980d3d14
+ character_gate_immortal: "Unsterblich" #loc:bcb5089c:0bad168c
+ character_gate_immortal_desc: "Dieser [concept_character] ist unsterblich." #loc:be816160:8755c310
+ country_gate_military_formation_forbid_no_magic_user_regulations: "[concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_no_regulations').GetNameNoFormatting] verbieten" #loc:a89e86dd:50f64119
+ country_gate_military_formation_forbid_no_magic_user_regulations_desc: "Verbietet dem Land, die [concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] zu nutzen" #loc:a5e20d17:c1224b9b
+ country_gate_military_formation_forbid_basic_magic_user_regulations: "[concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetNameNoFormatting] verbieten" #loc:70c31f1e:52dc5543
+ country_gate_military_formation_forbid_basic_magic_user_regulations_desc: "Verbietet dem Land, die [concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName] zu nutzen" #loc:1eb28e37:2c03f3a3
+ country_gate_military_formation_forbid_strict_magic_user_regulations: "[concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_strict_regulations').GetNameNoFormatting] verbieten" #loc:8dbab336:b74cd9be
+ country_gate_military_formation_forbid_strict_magic_user_regulations_desc: "Verbietet dem Land, die [concept_mobilization_option] [GetMobilizationOption('mobilization_option_gate_strict_regulations').GetName] zu nutzen" #loc:c0d9397e:bd4b4147
+ character_gate_expedition_interaction_success_chance_industrial_add: "Erfolgschance industrieller [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #loc:93ea18c3:4cd0726b
+ character_gate_expedition_interaction_success_chance_industrial_add_desc: "Eine pauschale Erhöhung in Prozentpunkten auf die Wahrscheinlichkeit, bei einer industriellen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] erfolgreich zu sein." #loc:d8942823:e90a2dd6
+ character_gate_expedition_interaction_success_chance_military_add: "Erfolgschance militärischer [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #loc:18a1ef20:6386fdba
+ character_gate_expedition_interaction_success_chance_military_add_desc: "Eine pauschale Erhöhung in Prozentpunkten auf die Wahrscheinlichkeit, bei einer militärischen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] erfolgreich zu sein." #loc:b66413a2:1e206582
+ character_gate_expedition_interaction_success_chance_political_add: "Erfolgschance politischer [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #loc:906c6b39:cb99f9c2
+ character_gate_expedition_interaction_success_chance_political_add_desc: "Eine pauschale Erhöhung in Prozentpunkten auf die Wahrscheinlichkeit, bei einer politischen [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] erfolgreich zu sein." #loc:54c29742:d9faba22
+ character_gate_experience_gain_mult: "[concept_gate_character_experience]"
+ character_gate_experience_gain_mult_desc: "Wie schnell ein [concept_character] [concept_gate_character_experience] sammelt." #loc:3d60fce0:6e596ca5
+ character_gate_dungeon_party_points: "[concept_gate_dungeon_party_points]"
+ character_gate_dungeon_party_points_desc: "Eine Erhöhung oder Verringerung der [Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')], die beim Zusammenstellen einer [concept_gate_dungeon_party] verfügbar sind." #loc:66a46e7e:b237486c
+ character_gate_dungeon_party_cohesion: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')]"
+ character_gate_dungeon_party_cohesion_desc: "Eine Erhöhung oder Verringerung des anfänglichen [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')], der beim Zusammenstellen einer [concept_gate_dungeon_party] verfügbar ist." #loc:da0d6435:920493d4
+ character_gate_dungeon_party_condition: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')]"
+ character_gate_dungeon_party_condition_desc: "Eine Erhöhung oder Verringerung des anfänglichen [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')], der beim Zusammenstellen einer [concept_gate_dungeon_party] verfügbar ist." #loc:a383b995:c8df0a85
+ character_gate_dungeon_party_renown: "[concept_gate_dungeon_party] [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')]"
+ character_gate_dungeon_party_renown_desc: "Eine Erhöhung oder Verringerung des anfänglichen [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')], der beim Zusammenstellen einer [concept_gate_dungeon_party] verfügbar ist." #loc:df95651c:35c820e0
+ character_gate_arcanist_project_speed: "[concept_gate_project]-Tempo" #loc:f2db884d:35d68e0a
+ character_gate_arcanist_project_speed_desc: "Eine Erhöhung oder Verringerung des Tempos von [Concept('concept_gate_project','$concept_gate_projects|q$')]." #loc:b537a06e:f6bea4ed
+ power_bloc_gate_flying_fortress_modules: "[Concept('concept_gate_flying_fortress_module_slot','$concept_gate_flying_fortress_module_slots|q$')]"
+ power_bloc_gate_flying_fortress_modules_desc: "Eine Erhöhung oder Verringerung der Anzahl an [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')], die in die [concept_gate_flying_fortress] dieses [concept_power_bloc]s eingebaut werden können." #loc:716503fd:42be9eca
+ country_gate_harmony_pledge_society_drift_center: "Harmoniedrift der [concept_gate_harmony_pledge_society]" #loc:5dec5525:1a3460da
+ country_gate_harmony_pledge_society_drift_center_desc: "Jährliche Drift der [concept_gate_harmony_pledge_society] hin zum Zustand der Harmonie." #loc:209b15d7:675b58ea
+ country_gate_harmony_pledge_economy_drift_center: "Harmoniedrift der [concept_gate_harmony_pledge_economy]" #loc:9930630d:dee856f2
+ country_gate_harmony_pledge_economy_drift_center_desc: "Jährliche Drift der [concept_gate_harmony_pledge_economy] hin zum Zustand der Harmonie." #loc:5bf5a50a:85ceeb8f
+ country_gate_harmony_pledge_legislative_drift_center: "Harmoniedrift der [concept_gate_harmony_pledge_legislative]" #loc:78b54ed7:2549f479
+ country_gate_harmony_pledge_legislative_drift_center_desc: "Jährliche Drift der [concept_gate_harmony_pledge_legislative] hin zum Zustand der Harmonie." #loc:0d3d3a09:e4128160
+ country_gate_veiled_interior_negotiation_speed_mult: "$je_gate_veiled_interior$: Verhandlungstempo" #loc:f14b4d74:23b98f1b
+ country_gate_veiled_interior_negotiation_speed_mult_desc: "Multiplikator für das Tempo der Verhandlungen im [concept_journal_entry] #v $je_gate_veiled_interior$#!." #loc:57cfd32e:410d6910
+ state_gate_mana_density_increase_add: "Manadichte" #loc:ab7a76e3:35ed3779
+ state_gate_mana_density_increase_add_desc: "Eine Erhöhung oder Verringerung der [concept_gate_mana_density] in einer [concept_state_region]." #loc:3f1e8fb1:8263429c
+ state_gate_situation_golden_religion_conversion: "[GetReligion('gate_golden_religion').GetNameNoFormatting] $concept_conversion$"
+ state_gate_situation_golden_religion_conversion_desc: "Der [GetReligion('gate_golden_religion').GetName] darf unsere Bevölkerung in diesem [concept_state] [Concept('concept_conversion', '$concept_convers|q$')]." #loc:d336bc54:33d590fc
+ unit_gate_combat_unit_type_dragon_spawn_offense_mult: "$gate_combat_unit_type_dragon_spawn$ $unit_offense_mult$"
+ unit_gate_combat_unit_type_dragon_spawn_offense_mult_desc: "$gate_combat_unit_type_dragon_spawn$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_mage_infantry_defense_add: "$combat_unit_type_gate_mage_infantry$ $unit_defense_add$"
+ unit_combat_unit_type_gate_mage_infantry_defense_add_desc: "$combat_unit_type_gate_mage_infantry$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_mage_infantry_defense_mult: "$combat_unit_type_gate_mage_infantry$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_mage_infantry_defense_mult_desc: "$combat_unit_type_gate_mage_infantry$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_mage_infantry_offense_add: "$combat_unit_type_gate_mage_infantry$ $unit_offense_add$"
+ unit_combat_unit_type_gate_mage_infantry_offense_add_desc: "$combat_unit_type_gate_mage_infantry$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_mage_infantry_offense_mult: "$combat_unit_type_gate_mage_infantry$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_mage_infantry_offense_mult_desc: "$combat_unit_type_gate_mage_infantry$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_arcane_vangard_defense_add: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_add$"
+ unit_combat_unit_type_gate_arcane_vangard_defense_add_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_arcane_vangard_defense_mult: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_arcane_vangard_defense_mult_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_arcane_vangard_offense_add: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_add$"
+ unit_combat_unit_type_gate_arcane_vangard_offense_add_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_arcane_vangard_offense_mult: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_arcane_vangard_offense_mult_desc: "$combat_unit_type_gate_arcane_vangard$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_defense_add: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_add$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_defense_add_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_defense_mult: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_defense_mult_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_offense_add: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_add$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_offense_add_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_offense_mult: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_mana_rifle_infantry_offense_mult_desc: "$combat_unit_type_gate_mana_rifle_infantry$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_rune_guard_infantry_defense_add: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_add$"
+ unit_combat_unit_type_gate_rune_guard_infantry_defense_add_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_rune_guard_infantry_defense_mult: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_rune_guard_infantry_defense_mult_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_rune_guard_infantry_offense_add: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_add$"
+ unit_combat_unit_type_gate_rune_guard_infantry_offense_add_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_rune_guard_infantry_offense_mult: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_rune_guard_infantry_offense_mult_desc: "$combat_unit_type_gate_rune_guard_infantry$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_defense_add: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_add$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_defense_add_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_defense_mult: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_defense_mult_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_offense_add: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_add$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_offense_add_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_offense_mult: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_thaumaturgic_commandos_offense_mult_desc: "$combat_unit_type_gate_thaumaturgic_commandos$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_mage_artillery_defense_add: "$combat_unit_type_gate_mage_artillery$ $unit_defense_add$"
+ unit_combat_unit_type_gate_mage_artillery_defense_add_desc: "$combat_unit_type_gate_mage_artillery$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_mage_artillery_defense_mult: "$combat_unit_type_gate_mage_artillery$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_mage_artillery_defense_mult_desc: "$combat_unit_type_gate_mage_artillery$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_mage_artillery_offense_add: "$combat_unit_type_gate_mage_artillery$ $unit_offense_add$"
+ unit_combat_unit_type_gate_mage_artillery_offense_add_desc: "$combat_unit_type_gate_mage_artillery$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_mage_artillery_offense_mult: "$combat_unit_type_gate_mage_artillery$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_mage_artillery_offense_mult_desc: "$combat_unit_type_gate_mage_artillery$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_mana_artillery_defense_add: "$combat_unit_type_gate_mana_artillery$ $unit_defense_add$"
+ unit_combat_unit_type_gate_mana_artillery_defense_add_desc: "$combat_unit_type_gate_mana_artillery$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_mana_artillery_defense_mult: "$combat_unit_type_gate_mana_artillery$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_mana_artillery_defense_mult_desc: "$combat_unit_type_gate_mana_artillery$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_mana_artillery_offense_add: "$combat_unit_type_gate_mana_artillery$ $unit_offense_add$"
+ unit_combat_unit_type_gate_mana_artillery_offense_add_desc: "$combat_unit_type_gate_mana_artillery$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_mana_artillery_offense_mult: "$combat_unit_type_gate_mana_artillery$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_mana_artillery_offense_mult_desc: "$combat_unit_type_gate_mana_artillery$ $unit_offense_mult_desc$"
+ unit_combat_unit_type_gate_wraithwalkers_defense_add: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_add$"
+ unit_combat_unit_type_gate_wraithwalkers_defense_add_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_add_desc$"
+ unit_combat_unit_type_gate_wraithwalkers_defense_mult: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_mult$"
+ unit_combat_unit_type_gate_wraithwalkers_defense_mult_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_defense_mult_desc$"
+ unit_combat_unit_type_gate_wraithwalkers_offense_add: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_add$"
+ unit_combat_unit_type_gate_wraithwalkers_offense_add_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_add_desc$"
+ unit_combat_unit_type_gate_wraithwalkers_offense_mult: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_mult$"
+ unit_combat_unit_type_gate_wraithwalkers_offense_mult_desc: "$combat_unit_type_gate_wraithwalkers$ $unit_offense_mult_desc$"

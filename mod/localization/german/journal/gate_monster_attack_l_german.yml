@@ -1,46 +1,46 @@
 ﻿l_german:
 # Monster Congress
- je_gate_monster_congress: "Nationaler Kongress über Monster" #deepl:1976123507
- je_gate_monster_congress_custom_goal: "Der Kongress ist abgeschlossen." #deepl:1613369695
- je_gate_monster_congress_reason: "In der großen Halle herrschte große Spannung, als der Nationale Monsterkongress zusammentrat, der Politiker, Forscher und militärische Führer unter einem Dach versammelte. An den Wänden hingen Schaubilder, die die Verwüstungen vergangener Angriffe zeigten. Forscher sprachen eindringlich über Muster und Anomalien im Verhalten von Monstern, ihre Stimmen waren von Unbehagen geprägt. Militärische Befehlshaber skizzierten neue Strategien, ihre Pläne strotzten vor Feuerkraft und Präzision. Politiker diskutierten heftig, hin- und hergerissen zwischen der Zuweisung von Ressourcen für die Verteidigung und Investitionen in die Forschung, um die Ursache aufzudecken." #deepl:1168039375
- je_gate_monster_congress_in_progress: "Wir setzen das Gesetz zur Förderung der Entwicklung von „[TopScope.sJE('journal_entry').MakeScope.Var('selected_law').GetLawType.GetName]“ ([concept_law]) um." #deepl:1173441849
- je_gate_monster_congress_not_started: "Wir müssen ein Gesetz auswählen und den Kongress einberufen." #deepl:475267725
- je_gate_monster_congress_button_start: "Mit der Umsetzung des ausgewählten Gesetzes beginnen" #deepl:2037091037
- je_gate_monster_congress_button_start_desc: "Startet unseren Kongress mit der Frage, wie wir mit künftigen Monsterangriffen umgehen sollen." #deepl:1604072552
- je_gate_monster_congress_button_start_block_started: "Der Kongress hat noch nicht begonnen" #deepl:30844508
- je_gate_monster_congress_button_start_block_no_law: "Wir haben ein Gesetz ausgewählt" #deepl:3974900454
- je_monster_congress_button_start_effect: "Die ausgewählte „[concept_law]“ wird nun ausgeführt." #deepl:2669965811
- pb_gate_monster_congress_name: "Kongress Fortschritte" #deepl:2342159062
- pb_gate_monster_congress_desc: "Fortschritt: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)6')|0]#! von 6 Monaten" #deepl:3179089928
- pb_gate_monster_congress_block: "der Kongress hat nicht begonnen" #deepl:1703468592
- pb_gate_monster_congress_progress: "der Kongress ist im Gange" #deepl:2430811871
+ je_gate_monster_congress: "Nationalkongress über Monster" #loc:335c767f:68efd2a4
+ je_gate_monster_congress_custom_goal: "Der Kongress ist abgeschlossen." #loc:f1621a13:314570a4
+ je_gate_monster_congress_reason: "Der große Saal summte vor Anspannung, als der Nationalkongress über Monster zusammentrat und Politiker, Forscher und Militärführer unter einem Dach versammelte. Diagramme bedeckten die Wände und zeigten die Verwüstungen vergangener Angriffe. Forscher sprachen eindringlich von Mustern und Auffälligkeiten im Verhalten der Monster, ihre Stimmen voller Unbehagen. Militärische Befehlshaber stellten neue Strategien vor, ihre Pläne strotzten vor Feuerkraft und Präzision. Politiker stritten heftig, hin- und hergerissen zwischen Mitteln für die Verteidigung und Investitionen in die Forschung, um die eigentliche Ursache aufzudecken." #loc:25ae7258:329f6822
+ je_gate_monster_congress_in_progress: "Wir beschließen das [concept_law] [TopScope.sJE('journal_entry').MakeScope.Var('selected_law').GetLawType.GetName]." #loc:c713cfa5:3f5a11e0
+ je_gate_monster_congress_not_started: "Wir müssen ein Gesetz auswählen und den Kongress beginnen." #loc:4014f7a8:fa5da21f
+ je_gate_monster_congress_button_start: "Beschluss des ausgewählten Gesetzes beginnen" #loc:21044345:0e8d771b
+ je_gate_monster_congress_button_start_desc: "Beginnt unseren Kongress darüber, wie wir künftigen Monsterangriffen begegnen." #loc:f20508cd:83dbdc33
+ je_gate_monster_congress_button_start_block_started: "Der Kongress hat nicht begonnen" #loc:19b5c384:1763cf64
+ je_gate_monster_congress_button_start_block_no_law: "Wir haben ein Gesetz ausgewählt" #loc:31b4c036:1371de71
+ je_monster_congress_button_start_effect: "Beginnt den Beschluss des ausgewählten [concept_law]es." #loc:38fd8306:b1fe0072
+ pb_gate_monster_congress_name: "Fortschritt des Kongresses" #loc:1a86486b:ee570b32
+ pb_gate_monster_congress_desc: "Fortschritt: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)6')|0]#! von 6 Monaten" #loc:41266389:69ab51b2
+ pb_gate_monster_congress_block: "der Kongress hat nicht begonnen" #loc:e0b759b8:10efd305
+ pb_gate_monster_congress_progress: "der Kongress ist im Gange" #loc:be9b974b:3a2a1b7e
 # Modifiers
- modifier_gate_monster_horde_cost: "Monsterhorden-Hilfe" #deepl:4278962805
- modifier_gate_monster_congress: "Monsterkongress im Gange" #deepl:4122085941
+ modifier_gate_monster_horde_cost: "Hilfe gegen die Monsterhorde" #loc:b4787012:a9da2d75
+ modifier_gate_monster_congress: "Monsterkongress im Gange" #loc:c9b9026b:b7bbd617
 # Events
- gate_monster_attack.1.t: "Eine Horde von Monstern" #deepl:1619751511
- gate_monster_attack.1.d: "In „[SCOPE.sState('monster_horde_state').GetName]“ taucht eine Horde von Monstern auf, die aus dem aufsteigenden „[concept_gate_mana_density]“ hervorgeht." #deepl:755135971
- gate_monster_attack.1.f: "Als das Mana in die Erde sickerte, setzte es eine Flut uralter, vergessener Schrecken frei. Aus den Rissen im Boden brach eine Horde monströser Kreaturen hervor, deren Augen mit der wilden, ungezähmten Energie des Arkanen glühten." #deepl:1712104880
- gate_monster_attack.1.a1: "Wir werden mit allem, was wir haben, helfen." #deepl:2444909786
- gate_monster_attack.1.b1: "Senden Sie Hilfe und Forscher." #deepl:2865930560
- gate_monster_attack.1.c1: "Es gibt nichts, was wir tun können." #deepl:3092756725
- gate_monster_attack.1.a2: "Wir werden mit allem, was wir haben, helfen." #deepl:2444909786
- gate_monster_attack.1.b2: "Senden Sie Hilfe und Forscher." #deepl:2865930560
- gate_monster_attack.1.c2: "Es gibt nichts, was wir tun können." #deepl:3092756725
- gate_monster_attack.2.t: "Die Armee war siegreich" #deepl:3364591548
- gate_monster_attack.2.d: "Unsere Armee hat unsere Zivilisten mit minimalen Verlusten verteidigt." #deepl:251075387
- gate_monster_attack.2.f: "Als die Bestien über das Land herfielen, brach in den Dörfern das Chaos aus. Doch inmitten der Panik hielt die Armee ihre Stellung. Soldaten in prächtigen Uniformen und polierten Stiefeln bildeten disziplinierte Reihen, die Musketen im Anschlag. Die Kanonen dröhnten, ihr Donner erschütterte die Erde, als die Schrotkugeln in die monströse Horde einschlugen. Bajonette glitzerten im Fackelschein, als die Kavallerie heranritt und Säbel in der Nacht aufblitzten." #deepl:15543450
- gate_monster_attack.2.a: "Gratulieren Sie ihnen." #deepl:2963281742
- gate_monster_attack.2.b: "Untersuchen Sie die Nachwirkungen." #deepl:3994044051
- gate_monster_attack.3.t: "Zivilisten verteidigten sich selbst" #deepl:2552214085
- gate_monster_attack.3.d: "Die örtliche Zivilbevölkerung war gezwungen, sich selbst zu verteidigen, was zu großen Verlusten und Zerstörungen führte." #deepl:1131330730
- gate_monster_attack.3.f: "Die Monster kamen, wie es die Zivilbevölkerung schon lange befürchtet hatte, und zogen unter einem blutroten Himmel durch Häuser und Felder. Ihre Bitten um Schutz wurden abgewiesen, ihre Warnungen ignoriert. Auf sich allein gestellt, wehrten sie sich mit allem, was sie auftreiben konnten - behelfsmäßige Barrikaden, Jagdgewehre, Fackeln und schiere Verzweiflung. Der Kampf war chaotisch und erbittert, der Mut aus der Not geboren, als sie sich den Bestien entgegenstellten. Zwar gelang es einigen, die Kreaturen mit Feuer und Stahl zu besiegen, doch der Preis dafür war enorm. Ganze Städte wurden in Schutt und Asche gelegt, und unzählige Menschen verloren ihr Leben." #deepl:460135206
- gate_monster_attack.3.a: "Verheerend." #deepl:3482830678
- gate_monster_attack.4.t: "Der Kongress über Monster ist abgeschlossen" #deepl:4132548999
- gate_monster_attack.4.d: "Wir haben das Gesetz zur Förderung der öffentlichen Gesundheit ([TopScope.sLaw('selected_law').GetName]) [concept_law] erfolgreich verabschiedet und sind nun in der Lage, Gesetze im Rahmen des Gesetzes zur Förderung der öffentlichen Gesundheit ([GetLawGroup('lawgroup_gate_monster_hunting').GetName]) [concept_law_group] zu erlassen." #deepl:3195443
- gate_monster_attack.4.f: "Die Debatten auf dem Nationalen Monsterkongress wurden im Laufe der Stunden immer hitziger, und jede Fraktion kämpfte für ihre Vision des Überlebens. Die Forscher forderten ein tieferes Verständnis und mahnten zur Vorsicht und zu Investitionen in die Erforschung der Ursprünge und Schwächen der Monster. Das Militär forderte sofortiges Handeln und schlug Präventivschläge und verstärkte Verteidigungsmaßnahmen vor, während die Politiker darum rangen, diese Strategien mit den Bedürfnissen einer erschütterten Bevölkerung in Einklang zu bringen." #deepl:2538625397
- gate_monster_attack.4.a: "Gut, dass wir dieses Problem jetzt bekämpfen können." #deepl:3568559336
- gate_monster_attack.5.t: "$gate_monster_attack$" #deepl:1703823119
- gate_monster_attack.5.d: "[GetHarvestConditionType('gate_monster_attack').GetNameNoIcon] Die durch die zunehmende [concept_gate_mana_density] ausgelösten Angriffe richten verheerenden Schaden unter unserer Zivilbevölkerung an: [TopScope.sState('monster_attack_state').GetName] [concept_state]. Unsere Experten haben einen #tooltip eingerichtet: [GetRawTextTooltipTag('je_gate_monster_congress_reason')] #yellow  [TopScope.sJE('journal_entry').GetName] #! #!, um dieses Problem in Zukunft anzugehen." #deepl:1837379229
- gate_monster_attack.5.f: "Als das Mana in die Erde sickerte, setzte es eine Flut uralter, vergessener Schrecken frei. Aus den Rissen im Boden brach eine Horde monströser Kreaturen hervor, deren Augen mit der wilden, ungezähmten Energie des Arkanen glühten." #deepl:1712104880
- gate_monster_attack.5.a: "Wir müssen etwas unternehmen." #deepl:925607997
+ gate_monster_attack.1.t: "Eine Horde von Monstern" #loc:81958adf:ba009720
+ gate_monster_attack.1.d: "Durch die steigende [concept_gate_mana_density] ist in [SCOPE.sState('monster_horde_state').GetName] eine Horde von Monstern entstanden." #loc:ae14b776:385d8638
+ gate_monster_attack.1.f: "Als das Mana in die Erde sickerte, entfesselte es eine Flut uralter, vergessener Schrecken. Aus den Spalten im Boden brach eine Horde monströser Kreaturen hervor, ihre Augen glühend von der wilden, ungezähmten Energie des Arkanen." #loc:f121cc24:25d9cf87
+ gate_monster_attack.1.a1: "Wir helfen mit allem, was wir haben." #loc:47b0de22:392b2021
+ gate_monster_attack.1.b1: "Hilfe und Forscher schicken." #loc:42c528a0:8b502e65
+ gate_monster_attack.1.c1: "Wir können nichts tun." #loc:8dc19c03:ff444ad3
+ gate_monster_attack.1.a2: "Wir helfen mit allem, was wir haben." #loc:47b0de22:392b2021
+ gate_monster_attack.1.b2: "Hilfe und Forscher schicken." #loc:42c528a0:8b502e65
+ gate_monster_attack.1.c2: "Wir können nichts tun." #loc:8dc19c03:ff444ad3
+ gate_monster_attack.2.t: "Die Armee war siegreich" #loc:aba215ca:35715be4
+ gate_monster_attack.2.d: "Unsere Armee hat unsere Zivilisten mit minimalen Verlusten verteidigt." #loc:0441fbc1:0aa104b4
+ gate_monster_attack.2.f: "Als die Bestien über das Land herfielen, brach in den Dörfern Chaos aus. Doch inmitten der Panik hielt die Armee die Stellung. Soldaten in prächtigen Uniformen und blank geputzten Stiefeln bildeten disziplinierte Linien, die Musketen im Anschlag. Kanonen donnerten, ihr Grollen ließ die Erde beben, während Kartätschen in die monströse Horde fuhren. Bajonette blitzten im Fackelschein, als die Kavallerie heranstürmte, die Säbel in der Nacht funkelnd." #loc:f70bcdc4:cd72bf9e
+ gate_monster_attack.2.a: "Ihnen gratulieren." #loc:f4740742:3bc1089a
+ gate_monster_attack.2.b: "Die Folgen untersuchen." #loc:6c06b822:7f6d8118
+ gate_monster_attack.3.t: "Zivilisten verteidigten sich selbst" #loc:63eb7947:9cdffc26
+ gate_monster_attack.3.d: "Örtliche Zivilisten mussten sich selbst verteidigen, was zu schweren Verlusten und Zerstörungen führte." #loc:62b3eefc:283d8162
+ gate_monster_attack.3.f: "Die Monster kamen, wie es die Zivilisten lange befürchtet hatten, und wüteten unter einem blutroten Himmel durch Häuser und Felder. Ihre Bitten um Schutz waren abgetan, ihre Warnungen ignoriert worden. Auf sich allein gestellt, wehrten sie sich mit allem, was sie aufbringen konnten – behelfsmäßigen Barrikaden, Jagdgewehren, Fackeln und purer Verzweiflung. Der Kampf war chaotisch und grausam, ein aus der Not geborener Mut im Angesicht der Bestien. Auch wenn es einigen gelang, die Kreaturen mit Feuer und Stahl zu fällen, war der Preis ungeheuer. Ganze Städte lagen in Trümmern, und unzählige Leben gingen verloren." #loc:77a9bf66:907befc5
+ gate_monster_attack.3.a: "Verheerend." #loc:de734615:804a3591
+ gate_monster_attack.4.t: "Der Kongress über Monster ist abgeschlossen" #loc:74ffdf2c:533d720f
+ gate_monster_attack.4.d: "Wir haben das [concept_law] [TopScope.sLaw('selected_law').GetName] erfolgreich beschlossen und können nun Gesetze in der [concept_law_group] [GetLawGroup('lawgroup_gate_monster_hunting').GetName] beschließen." #loc:057a0907:76057fdf
+ gate_monster_attack.4.f: "Die Debatten auf dem Nationalkongress über Monster wurden mit jeder Stunde hitziger, jede Seite rang um ihre Vorstellung vom Überleben. Forscher forderten tieferes Verständnis und mahnten zu Vorsicht und Investitionen in die Erforschung der Herkunft und Schwächen der Monster. Das Militär verlangte sofortiges Handeln, schlug Präventivschläge und verstärkte Verteidigungsanlagen vor, während die Politiker darum rangen, diese Strategien mit den Bedürfnissen einer erschütterten Bevölkerung in Einklang zu bringen." #loc:b3f03cb7:557ee828
+ gate_monster_attack.4.a: "Gut, jetzt können wir dieses Problem bekämpfen." #loc:7159d856:22e45d85
+ gate_monster_attack.5.t: "$gate_monster_attack$"
+ gate_monster_attack.5.d: "Durch die steigende [concept_gate_mana_density] entstandene [GetHarvestConditionType('gate_monster_attack').GetNameNoIcon] verwüsten das Leben unserer Zivilisten im [concept_state] [TopScope.sState('monster_attack_state').GetName]. Unsere Experten haben einen #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] #yellow [TopScope.sJE('journal_entry').GetName]#!#! ins Leben gerufen, um diesem Problem künftig zu begegnen." #loc:2320a230:500c7b6e
+ gate_monster_attack.5.f: "Als das Mana in die Erde sickerte, entfesselte es eine Flut uralter, vergessener Schrecken. Aus den Spalten im Boden brach eine Horde monströser Kreaturen hervor, ihre Augen glühend von der wilden, ungezähmten Energie des Arkanen." #loc:f121cc24:25d9cf87
+ gate_monster_attack.5.a: "Wir müssen etwas tun." #loc:f9f27c8d:e756adb4

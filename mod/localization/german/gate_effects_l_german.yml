@@ -1,51 +1,54 @@
 ﻿l_german:
- effect_gate_add_magic_innovation: "[SCOPE.GetLocalVariable('added_innovation').GetValue|+=0] hinzufügen [concept_gate_magic_innovation]" #deepl:3857081723
- effect_gate_add_mana_density: "[SCOPE.GetLocalVariable('added_mana_density').GetValue|+=0] hinzufügen [concept_gate_mana_density]" #deepl:2020143488
- effect_gate_learn_magic: "[SCOPE.sCountry('gate_magic_learner').GetName] erfährt [concept_gate_magic_knowledge]" #deepl:4088060959
- effect_gate_establish_treaty: "Einrichtung von #bold [SCOPE.GetLocalVariable('gate_treaty_name').GetFlagName] #! [concept_treaty] zwischen [SCOPE.GetLocalVariable('gate_treaty_source').GetCountry.GetName] und [SCOPE.GetLocalVariable('gate_treaty_target').GetCountry.GetName]" #deepl:37883036
- effect_pops_embrace_vampirism: "Ein Teil unserer Bevölkerung nimmt [concept_gate_vampirism] an und konvertiert zur [GetCulture('vampire').GetName] Kultur und der [GetReligion('gate_lunar_masquerade').GetName] Religion." #deepl:2530809338
- effect_characters_embrace_vampirism: "Unsere Führer und Politiker nehmen [concept_gate_vampirism] an und konvertieren zur [GetCulture('vampire').GetName] Kultur und zur [GetReligion('gate_lunar_masquerade').GetName] Religion." #deepl:4229418415
- effect_gate_magic_experience: "[THIS.GetCharacter.GetFullName] erhält „[SCOPE.GetLocalVariable('added_experience').GetValue|+=0]“ [concept_gate_character_experience]" #deepl:654830044
- effect_gate_expedition_uncover: "Entdecken Sie eine neue Region des [concept_gate_expedition_map]" #deepl:3316576148
- effect_gate_expedition_open_map: "Öffnen Sie [concept_gate_expedition_map]" #deepl:2134944514
- effect_gate_expedition_change_budget: "Ändert unsere [concept_gate_expedition_budget] durch [SCOPE.GetValue('budget_change')|+=0]" #deepl:566174399
- effect_gate_expedition_start_activity: "Beginnt eine [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] für [SCOPE.GetValue('months')|0v] Monate" #deepl:2705357863
- effect_gate_start_magic_project: "Start #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! [concept_gate_project]. This project will take #v [SCOPE.GetLocalVariable('months').GetValue|0] months#! and will cost us @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v] every month"
- effect_gate_start_magic_infrastructure_project: "Start #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! [concept_gate_project]. Dieses Projekt wird [SCOPE.GetLocalVariable('construction').GetValue|0]#v #! [concept_construction] in Anspruch nehmen und uns jeden Monat @money!#r -" #deepl:2861517780
- effect_gate_stop_magic_project: "Stoppen Sie derzeit aktiv [concept_gate_project]" #deepl:753901991
- effect_gate_activate_magic_researcher: "[SCOPE.GetLocalVariable('gate_magic_researcher').GetCharacter.GetFullNameWithTitle] will become our new [concept_gate_magic_researcher]"
- effect_gate_found_arcane_council: "[THIS.GetCountry.GetName] gründet die „[concept_gate_arcane_council]“." #deepl:3518858866
- effect_gate_join_arcane_council: "[THIS.GetCountry.GetName] tritt der „[concept_gate_arcane_council]“ bei." #deepl:3903757967
- effect_gate_leave_arcane_council: "[THIS.GetCountry.GetName] verlässt die „[concept_gate_arcane_council]“." #deepl:3594380064
- effect_gate_reset_ethics: "Entferne alle [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]." #deepl:2509701990
- effect_gate_set_arcanist_traits_basic: "[THIS.GetCharacter.GetFullName] wird ein „[GetCharacterTrait('character_trait_gate_arcanist_basic').GetName]“" #deepl:3161098233
- effect_gate_set_arcanist_traits_experienced: "[THIS.GetCharacter.GetFullName] wird zum „[GetCharacterTrait('character_trait_gate_arcanist_experienced').GetName]“" #deepl:2741460078
- effect_gate_set_arcanist_traits_expert: "[THIS.GetCharacter.GetFullName] wird zum „[GetCharacterTrait('character_trait_gate_arcanist_expert').GetName]“" #deepl:112024080
+ effect_gate_add_magic_innovation: "[SCOPE.GetLocalVariable('added_innovation').GetValue|+=0] [concept_gate_magic_innovation] hinzufügen" #loc:9534e6d2:6062681b
+ effect_gate_add_mana_density: "[SCOPE.GetLocalVariable('added_mana_density').GetValue|+=0] [concept_gate_mana_density] hinzufügen" #loc:7eb8f648:6b428ee9
+ effect_gate_learn_magic: "[SCOPE.sCountry('gate_magic_learner').GetName] erlernt [concept_gate_magic_knowledge]" #loc:2b759513:ba9ef047
+ effect_gate_establish_treaty: "#bold [SCOPE.GetLocalVariable('gate_treaty_name').GetFlagName]#! als [concept_treaty] zwischen [SCOPE.GetLocalVariable('gate_treaty_source').GetCountry.GetName] und [SCOPE.GetLocalVariable('gate_treaty_target').GetCountry.GetName] schließen" #loc:c1f3691d:7110c94e
+ effect_pops_embrace_vampirism: "Ein Teil unserer Bevölkerung nimmt den [concept_gate_vampirism] an und wechselt zur Kultur [GetCulture('vampire').GetName] und zur Religion [GetReligion('gate_lunar_masquerade').GetName]" #loc:2384c817:f0dedce3
+ effect_characters_embrace_vampirism: "Unsere Anführer und Politiker nehmen den [concept_gate_vampirism] an und wechseln zur Kultur [GetCulture('vampire').GetName] und zur Religion [GetReligion('gate_lunar_masquerade').GetName]" #loc:c14fa4b1:6bf1a0cc
+ effect_gate_magic_experience: "[THIS.GetCharacter.GetFullName] erhält [SCOPE.GetLocalVariable('added_experience').GetValue|+=0] [concept_gate_character_experience]" #loc:6fdb5865:b77b6458
+ effect_gate_expedition_uncover: "Eine neue Region der [concept_gate_expedition_map] aufdecken" #loc:ff44bd1c:a6a65785
+ effect_gate_expedition_open_map: "[concept_gate_expedition_map] öffnen" #loc:322f396f:13c09a6a
+ effect_gate_expedition_change_budget: "Ändert unseren [concept_gate_expedition_budget] um [SCOPE.GetValue('budget_change')|+=0]" #loc:c60cc501:b75384f7
+ effect_gate_expedition_start_activity: "Beginnt eine [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] für [SCOPE.GetValue('months')|0v] Monate" #loc:bd5fb53f:f9673368
+ effect_gate_start_magic_project: "[concept_gate_project] #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! beginnen. Dieses Projekt dauert #v [SCOPE.GetLocalVariable('months').GetValue|0] Monate#! und kostet uns jeden Monat @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v]" #loc:e6b7c8ba:b80ef3c1
+ effect_gate_start_magic_infrastructure_project: "[concept_gate_project] #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! beginnen. Dieses Projekt erfordert #v [SCOPE.GetLocalVariable('construction').GetValue|0]#! [concept_construction] und kostet uns jeden Monat @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v]. Solange infrastrukturbezogene [Concept('concept_gate_project','$concept_gate_projects|q$')] aktiv sind, verringern sie unseren normalen [concept_construction]-Ausstoß um #v die Hälfte#!!" #loc:70794247:df91da87
+ effect_gate_stop_magic_project: "Derzeit aktives [concept_gate_project] beenden" #loc:dc85ee57:6caa1276
+ effect_gate_activate_magic_researcher: "[SCOPE.GetLocalVariable('gate_magic_researcher').GetCharacter.GetFullNameWithTitle] wird unser neuer [concept_gate_magic_researcher]" #loc:e389e9f7:d4e614fd
+ effect_gate_found_arcane_council: "[THIS.GetCountry.GetName] gründet den [concept_gate_arcane_council]." #loc:a0918c01:b549ee54
+ effect_gate_join_arcane_council: "[THIS.GetCountry.GetName] tritt dem [concept_gate_arcane_council] bei." #loc:ee235f70:6b7f1148
+ effect_gate_leave_arcane_council: "[THIS.GetCountry.GetName] verlässt den [concept_gate_arcane_council]." #loc:29fc0d29:aa15e8d4
+ effect_gate_reset_ethics: "Alle [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] entfernen." #loc:5341712f:b7053d21
+ effect_gate_set_arcanist_traits_basic: "[THIS.GetCharacter.GetFullName] wird zu: [GetCharacterTrait('character_trait_gate_arcanist_basic').GetName]" #loc:33c44139:ca76e702
+ effect_gate_set_arcanist_traits_experienced: "[THIS.GetCharacter.GetFullName] wird zu: [GetCharacterTrait('character_trait_gate_arcanist_experienced').GetName]" #loc:dd1cb7d3:f182b2c7
+ effect_gate_set_arcanist_traits_expert: "[THIS.GetCharacter.GetFullName] wird zu: [GetCharacterTrait('character_trait_gate_arcanist_expert').GetName]" #loc:42c4e1ed:a494aec7
 
- effect_gate_dungeon_start: "Beginne mit der Erkundung von #bold [SCOPE.GetLocalVariable('gate_dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon]" #deepl:1049004536
- effect_gate_dungeon_complete: "Die Untersuchung von #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon] wird abgeschlossen sein" #deepl:3819255145
- effect_gate_dungeon_advance: "Die Erkundung von #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon] schreitet zum nächsten [Concept('concept_gate_dungeon_layer','$concept_gate_dungeon_layer_simple|q$')] voran" #deepl:371214514
+ effect_gate_dungeon_start: "Erkundung des [concept_gate_dungeon]s #bold [SCOPE.GetLocalVariable('gate_dungeon').Var('name').GetFlagName]#! beginnen" #loc:496afcc7:62bbc7f7
+ effect_gate_dungeon_complete: "Die Erkundung des [concept_gate_dungeon]s #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! wird abgeschlossen" #loc:fa6b90c7:e9337805
+ effect_gate_dungeon_advance: "Die Erkundung des [concept_gate_dungeon]s #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! rückt zur nächsten [Concept('concept_gate_dungeon_layer','$concept_gate_dungeon_layer_simple|q$')] vor" #loc:ec8a5c11:6e9bd723
 
- effect_add_gate_society_harmony_progress: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_antinomian] verschoben" #deepl:3891418080
- effect_add_gate_society_harmony_progress_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_stratified]" #deepl:2259507543
- effect_add_gate_society_harmony_progress_first: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_antinomian] verschoben" #deepl:3891418080
- effect_add_gate_society_harmony_progress_first_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_stratified]" #deepl:2259507543
+ effect_add_gate_society_harmony_progress: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_antinomian]" #loc:837926b6:5297ea4d
+ effect_add_gate_society_harmony_progress_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_stratified] zurück" #loc:3d2698fc:69dc9dec
+ effect_add_gate_society_harmony_progress_first: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_antinomian]" #loc:837926b6:5297ea4d
+ effect_add_gate_society_harmony_progress_first_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_stratified] zurück" #loc:3d2698fc:69dc9dec
 
- effect_add_gate_economy_harmony_progress: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_febrile] verschoben" #deepl:3993073412
- effect_add_gate_economy_harmony_progress_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_cartelised]" #deepl:2824882651
- effect_add_gate_economy_harmony_progress_first: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_febrile] verschoben" #deepl:2247341882
- effect_add_gate_economy_harmony_progress_first_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_cartelised]" #deepl:684244546
+ effect_add_gate_economy_harmony_progress: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_febrile]" #loc:be135bd1:0519fdc1
+ effect_add_gate_economy_harmony_progress_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_cartelised] zurück" #loc:e37530f9:4d8e1b15
+ effect_add_gate_economy_harmony_progress_first: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_febrile]" #loc:a4e1d9d0:fd46f760
+ effect_add_gate_economy_harmony_progress_first_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_cartelised] zurück" #loc:b8b1332d:fdc7fc63
 
- effect_add_gate_legislative_harmony_progress: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_anaemic] verschoben" #deepl:1886031484
- effect_add_gate_legislative_harmony_progress_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_despotic]" #deepl:4178695290
- effect_add_gate_legislative_harmony_progress_first: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold  wird #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_anaemic] verschoben" #deepl:965743047
- effect_add_gate_legislative_harmony_progress_first_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold  retreats #! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_despotic]" #deepl:2852839976
+ effect_add_gate_legislative_harmony_progress: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_anaemic]" #loc:560f2b9d:8cb7f7ba
+ effect_add_gate_legislative_harmony_progress_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_despotic] zurück" #loc:fdb677f1:7599ba9b
+ effect_add_gate_legislative_harmony_progress_first: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold bewegt sich#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_anaemic]" #loc:ecb6f6bb:e1623076
+ effect_add_gate_legislative_harmony_progress_first_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold weicht#! um $VALUE|v0$ in Richtung [concept_gate_harmony_pledge_despotic] zurück" #loc:2f014bd1:12ae475f
 
- effect_gate_dungeon_party_condition_change: "[concept_gate_dungeon_party_condition] #bold erhöht #! um $VALUE|v1$" #deepl:3728303310
- effect_gate_dungeon_party_condition_change_negative: "[concept_gate_dungeon_party_condition] #bold verringert #! um $VALUE|v1$" #deepl:3001948010
+ effect_gate_dungeon_party_condition_change: "[concept_gate_dungeon_party_condition] #bold steigt#! um $VALUE|v1$" #loc:524e27f8:1391256f
+ effect_gate_dungeon_party_condition_change_negative: "[concept_gate_dungeon_party_condition] #bold sinkt#! um $VALUE|v1$" #loc:aa60fb2c:9a932464
 
- effect_gate_dungeon_party_cohesion_change: "[concept_gate_dungeon_party_cohesion] #bold erhöht #! um $VALUE|v1$" #deepl:440142178
- effect_gate_dungeon_party_cohesion_change_negative: "[concept_gate_dungeon_party_cohesion] #bold verringert #! um $VALUE|v1$" #deepl:1995143878
+ effect_gate_dungeon_party_cohesion_change: "[concept_gate_dungeon_party_cohesion] #bold steigt#! um $VALUE|v1$" #loc:0579f956:7bebfbf8
+ effect_gate_dungeon_party_cohesion_change_negative: "[concept_gate_dungeon_party_cohesion] #bold sinkt#! um $VALUE|v1$" #loc:fd572582:3dfe4bb6
 
- effect_gate_dungeon_party_renown_change: "[concept_gate_dungeon_party_renown] #bold erhöht #! um $VALUE|v1$" #deepl:3059803275
- effect_gate_dungeon_party_renown_change_negative: "[concept_gate_dungeon_party_renown] #bold verringert #! um $VALUE|v1$" #deepl:3669464879
+ effect_gate_dungeon_party_renown_change: "[concept_gate_dungeon_party_renown] #bold steigt#! um $VALUE|v1$" #loc:5f7f6a96:4d241ae6
+ effect_gate_dungeon_party_renown_change_negative: "[concept_gate_dungeon_party_renown] #bold sinkt#! um $VALUE|v1$" #loc:a751b642:f155a31c
+
+ effect_add_gate_magic_project_progress: "$pb_gate_project_progress_name$ für [JOURNAL_ENTRY.GetName] #bold steigt#! um $VALUE|v2$ %" #loc:fa9812a6:6b58974d
+ effect_add_gate_magic_project_progress_negative: "$pb_gate_project_progress_name$ für [JOURNAL_ENTRY.GetName] #bold sinkt#! um $VALUE|v2$ %" #loc:3bdc941f:bae6c8b6
