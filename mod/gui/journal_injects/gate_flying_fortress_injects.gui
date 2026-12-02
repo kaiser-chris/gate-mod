@@ -1,0 +1,112 @@
+@legend_width = 500
+@legend_height = 30
+
+#### WIDGETS
+
+flowcontainer = {
+	name = "gate_inject_flying_fortress"
+	parentanchor = hcenter
+	direction = vertical
+	spacing = 10
+
+	flowcontainer = {
+		parentanchor = hcenter
+		direction = vertical
+		visible = "[GetVariableFromGlobalVariableMap('gate_flying_fortresses', GetPlayer.GetPowerBloc.MakeScope).IsSet]"
+
+		gate_designer_model = {
+			datacontext = "[GetVariableFromGlobalVariableMap('gate_flying_fortresses', GetPlayer.GetPowerBloc.MakeScope)]"
+			blockoverride "view_size" {
+				size = { 500 400 }
+			}
+		}
+	}
+
+	flowcontainer = {
+		visible = "[GetVariableFromGlobalVariableMap('gate_flying_fortresses', GetPlayer.GetPowerBloc.MakeScope).IsSet]"
+		parentanchor = hcenter
+		direction = vertical
+		spacing = 10
+		oncreate = "[BindFoldOutContext]"
+
+		section_header_button = {
+			parentanchor = hcenter
+			onclick = "[PdxGuiFoldOut.Toggle]"
+
+			blockoverride "layout" {
+				size = { @[legend_width + 30] 38 }
+			}
+			blockoverride "onclick_showmore" {
+				visible = "[Not(PdxGuiFoldOut.IsUnfolded)]"
+			}
+			blockoverride "onclick_showless" {
+				visible = "[PdxGuiFoldOut.IsUnfolded]"
+			}
+			blockoverride "left_text" {
+				text = je_gate_flying_fortress_modules
+			}
+		}
+
+		flowcontainer = {
+			parentanchor = hcenter
+			direction = vertical
+			visible = "[PdxGuiFoldOut.IsUnfolded]"
+			datacontext = "[GetVariableFromGlobalVariableMap('gate_flying_fortresses', GetPlayer.GetPowerBloc.MakeScope).GetScriptContainer]"
+
+			gate_inject_fortress_module_stats = {
+				datacontext = "[ScriptContainer.MakeScope.Var('gate_designer_base')]"
+			}
+			flowcontainer = {
+				direction = vertical
+				spacing = 10
+				datamodel = "[ScriptContainer.MakeScope.GetList('gate_designer_selections')]"
+				item = {
+					gate_inject_fortress_module_stats = {}
+				}
+
+			}
+		}
+	}
+}
+
+types "gate_fortress_injects" {
+
+	type gate_inject_fortress_module_stats = flowcontainer {
+		direction = vertical
+		background = {
+			using = entry_bg_fancy_dark
+			alpha = 0.6
+		}
+
+		widget = {
+			size = { 500 45 }
+			background = {
+				using = default_header_bg
+				using = entry_bg_mask_top
+				margin = { -4 0 }
+				margin_top = -2
+			}
+
+			textbox = {
+				margin = { 20 0 }
+				size = { 500 45 }
+				align = nobaseline
+				using = elide_fontsize_min
+				text = "[GetStaticModifier(Scope.Var('modifier').GetFlagName).GetName]"
+			}
+		}
+
+		flowcontainer = {
+			datamodel = "[GetStaticModifier(Scope.Var('modifier').GetFlagName).GetEntries]"
+			direction = vertical
+			item = {
+				gate_designer_stat = {
+					blockoverride "single_stat_size" {
+						size = { 500 45 }
+					}
+				}
+			}
+		}
+	}
+
+}

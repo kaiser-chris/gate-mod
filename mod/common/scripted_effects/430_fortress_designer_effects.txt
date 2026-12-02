@@ -1,61 +1,70 @@
 ﻿setup_gate_fortress_designer = {
-    # Create or edit a fortress
-    create_container = {
-        parent = power_bloc # bound to the power bloc
-        tags = { gate_mod gate_flying_fortress }
-        save_scope_as = fortress
-    }
+    custom_tooltip = {
+        text = effect_gate_open_fortress_designer
 
-    # Clean up potential old orphaned fortress design
-    if = {
-        limit = {
-            has_variable = gate_flying_fortress_temp
-            NOT = {
-                var:gate_flying_fortress_temp ?= "global_variable_map(gate_flying_fortresses|power_bloc)"
+        # Open the designer
+        set_variable = gate_flying_fortress_designer
+
+        # Create or edit a fortress
+        create_container = {
+            parent = power_bloc # bound to the power bloc
+            tags = { gate_mod gate_flying_fortress }
+            save_scope_as = fortress
+        }
+
+        # Clean up potential old orphaned fortress design
+        if = {
+            limit = {
+                has_variable = gate_flying_fortress_temp
+                NOT = {
+                    var:gate_flying_fortress_temp ?= {
+                        "global_variable_map(gate_flying_fortresses|power_bloc)" ?= this
+                    }
+                }
+            }
+            var:gate_flying_fortress_temp ?= {
+                destroy_container = yes
             }
         }
-        var:gate_flying_fortress_temp ?= {
-            destroy_container = yes
-        }
-    }
 
-    # Save temporary variable
-    set_variable = {
-        name = gate_flying_fortress_temp
-        value = scope:fortress
+        # Save temporary variable
+        set_variable = {
+            name = gate_flying_fortress_temp
+            value = scope:fortress
+        }
+        scope:fortress ?= {
+            create_gate_designer_element = {
+                name = gate_designer_fortress_base_name
+                desc = gate_designer_fortress_base_desc
+                element = gate_designer_fortress_base
+                modifier = gate_designer_fortress_base_modifier
+                is_base = yes
+            }
+            create_gate_designer_element = {
+                name = gate_designer_fortress_armored_name
+                desc = gate_designer_fortress_armored_desc
+                element = gate_designer_fortress_armored
+                modifier = gate_designer_fortress_armored_modifier
+                is_base = no
+            }
+            create_gate_designer_element = {
+                name = gate_designer_fortress_cannons_name
+                desc = gate_designer_fortress_cannons_desc
+                element = gate_designer_fortress_cannons
+                modifier = gate_designer_fortress_cannons_modifier
+                is_base = no
+            }
+            create_gate_designer_element = {
+                name = gate_designer_fortress_weather_name
+                desc = gate_designer_fortress_weather_desc
+                element = gate_designer_fortress_weather
+                modifier = gate_designer_fortress_weather_modifier
+                is_base = no
+            }
+            select_gate_fortress_designer_entity = yes
+        }
+        reset_gate_fortress_designer_selections = yes
     }
-    scope:fortress = {
-        create_gate_designer_element = {
-            name = gate_designer_fortress_base_name
-            desc = gate_designer_fortress_base_desc
-            element = gate_designer_fortress_base
-            modifier = gate_designer_fortress_base_modifier
-            is_base = yes
-        }
-        create_gate_designer_element = {
-            name = gate_designer_fortress_armored_name
-            desc = gate_designer_fortress_armored_desc
-            element = gate_designer_fortress_armored
-            modifier = gate_designer_fortress_armored_modifier
-            is_base = no
-        }
-        create_gate_designer_element = {
-            name = gate_designer_fortress_cannons_name
-            desc = gate_designer_fortress_cannons_desc
-            element = gate_designer_fortress_cannons
-            modifier = gate_designer_fortress_cannons_modifier
-            is_base = no
-        }
-        create_gate_designer_element = {
-            name = gate_designer_fortress_weather_name
-            desc = gate_designer_fortress_weather_desc
-            element = gate_designer_fortress_weather
-            modifier = gate_designer_fortress_weather_modifier
-            is_base = no
-        }
-        select_gate_fortress_designer_entity = yes
-    }
-    reset_gate_fortress_designer_selections = yes
 }
 
 select_gate_fortress_designer_entity = {
@@ -190,11 +199,11 @@ reset_gate_fortress_designer_selections = {
             clear_variable_list = gate_designer_selections
             save_scope_as = temp_fortress
         }
-        "global_variable_map(gate_flying_fortresses|root.power_bloc)" = {
+        "global_variable_map(gate_flying_fortresses|root.power_bloc)" ?= {
             every_in_list = {
                 variable = gate_designer_selections
                 save_scope_as = temp_existing_selection
-                scope:temp_fortress = {
+                scope:temp_fortress ?= {
                     random_in_list = {
                         variable = gate_designer_choices
                         limit = {

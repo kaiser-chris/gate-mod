@@ -130,8 +130,12 @@ types selector_shared {
         hbox = {
             spacing = 15
             gate_designer_controls = {}
-            gate_designer_model = {}
-            gate_designer_stats = {}
+            gate_designer_model = {
+                datacontext = "[Country.MakeScope.Var('gate_flying_fortress_temp')]"
+            }
+            gate_designer_stats = {
+                datacontext = "[Country.MakeScope.Var('gate_flying_fortress_temp').GetScriptContainer]"
+            }
         }
 
         gate_designer_footer = {}
@@ -180,7 +184,9 @@ types selector_shared {
     }
 
     type gate_designer_model_view = cameracontrolwidget {
-        size = { @designer_window_model_width @designer_window_model_height }
+        block "model_view_size" {
+            size = { @designer_window_model_width @designer_window_model_height }
+        }
 
         gfxtype = jomini_entitygfx_sprite
         block "entity" {
@@ -202,11 +208,18 @@ types selector_shared {
     }
 
     type gate_designer_model = widget {
-        size = { @designer_window_model_width @designer_window_model_height }
+        block "view_size" {
+            size = { @designer_window_model_width @designer_window_model_height }
+        }
 
         gate_designer_model_view = {
+            blockoverride "model_view_size" {
+                block "view_size" {
+                    size = { @designer_window_model_width @designer_window_model_height }
+                }
+            }
             blockoverride "entity" {
-                entity_instance = "[Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_entity').GetFlagName]"
+                entity_instance = "[Scope.Var('gate_designer_entity').GetFlagName]"
             }
         }
 
@@ -220,7 +233,7 @@ types selector_shared {
             align = center
             parentanchor = hcenter|bottom
             position = { 0 -20 }
-            raw_text = "#debug [Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_entity').GetFlagName]#!"
+            raw_text = "#debug [Scope.Var('gate_designer_entity').GetFlagName]#!"
             background = {
                 using = entry_bg_fancy_dark
                 alpha = 1
@@ -244,7 +257,9 @@ types selector_shared {
     }
 
     type gate_designer_stats = scrollarea {
-        size = { @designer_window_stats_width @designer_window_stats_height }
+        block "stats_size" {
+            size = { @designer_window_stats_width @designer_window_stats_height }
+        }
 
         scrollbarpolicy_horizontal = always_off
         scrollbarpolicy_vertical = as_needed
@@ -259,11 +274,11 @@ types selector_shared {
                 spacing = 10
                 layoutpolicy_vertical = expanding
                 gate_designer_module_stats = {
-                    datacontext = "[Country.MakeScope.Var('gate_flying_fortress_temp').Var('gate_designer_base')]"
+                    datacontext = "[ScriptContainer.MakeScope.Var('gate_designer_base')]"
                 }
                 vbox = {
                     spacing = 10
-                    datamodel = "[Country.MakeScope.Var('gate_flying_fortress_temp').GetList('gate_designer_selections')]"
+                    datamodel = "[ScriptContainer.MakeScope.GetList('gate_designer_selections')]"
                     item = {
                         gate_designer_module_stats = {}
                     }
@@ -363,7 +378,9 @@ types selector_shared {
         }
 
         widget = {
-            size = { 270 45 }
+            block "single_stat_size" {
+                size = { 270 45 }
+            }
             background = {
                 using = default_header_bg
                 using = entry_bg_mask_top
@@ -373,7 +390,9 @@ types selector_shared {
 
             textbox = {
                 margin = { 20 0 }
-                size = { 270 45 }
+                block "single_stat_size" {
+                    size = { 270 45 }
+                }
                 align = nobaseline
                 using = elide_fontsize_min
                 text = "[GetStaticModifier(Scope.Var('modifier').GetFlagName).GetName]"
@@ -391,7 +410,9 @@ types selector_shared {
 
     type gate_designer_stat = widget {
         parentanchor = left
-        size = { 270 45 }
+        block "single_stat_size" {
+            size = { 270 45 }
+        }
         tooltip = gg_designer_modifier_tooltip
 
         hbox = {

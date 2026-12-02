@@ -172,4 +172,61 @@
         }
     }
 
+    type gate_select_flying_fotress_station_window = gate_selector_window_single_element {
+        datacontext = "[GetScriptedGui('gg_selector_flying_fortress_window')]"
+
+        blockoverride "selector_visibility" {
+            visible = "[ScriptedGui.IsValid(GuiScope.SetRoot(Country.MakeScope).End)]"
+        }
+        blockoverride "selector_title" {
+            text = gg_selector_flying_fortress_title
+        }
+        blockoverride "selector_sub_title" {
+            text = gg_selector_flying_fortress_sub_title
+        }
+        blockoverride "first_line_position" {
+            position = { 0 14 }
+        }
+        blockoverride "selector_button_close" {
+            onclick = "[ScriptedGui.Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+        }
+        blockoverride "selector_content" {
+            gate_selector_categories = {
+                visible = "[Country.GetPowerBloc.IsValid]"
+
+                blockoverride "categories_datamodel" {
+                    datamodel = "[Country.GetPowerBloc.GetMembers]"
+                }
+                blockoverride "category_name" {
+                    text = "[Country.GetNameNoFormatting]"
+                }
+                blockoverride "selector_datamodel" {
+                    datamodel = "[Country.AccessStates]"
+                }
+                blockoverride "selector_element_content" {
+                    gate_selector_state_element = {}
+                }
+                blockoverride "selector_element_button" {
+                    datacontext = "[GetScriptedGui('gg_selector_flying_fortress_select')]"
+                    enabled = "[ScriptedGui.IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('state', State.MakeScope).End)]"
+                    onclick = "[ScriptedGui.Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('state', State.MakeScope).End)]"
+                    tooltip = gg_selector_flying_fortress_select
+                }
+            }
+        }
+        blockoverride "selector_sort_buttons" {
+            gate_selector_state_sort_buttons = {
+                blockoverride "sort_button_population" {
+                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_population')]"
+                }
+                blockoverride "sort_button_infrastructure" {
+                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_infrastructure')]"
+                }
+                blockoverride "sort_button_arable_land" {
+                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_arable_land')]"
+                }
+            }
+        }
+    }
+
 }

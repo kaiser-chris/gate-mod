@@ -121,6 +121,10 @@
     # Blocks
     # - selector_sort_buttons
     # - selector_datamodel
+    # - selector_element_context
+    # - selector_element_content
+    # - selector_element_button
+    # - selector_content
     type gate_selector_window_single_element = gate_selector_window {
         blockoverride "selector_window_size" {
             size = { 650 600 }
@@ -144,40 +148,42 @@
                 scrollwidget = {
                     vbox = {
                         margin = { 10 10 }
-                        vbox = {
-                            layoutpolicy_horizontal = expanding
-                            spacing = 5
-                            block "selector_datamodel" {
+                        block "selector_content" {
+                            vbox = {
+                                layoutpolicy_horizontal = expanding
+                                spacing = 5
+                                block "selector_datamodel" {
 
-                            }
+                                }
 
-                            item = {
-                                hbox = {
-                                    block "selector_element_context" {
+                                item = {
+                                    hbox = {
+                                        block "selector_element_context" {
 
-                                    }
-
-                                    block "selector_element_size" {
-                                        minimumsize = { -1 70 }
-                                        maximumsize = { -1 70 }
-                                        margin = { 10 10 }
-                                    }
-                                    layoutpolicy_horizontal = expanding
-                                    using = entry_bg_fancy
-                                    spacing = 10
-
-                                    block "selector_element_content" {
-                                        expand = { }
-                                    }
-
-                                    button_icon_move_right = {
-                                        size = { 30 50 }
-                                        block "selector_element_button" { }
-                                        using = tooltip_above
-                                        blockoverride "icon_size" {
-                                            size = { 30 75% }
                                         }
-                                        using = tooltip_nw
+
+                                        block "selector_element_size" {
+                                            minimumsize = { -1 70 }
+                                            maximumsize = { -1 70 }
+                                            margin = { 10 10 }
+                                        }
+                                        layoutpolicy_horizontal = expanding
+                                        using = entry_bg_fancy
+                                        spacing = 10
+
+                                        block "selector_element_content" {
+                                            expand = { }
+                                        }
+
+                                        button_icon_move_right = {
+                                            size = { 30 50 }
+                                            block "selector_element_button" { }
+                                            using = tooltip_above
+                                            blockoverride "icon_size" {
+                                                size = { 30 75% }
+                                            }
+                                            using = tooltip_nw
+                                        }
                                     }
                                 }
                             }
@@ -703,6 +709,84 @@
         margin_left = 10
         margin_right = 10
         elide = right
+    }
+
+    type gate_selector_categories = vbox {
+        layoutpolicy_horizontal = expanding
+        spacing = 5
+        block "categories_datamodel" {
+
+        }
+
+        item = {
+            gate_selector_category = {}
+        }
+    }
+
+
+    type gate_selector_category = vbox {
+        layoutpolicy_horizontal = expanding
+        spacing = 5
+        oncreate = "[BindFoldOutContext]"
+
+        section_header_button = {
+            onclick = "[PdxGuiFoldOut.Toggle]"
+
+            blockoverride "layout" {
+                size = { 100% 38 }
+            }
+            blockoverride "onclick_showmore" {
+                visible = "[Not(PdxGuiFoldOut.IsUnfolded)]"
+            }
+            blockoverride "onclick_showless" {
+                visible = "[PdxGuiFoldOut.IsUnfolded]"
+            }
+            blockoverride "left_text" {
+                block "category_name" {
+                    raw_text = "#debug category_name#!"
+                }
+            }
+        }
+
+        vbox = {
+            layoutpolicy_horizontal = expanding
+            spacing = 5
+            visible = "[PdxGuiFoldOut.IsUnfolded]"
+            block "selector_datamodel" {
+
+            }
+
+            item = {
+                hbox = {
+                    block "selector_element_context" {
+
+                    }
+
+                    block "selector_element_size" {
+                        minimumsize = { -1 70 }
+                        maximumsize = { -1 70 }
+                        margin = { 10 10 }
+                    }
+                    layoutpolicy_horizontal = expanding
+                    using = entry_bg_fancy
+                    spacing = 10
+
+                    block "selector_element_content" {
+                        expand = { }
+                    }
+
+                    button_icon_move_right = {
+                        size = { 30 50 }
+                        block "selector_element_button" { }
+                        using = tooltip_above
+                        blockoverride "icon_size" {
+                            size = { 30 75% }
+                        }
+                        using = tooltip_nw
+                    }
+                }
+            }
+        }
     }
 
 }

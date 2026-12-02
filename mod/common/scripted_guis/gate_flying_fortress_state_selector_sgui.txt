@@ -1,0 +1,63 @@
+﻿gg_selector_flying_fortress_window = {
+    scope = country
+
+    is_valid = {
+        AND = {
+            has_variable = gate_flying_fortress_state_selector
+            exists = power_bloc
+        }
+    }
+
+    effect = {
+        # Close window
+        remove_variable = gate_flying_fortress_state_selector
+    }
+}
+
+gg_selector_flying_fortress_select = {
+    scope = country
+
+    saved_scopes = {
+        state
+    }
+
+    is_valid = {
+        exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
+        scope:state ?= {
+            NOR = {
+                has_variable = gate_flying_fortress_entity
+                has_variable = gate_flying_fortress_bloc
+            }
+        }
+    }
+
+    effect = {
+        power_bloc = {
+            every_power_bloc_member = {
+                every_scope_state = {
+                    limit = {
+                        OR = {
+                            has_variable = gate_flying_fortress_entity
+                            has_variable = gate_flying_fortress_bloc
+                        }
+                    }
+                    remove_variable = gate_flying_fortress_entity
+                    remove_variable = gate_flying_fortress_bloc
+                }
+            }
+        }
+        scope:state = {
+            set_variable = {
+                name = gate_flying_fortress_entity
+                value = "global_variable_map(gate_flying_fortresses|root.power_bloc).var:gate_designer_entity"
+            }
+            set_variable = {
+                name = gate_flying_fortress_bloc
+                value = root.power_bloc
+            }
+        }
+
+        # Close window
+        remove_variable = gate_flying_fortress_state_selector
+    }
+}

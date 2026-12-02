@@ -400,13 +400,15 @@ debug_decision_gate_open_fortress_designer = {
 	}
 
 	possible = {
-		NOT = {
-			has_variable = gate_flying_fortress_designer
+		custom_tooltip = {
+			text = trigger_gate_fortress_designer_open
+			NOT = {
+				has_variable = gate_flying_fortress_designer
+			}
 		}
 	}
 
 	when_taken = {
-		set_variable = gate_flying_fortress_designer
 		setup_gate_fortress_designer = yes
 	}
 

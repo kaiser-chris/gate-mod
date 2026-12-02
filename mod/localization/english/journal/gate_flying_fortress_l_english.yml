@@ -1,0 +1,20 @@
+﻿l_english:
+# Decision
+ decision_gate_create_flying_fortress: "Create $concept_gate_flying_fortress$"
+ decision_gate_create_flying_fortress_desc: "Create a new [concept_gate_flying_fortress] for your [concept_power_bloc]."
+# Journal Entry
+ je_gate_flying_fortress: "Flying Fortress"
+ je_gate_flying_fortress_reason: "$concept_gate_flying_fortress_desc$" #TODO: je_gate_flying_fortress_reason
+ je_gate_flying_fortress_modules: "$concept_gate_flying_fortress_modules$"
+ je_gate_flying_fortress_map_legend_fortress: "[concept_gate_flying_fortress]"
+ je_gate_flying_fortress_map_legend_bloc: "[concept_power_bloc_member]"
+ je_gate_flying_fortress_map_tooltip_fortress: "#header [THIS.GetState.GetName]#!\nOur [concept_gate_flying_fortress] is stationed in this state."
+ je_gate_flying_fortress_map_tooltip_bloc: "#header [THIS.GetState.GetName]#!\nThis is state is owned by [THIS.GetState.GetCountry.GetName] a [concept_power_bloc_member]."
+ sb_gate_flying_fortress_modify_name: "Modify $concept_gate_flying_fortress$"
+ sb_gate_flying_fortress_modify_desc: "Modify the [concept_gate_flying_fortress] of your [concept_power_bloc]."
+ sb_gate_flying_fortress_station_name: "Station $concept_gate_flying_fortress$"
+ sb_gate_flying_fortress_station_desc: "Move the [concept_gate_flying_fortress] to a new [concept_state]."
+# Effects & Triggers
+ effect_gate_open_fortress_designer: "Open [concept_gate_flying_fortress] designer"
+ trigger_gate_fortress_designer_open: "The fortress designer is not already open"
+ trigger_gate_fortress_selector_open: "The fortress location selector is not already open"

@@ -10,38 +10,15 @@
 	}
 
 	possible = {
-		NOT = {
-			has_variable = gate_flying_fortress_designer
+		custom_tooltip = {
+			text = trigger_gate_fortress_designer_open
+			NOT = {
+				has_variable = gate_flying_fortress_designer
+			}
 		}
 	}
 
 	when_taken = {
-		set_variable = gate_flying_fortress_designer
-		setup_gate_fortress_designer = yes
-	}
-
-	ai_chance = {
-		value = 0
-	}
-}
-
-decision_gate_edit_flying_fortress = {
-	is_shown = {
-		power_bloc ?= {
-			modifier:power_bloc_gate_flying_fortress_modules > 0
-		}
-		is_power_bloc_leader = yes
-		exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
-	}
-
-	possible = {
-		NOT = {
-			has_variable = gate_flying_fortress_designer
-		}
-	}
-
-	when_taken = {
-		set_variable = gate_flying_fortress_designer
 		setup_gate_fortress_designer = yes
 	}
 
