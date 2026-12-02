@@ -19,6 +19,33 @@ flowcontainer = {
 			blockoverride "view_size" {
 				size = { 500 400 }
 			}
+
+			gate_inject_fortress_location = {
+				visible = "[And(
+				    Scope.Var('location').IsSet,
+				    Scope.Var('location').GetState.IsValid
+				)]"
+				blockoverride "location_text" {
+					text = je_gate_flying_fortress_location
+				}
+			}
+			gate_inject_fortress_location = {
+				visible = "[Not(And(
+				    Scope.Var('location').IsSet,
+				    Scope.Var('location').GetState.IsValid
+				))]"
+				blockoverride "location_text" {
+					text = je_gate_flying_fortress_no_location
+				}
+				icon = {
+					size = { 25 25 }
+					texture = gfx/interface/icons/generic_icons/warning.dds
+					parentanchor = top|left
+					position = { -5 -2 }
+				}
+			}
+
+			gate_inject_fortress_buttons = {}
 		}
 	}
 
@@ -26,7 +53,7 @@ flowcontainer = {
 		visible = "[GetVariableFromGlobalVariableMap('gate_flying_fortresses', GetPlayer.GetPowerBloc.MakeScope).IsSet]"
 		parentanchor = hcenter
 		direction = vertical
-		spacing = 10
+		spacing = 5
 		oncreate = "[BindFoldOutContext]"
 
 		section_header_button = {
@@ -58,7 +85,6 @@ flowcontainer = {
 			}
 			flowcontainer = {
 				direction = vertical
-				spacing = 10
 				datamodel = "[ScriptContainer.MakeScope.GetList('gate_designer_selections')]"
 				item = {
 					gate_inject_fortress_module_stats = {}
@@ -104,6 +130,52 @@ types "gate_fortress_injects" {
 					blockoverride "single_stat_size" {
 						size = { 500 45 }
 					}
+				}
+			}
+		}
+	}
+
+	type gate_inject_fortress_location = textbox {
+		autoresize = yes
+		multiline = yes
+		maximumsize = { 200 -1 }
+		parentanchor = top|right
+		position = { -15 15 }
+		margin = { 20 10 }
+
+		background = {
+			using = entry_bg_fancy_dark
+			alpha = 1
+		}
+
+		block "location_text" {
+			raw_text = "#debug location_text#!"
+		}
+	}
+
+	type gate_inject_fortress_buttons = flowcontainer {
+		direction = vertical
+		parentanchor = top|left
+		position = { 15 15 }
+		spacing = 5
+		datamodel = "[JournalEntry.GetScriptedButtons]"
+
+		item = {
+			button_icon_round_action = {
+				size = { 50 50 }
+				blockoverride "icon" {
+					texture = "[ScriptedButton.GetIcon]"
+				}
+				blockoverride "icon_size" {
+					size = { 70% 70% }
+				}
+				tooltip = "SCRIPTED_ACTION_TOOLTIP"
+				enabled = "[IsValid(ScriptedButton.ExecuteEffect)]"
+				onclick = "[Execute(ScriptedButton.ExecuteEffect)]"
+
+				icon = {
+					visible = "[ScriptedButton.IsSelected]"
+					using = highlighted_circle_selection_small
 				}
 			}
 		}

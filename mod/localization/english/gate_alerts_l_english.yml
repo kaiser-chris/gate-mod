@@ -1,7 +1,9 @@
 ﻿l_english:
+# Alert Groups
  ag_gate_alerts_name: "Manaflow Alerts"
  ag_gate_alerts_desc: "These are alerts from the mod #header $dlc_magic_gate$#!"
  ag_gate_alerts_tooltip: "These are alerts from the mod #header Manaflow#!"
+## Alerts
  alert_has_maximum_magic_innovation_alert_name: "Maximum Magical Innovation"
  alert_has_maximum_magic_innovation_alert_desc: "We have reached our maximum of [concept_gate_magic_innovation]. As such, any [concept_gate_magic_innovation] we are generating will be #v lost#!."
  alert_has_maximum_magic_innovation_alert_hint: "You use [concept_gate_magic_innovation] to unlock [concept_gate_magic_technology] in the Magic Technology Panel."
@@ -32,3 +34,20 @@
  alert_alert_gate_project_no_activity_hint: "These focused research efforts unlock magical enhancements that uplift industry, society, and infrastructure, forging a path toward a more enchanted future."
  alert_alert_gate_project_no_activity_action: "$gg_panel_base_action$"
  alert_gate_project_no_activity_setting_name: "No [concept_gate_project]"
+## Flying Fortress
+ gate_open_fortress_journal_action: "$je_gate_flying_fortress$ Journal Entry"
+ alert_alert_gate_flying_fortress_unused_slots_name: "Unused [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')]"
+ alert_alert_gate_flying_fortress_unused_slots_desc: "We can modify our [concept_gate_flying_fortress] and have unused [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')]."
+ alert_alert_gate_flying_fortress_unused_slots_hint: "As the [concept_power_bloc_leader] you can modify the [concept_gate_flying_fortress] in the #yellow;tooltip:[GetPlayerJournalEntry('je_gate_flying_fortress').GetTooltipTag],blank_tt,JournalEntryTooltip [GetPlayerJournalEntry('je_gate_flying_fortress').GetName]#! [concept_journal_entry]."
+ alert_alert_gate_flying_fortress_unused_slots_action: "$gate_open_fortress_journal_action$"
+ alert_gate_flying_fortress_unused_slots_setting_name: "Unused [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')]"
+ alert_alert_gate_flying_fortress_can_construct_name: "Can construct [concept_gate_flying_fortress]"
+ alert_alert_gate_flying_fortress_can_construct_desc: "We can now construct a [concept_gate_flying_fortress]."
+ alert_alert_gate_flying_fortress_can_construct_hint: "You can start constructing your [concept_gate_flying_fortress] using the #yellow;tooltip:[GetRawTextTooltipTag('decision_gate_create_flying_fortress_desc')] $decision_gate_create_flying_fortress$#! [concept_decision]."
+ alert_alert_gate_flying_fortress_can_construct_action: "$je_gate_flying_fortress$ Journal Entry"
+ alert_gate_flying_fortress_can_construct_setting_name: "Construct [concept_gate_flying_fortress]"
+ alert_alert_gate_flying_fortress_no_location_name: "Unstationed [concept_gate_flying_fortress]"
+ alert_alert_gate_flying_fortress_no_location_desc: "Our [concept_gate_flying_fortress] is not stationed anywhere."
+ alert_alert_gate_flying_fortress_no_location_hint: "As the [concept_power_bloc_leader] you can station the [concept_gate_flying_fortress] in the #yellow;tooltip:[GetPlayerJournalEntry('je_gate_flying_fortress').GetTooltipTag],blank_tt,JournalEntryTooltip [GetPlayerJournalEntry('je_gate_flying_fortress').GetName]#! [concept_journal_entry]."
+ alert_alert_gate_flying_fortress_no_location_action: "$gate_open_fortress_journal_action$"
+ alert_gate_flying_fortress_no_location_setting_name: "Unused [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')]"

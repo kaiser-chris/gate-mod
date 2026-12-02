@@ -5,7 +5,10 @@
 # Journal Entry
  je_gate_flying_fortress: "Flying Fortress"
  je_gate_flying_fortress_reason: "$concept_gate_flying_fortress_desc$" #TODO: je_gate_flying_fortress_reason
+ je_gate_flying_fortress_invalid_conclusion_desc: "We are no longer the [concept_power_bloc_leader] or removed all [GetPowerBlocPrincipleGroup('principle_group_gate_flying_fortress')] [concept_power_bloc_principle_group] levels"
  je_gate_flying_fortress_modules: "$concept_gate_flying_fortress_modules$"
+ je_gate_flying_fortress_location: "Stationed in [Scope.Var('location').GetState.GetName] by [Scope.Var('location').GetState.GetOwner.GetName]."
+ je_gate_flying_fortress_no_location: "Not stationed anywhere."
  je_gate_flying_fortress_map_legend_fortress: "[concept_gate_flying_fortress]"
  je_gate_flying_fortress_map_legend_bloc: "[concept_power_bloc_member]"
  je_gate_flying_fortress_map_tooltip_fortress: "#header [THIS.GetState.GetName]#!\nOur [concept_gate_flying_fortress] is stationed in this state."
@@ -16,5 +19,9 @@
  sb_gate_flying_fortress_station_desc: "Move the [concept_gate_flying_fortress] to a new [concept_state]."
 # Effects & Triggers
  effect_gate_open_fortress_designer: "Open [concept_gate_flying_fortress] designer"
- trigger_gate_fortress_designer_open: "The fortress designer is not already open"
- trigger_gate_fortress_selector_open: "The fortress location selector is not already open"
+ trigger_gate_fortress_designer_open: "The fortress designer is #bold not#! already open"
+ trigger_gate_fortress_designer_cooldown_on: "The fortress was recently modified and you won't be able to modify it for another #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_modify_cooldown'))]#!"
+ trigger_gate_fortress_designer_cooldown_off: "The fortress has #bold not#! been modified recently"
+ trigger_gate_fortress_selector_open: "The fortress location selector is #bold not#! already open"
+ trigger_gate_fortress_selector_cooldown_on: "The fortress was recently moved and won't be able to move it for another #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_move_cooldown'))]#!"
+ trigger_gate_fortress_selector_cooldown_off: "The fortress has #bold not#! been moved recently"

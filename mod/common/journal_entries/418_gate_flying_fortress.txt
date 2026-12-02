@@ -8,8 +8,17 @@
 		always = yes
 	}
 
-	scripted_button = sb_gate_flying_fortress_station
 	scripted_button = sb_gate_flying_fortress_modify
+	scripted_button = sb_gate_flying_fortress_station
+
+	immediate = {
+		scope:journal_entry = {
+			set_variable = com_hide_scripted_buttons
+		}
+		power_bloc = {
+			save_scope_as = power_bloc
+		}
+	}
 
 	widget = {
 		gui = gui/journal_injects/gate_flying_fortress_injects.gui
@@ -21,53 +30,55 @@
 		if = {
 			limit = {
 				has_variable = gate_flying_fortress_entity
-				var:gate_flying_fortress_bloc ?= owner.power_bloc
+				var:gate_flying_fortress_bloc ?= {
+					scope:power_bloc ?= this
+				}
 			}
 			# The current location of the fortress is marked blue
 			value = gate_map_mode_flying_fortress_location
 		}
-		# else_if = {
-		# 	limit = {
-		# 		scope:journal_entry = {
-		# 			owner.power_bloc ?= {
-		# 				any_power_bloc_member = {
-		# 					any_scope_state = {
-		# 						this = root
-		# 					}
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	# Member states are marked green
-		# 	value = gate_map_mode_flying_fortress_bloc
-		# }
+		else_if = {
+			limit = {
+				scope:power_bloc ?= {
+					any_power_bloc_member = {
+						any_scope_state = {
+							this = root
+						}
+					}
+				}
+			}
+			# Member states are marked green
+			value = gate_map_mode_flying_fortress_bloc
+		}
 	}
 
 	map_tooltip = {
 		if = {
 			limit = {
 				has_variable = gate_flying_fortress_entity
-				var:gate_flying_fortress_bloc ?= owner.power_bloc
+				var:gate_flying_fortress_bloc ?= {
+					scope:power_bloc ?= this
+				}
 			}
 			custom_tooltip_no_bullet = je_gate_flying_fortress_map_tooltip_fortress
 		}
-		# else_if = {
-		# 	limit = {
-		# 		owner.power_bloc ?= {
-		# 			any_power_bloc_member = {
-		# 				any_scope_state = {
-		# 					this = root
-		# 				}
-		# 			}
-		# 		}
-		# 	}
-		# 	custom_tooltip_no_bullet = je_gate_flying_fortress_map_tooltip_bloc
-		# }
+		else_if = {
+			limit = {
+				scope:power_bloc ?= {
+					any_power_bloc_member = {
+						any_scope_state = {
+							this = root
+						}
+					}
+				}
+			}
+			custom_tooltip_no_bullet = je_gate_flying_fortress_map_tooltip_bloc
+		}
 	}
 
 	outcome = {
 		flags = { hidden invalid_outcome }
-		conclusion_desc = je_standard_failure_conclusion_desc
+		conclusion_desc = je_gate_flying_fortress_invalid_conclusion_desc
 		trigger = {
 			# Remove JE if power bloc leader changes
 			# or there is no longer a fortress

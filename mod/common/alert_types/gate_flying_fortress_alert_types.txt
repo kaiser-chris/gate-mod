@@ -1,0 +1,75 @@
+﻿alert_gate_flying_fortress_unused_slots = {
+	script_context = player_country
+	texture = gfx/interface/icons/event_icons/event_gate_flying_fortress.dds
+
+	valid = {
+		is_power_bloc_leader = yes
+		exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
+		"global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
+			gate_fortress_available_modules > gate_fortress_selected_modules
+		}
+		NOT = {
+			has_variable = gate_fortress_modify_cooldown
+		}
+		has_journal_entry = je_gate_flying_fortress
+	}
+
+	type = alert
+
+	alert_group = gate_alerts
+
+	color = yellow
+}
+
+alert_gate_flying_fortress_can_construct = {
+	script_context = player_country
+	texture = gfx/interface/icons/event_icons/event_gate_flying_fortress.dds
+
+	valid = {
+		power_bloc ?= {
+			modifier:power_bloc_gate_flying_fortress_modules > 0
+		}
+		is_power_bloc_leader = yes
+		NOT = {
+			exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
+		}
+	}
+
+	type = alert
+
+	open_panel = journal|inactive_journal_entries
+
+	alert_group = gate_alerts
+
+	color = green
+}
+
+alert_gate_flying_fortress_no_location = {
+	script_context = player_country
+	texture = gfx/interface/icons/event_icons/event_gate_flying_fortress.dds
+
+	valid = {
+		is_power_bloc_leader = yes
+		exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
+		"global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
+			OR = {
+				NOT = {
+					has_variable = location
+				}
+				NOT = {
+					exists = var:location
+				}
+			}
+		}
+		NOT = {
+			has_variable = gate_fortress_move_cooldown
+		}
+		has_journal_entry = je_gate_flying_fortress
+	}
+
+	type = alert
+
+	alert_group = gate_alerts
+
+	color = yellow
+}

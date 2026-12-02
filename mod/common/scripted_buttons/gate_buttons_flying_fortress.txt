@@ -1,9 +1,14 @@
 ﻿sb_gate_flying_fortress_modify = {
 	name = sb_gate_flying_fortress_modify_name
 	desc = sb_gate_flying_fortress_modify_desc
+	icon = "gfx/interface/buttons/button_icons/edit.dds"
 
 	effect = {
 		setup_gate_fortress_designer = yes
+	}
+
+	selected = {
+		has_variable = gate_flying_fortress_designer
 	}
 
 	possible = {
@@ -11,6 +16,21 @@
 			text = trigger_gate_fortress_designer_open
 			NOT = {
 				has_variable = gate_flying_fortress_designer
+			}
+		}
+		trigger_if = {
+			limit = {
+				has_variable = gate_fortress_modify_cooldown
+			}
+			custom_tooltip = {
+				text = trigger_gate_fortress_designer_cooldown_on
+				always = no
+			}
+		}
+		trigger_else = {
+			custom_tooltip = {
+				text = trigger_gate_fortress_designer_cooldown_off
+				always = yes
 			}
 		}
 	}
@@ -27,9 +47,14 @@
 sb_gate_flying_fortress_station = {
 	name = sb_gate_flying_fortress_station_name
 	desc = sb_gate_flying_fortress_station_desc
+	icon = "gfx/interface/buttons/button_icons/location_finder.dds"
 
 	effect = {
 		set_variable = gate_flying_fortress_state_selector
+	}
+
+	selected = {
+		has_variable = gate_flying_fortress_state_selector
 	}
 
 	possible = {
@@ -37,6 +62,21 @@ sb_gate_flying_fortress_station = {
 			text = trigger_gate_fortress_selector_open
 			NOT = {
 				has_variable = gate_flying_fortress_state_selector
+			}
+		}
+		trigger_if = {
+			limit = {
+				has_variable = gate_fortress_move_cooldown
+			}
+			custom_tooltip = {
+				text = trigger_gate_fortress_selector_cooldown_on
+				always = no
+			}
+		}
+		trigger_else = {
+			custom_tooltip = {
+				text = trigger_gate_fortress_selector_cooldown_off
+				always = yes
 			}
 		}
 	}

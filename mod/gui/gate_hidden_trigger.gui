@@ -76,6 +76,16 @@ widget = {
             }
         }
         widget = {
+            # Flying Fortress Journal Entry
+            visible = "[GetVariableSystem.HasValue('com_alert_action', Localize('gate_open_fortress_journal_action'))]"
+            datacontext = "[GetPlayerJournalEntry('je_gate_flying_fortress')]"
+            state = {
+                name = _show
+                on_finish = "[InformationPanelBar.OpenJournalEntryPanel(JournalEntry.AccessSelf)]"
+                on_finish = "[GetVariableSystem.Clear('com_alert_action')]"
+            }
+        }
+        widget = {
             # Expedition
             visible = "[GetVariableSystem.HasValue('com_alert_action', Localize('gg_panel_expedition_action'))]"
             state = {

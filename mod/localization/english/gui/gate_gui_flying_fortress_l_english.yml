@@ -1,4 +1,9 @@
 ﻿l_english:
+ # Fortress Selector
+ gg_selector_flying_fortress_title: "Station Fortress"
+ gg_selector_flying_fortress_sub_title: "Station your [concept_gate_flying_fortress] in any [concept_power_bloc_member] [concept_state]"
+ gg_selector_flying_fortress_select: "#header [State.GetName]#!\nStation your [concept_gate_flying_fortress] in this [concept_state]?\nYou won't be able to move it for [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.ScriptValue('gate_fortress_move_cooldown')))].[AddLocalizationIf(State.MakeScope.Var('gate_flying_fortress_entity').IsSet, 'gg_selector_flying_fortress_select_already')]"
+ gg_selector_flying_fortress_select_already: "\n\n@warning! Your [concept_gate_flying_fortress] is already stationed in this [concept_state]."
 # Fortress Designer
  gg_designer_fortress_title: "Fortress Designer"
  gg_designer_fortress_sub_title: "Design a [concept_gate_flying_fortress] for your [concept_power_bloc]"
@@ -14,12 +19,6 @@
  gg_designer_modules_info_tooltip: "#header Used [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots_simple|q$')]#!\n[GetScriptedGui('gg_designer_used_modules').ExecuteTooltip(GuiScope.SetRoot(Country.MakeScope).End)]"
  gg_designer_modules_base: "$gate_designer_base_name$"
  gg_designer_modules_dynamic: "[THIS.Var('name').GetFlagName]"
-# Fortress Selector
- gg_selector_flying_fortress_title: "Station Fortress"
- gg_selector_flying_fortress_sub_title: "Station your [concept_gate_flying_fortress] in any [concept_power_bloc_member] [concept_state]"
- gg_selector_flying_fortress_select: "#header [State.GetName]#!\nStation your [concept_gate_flying_fortress] in this [concept_state]?\nYou won't be able to move it for [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.ScriptValue('gate_fortress_move_cooldown')))].[AddLocalizationIf(State.MakeScope.Var('gate_flying_fortress_entity').IsSet, 'gg_selector_flying_fortress_select_already')]"
- gg_selector_flying_fortress_select_already: "\n\n@warning! Your [concept_gate_flying_fortress] is already stationed in this [concept_state]."
-
 # Fortress Designer - Elements
  gate_flying_fortess_debug: "Debug Modules"
  gate_designer_fortress_base: "base"

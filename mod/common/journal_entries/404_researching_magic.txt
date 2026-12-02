@@ -98,7 +98,12 @@
 		effect = {
 			gate_learn_magic = yes
 			hidden_effect = {
-				remove_modifier = modifier_gate_focus_researching_magic_cost
+				if = {
+					limit = {
+						has_modifier = modifier_gate_focus_researching_magic_cost
+					}
+					remove_modifier = modifier_gate_focus_researching_magic_cost
+				}
 			}
 		}
 	}
@@ -110,7 +115,12 @@
 			is_gate_magic_country = yes
 		}
 		effect = {
-			remove_modifier = modifier_gate_focus_researching_magic_cost
+			if = {
+				limit = {
+					has_modifier = modifier_gate_focus_researching_magic_cost
+				}
+				remove_modifier = modifier_gate_focus_researching_magic_cost
+			}
 		}
 	}
 

@@ -189,6 +189,72 @@ select_gate_fortress_designer_entity = {
     }
 }
 
+remove_gate_fortress_modifiers = {
+    if = {
+        limit = {
+            has_modifier = gate_flying_fortress_core
+        }
+        remove_modifier = gate_flying_fortress_core
+    }
+    if = {
+        limit = {
+            has_modifier = gate_flying_fortress_cannons
+        }
+        remove_modifier = gate_flying_fortress_cannons
+    }
+    if = {
+        limit = {
+            has_modifier = gate_flying_fortress_armored
+        }
+        remove_modifier = gate_flying_fortress_armored
+    }
+    if = {
+        limit = {
+            has_modifier = gate_flying_fortress_weather
+        }
+        remove_modifier = gate_flying_fortress_weather
+    }
+}
+
+apply_gate_fortress_modifiers = {
+    scope:state ?= {
+        add_modifier = gate_flying_fortress_core
+    }
+    if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:modifier ?= flag:gate_designer_fortress_cannons_modifier
+            }
+        }
+        scope:state ?= {
+            add_modifier = gate_flying_fortress_cannons
+        }
+    }
+    if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:modifier ?= flag:gate_designer_fortress_armored_modifier
+            }
+        }
+        scope:state ?= {
+            add_modifier = gate_flying_fortress_armored
+        }
+    }
+    if = {
+        limit = {
+            any_in_list = {
+                variable = gate_designer_selections
+                var:modifier ?= flag:gate_designer_fortress_weather_modifier
+            }
+        }
+        scope:state ?= {
+            add_modifier = gate_flying_fortress_weather
+        }
+    }
+}
+
 reset_gate_fortress_designer_selections = {
     if = {
         limit = {

@@ -1,0 +1,152 @@
+﻿on_state_owner_change = {
+    on_actions = {
+        on_gate_flying_fortress_state_conquered
+    }
+}
+
+on_gate_flying_fortress_state_conquered = {
+    trigger = {
+        OR = {
+            has_variable = gate_flying_fortress_entity
+            has_variable = gate_flying_fortress_bloc
+        }
+    }
+    effect = {
+        # Remove flying fortress from state
+        remove_gate_fortress_modifiers = yes
+        if = {
+            limit = {
+                has_variable = gate_flying_fortress_entity
+            }
+            remove_variable = gate_flying_fortress_entity
+        }
+        if = {
+            limit = {
+                has_variable = gate_flying_fortress_bloc
+            }
+            # Notify leader country
+            var:gate_flying_fortress_bloc.power_bloc_leader = {
+                post_notification = message_gate_flying_fortress_conquered_location
+            }
+            # Remove state from flying fortress
+            "global_variable_map(gate_flying_fortresses|var:gate_flying_fortress_bloc)" = {
+                remove_variable = location
+            }
+            if = {
+                limit = {
+                    has_variable = gate_fortress_move_cooldown
+                }
+                remove_variable = gate_fortress_move_cooldown
+            }
+            remove_variable = gate_flying_fortress_bloc
+        }
+    }
+}
+
+on_power_bloc_struggle_ended = {
+    on_actions = {
+        on_gate_flying_fortress_leader_struggle
+    }
+}
+
+on_gate_flying_fortress_leader_struggle = {
+    trigger = {
+        exists = "global_variable_map(gate_flying_fortresses|root)"
+    }
+    effect = {
+        # Add journal entry to new leader if they
+        # don't have it yet
+        scope:successful_contender ?= {
+            if = {
+                limit = {
+                    NOT = {
+                        has_journal_entry = je_gate_flying_fortress
+                    }
+                }
+                add_journal_entry = {
+                    type = je_gate_flying_fortress
+                }
+            }
+        }
+        # The journal is removed automatically
+        # from the country who lost the leadership role
+    }
+}
+
+on_yearly_pulse_country = {
+    on_actions = {
+        on_gate_flying_fortress_mandate_change
+    }
+}
+
+on_gate_flying_fortress_mandate_change = {
+    trigger = {
+        is_power_bloc_leader = yes
+        exists = "global_variable_map(gate_flying_fortresses|power_bloc)"
+    }
+    effect = {
+        if = {
+            limit = {
+                power_bloc = {
+                    # No principle or modifier which gives modules
+                    modifier:power_bloc_gate_flying_fortress_modules = 0
+                }
+            }
+            # Destroy fortress when there are no module slots at all
+            "global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
+                save_scope_as = fortress
+                var:location ?= {
+                    remove_gate_fortress_modifiers = yes
+                    if = {
+                        limit = {
+                            has_variable = gate_flying_fortress_entity
+                        }
+                        remove_variable = gate_flying_fortress_entity
+                    }
+                    if = {
+                        limit = {
+                            has_variable = gate_flying_fortress_bloc
+                        }
+                        remove_variable = gate_flying_fortress_bloc
+                    }
+                }
+            }
+            remove_from_global_variable_map = {
+                name = gate_flying_fortresses
+                key = power_bloc
+            }
+            scope:fortress ?= {
+                cleanup_gate_designer_elements = yes
+            }
+        }
+        else_if = {
+            limit = {
+                # Not enough module slots for selected modules
+                "global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
+                    gate_fortress_selected_modules > gate_fortress_available_modules
+                }
+            }
+            "global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
+                # Just clear selections which opens the corresponding alert
+                # if the player now has free module slots
+                clear_variable_list = gate_designer_selections
+                select_gate_fortress_designer_entity = yes
+                var:location ?= {
+                    set_variable = {
+                        name = gate_flying_fortress_entity
+                        value = prev.var:gate_designer_entity
+                    }
+                }
+            }
+            # Allow the player to edit the fortress again if they
+            # now have free module slots
+            if = {
+                limit = {
+                    has_variable = gate_fortress_modify_cooldown
+                }
+                remove_variable = gate_fortress_modify_cooldown
+            }
+            post_notification = message_gate_flying_fortress_removed_modules
+        }
+    }
+}
