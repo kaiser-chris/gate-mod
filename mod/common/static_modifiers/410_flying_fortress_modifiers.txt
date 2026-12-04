@@ -12,7 +12,7 @@ gate_flying_fortress_cannons = {
 gate_flying_fortress_armored = {
     icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
     unit_morale_recovery_mult = 0.2
-    unit_recovery_rate_add = 0.2
+    unit_defense_mult = 0.1
 }
 
 gate_flying_fortress_weather = {
@@ -23,6 +23,24 @@ gate_flying_fortress_weather = {
     state_harvest_condition_flood_impact_mult = -0.05
     state_harvest_condition_extreme_winds_impact_mult = -0.05
     state_harvest_condition_heatwave_impact_mult = -0.05
+}
+
+gate_flying_fortress_suppression = {
+    icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
+    state_turmoil_effects_mult = -0.5
+    state_mortality_turmoil_mult = 0.02
+}
+
+gate_flying_fortress_hospital = {
+    icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
+    unit_recovery_rate_add = 0.1
+    state_mortality_mult = -0.1
+    state_harvest_condition_drought_impact_mult = -0.1
+}
+
+gate_flying_fortress_tax = {
+    icon = gfx/interface/icons/timed_modifier_icons/gate_modifier_flying_fortress_positive.dds
+    state_tax_capacity_mult = 0.2
 }
 
 gate_flying_fortess_debug = {
