@@ -518,7 +518,10 @@
     }
 
     # Blocks
+    # - sort_button_name
     # - sort_button_population
+    # - sort_button_sol
+    # - sort_button_gdp
     # - sort_button_infrastructure
     # - sort_button_arable_land
     type gate_selector_state_sort_buttons = hbox {
@@ -526,6 +529,21 @@
         margin_top = 5
         spacing = 2
         layoutpolicy_horizontal = expanding
+
+        gate_selector_sort_button = {
+            layoutpolicy_horizontal = expanding
+            layoutpolicy_vertical = expanding
+            tooltip = "SORT_BY_NAME"
+            blockoverride "text" {
+                text = "NAME"
+            }
+            blockoverride "selected_visibility" {
+                visible = no
+            }
+            block "sort_button_name" {
+                enabled = no
+            }
+        }
 
         gate_selector_sort_button = {
             layoutpolicy_horizontal = expanding
@@ -547,6 +565,60 @@
                 .End
             )]"
             onclick = "[GetVariableSystem.Toggle('sort_population_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_sol_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_gdp_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_infrastructure_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_arable_land_reverse')]"
+        }
+
+        gate_selector_sort_button = {
+            layoutpolicy_horizontal = expanding
+            layoutpolicy_vertical = expanding
+            tooltip = "SORT_BY_SOL"
+            blockoverride "text" {
+                text = "SOL_SHORT_TEXT"
+            }
+            blockoverride "selected_visibility" {
+                visible = "[GetVariableSystem.HasValue('gate_sort_active', 'sort_sol')]"
+            }
+            onclick = "[GetVariableSystem.Set('gate_sort_active', 'sort_sol')]"
+            block "sort_button_sol" {
+                enabled = no
+            }
+            onclick = "[ScriptedGui.Execute(GuiScope
+                .SetRoot(Country.MakeScope)
+                .AddScope('reverse', MakeScopeBool(GetVariableSystem.Exists('sort_sol_reverse')))
+                .End
+            )]"
+            onclick = "[GetVariableSystem.Clear('sort_population_reverse')]"
+            onclick = "[GetVariableSystem.Toggle('sort_sol_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_gdp_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_infrastructure_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_arable_land_reverse')]"
+        }
+
+        gate_selector_sort_button = {
+            layoutpolicy_horizontal = expanding
+            layoutpolicy_vertical = expanding
+            tooltip = "gg_selector_sort_by_gdp"
+            blockoverride "text" {
+                text = "concept_gdp_short"
+            }
+            blockoverride "selected_visibility" {
+                visible = "[GetVariableSystem.HasValue('gate_sort_active', 'sort_gdp')]"
+            }
+            onclick = "[GetVariableSystem.Set('gate_sort_active', 'sort_gdp')]"
+            block "sort_button_gdp" {
+                enabled = no
+            }
+            onclick = "[ScriptedGui.Execute(GuiScope
+                .SetRoot(Country.MakeScope)
+                .AddScope('reverse', MakeScopeBool(GetVariableSystem.Exists('sort_gdp_reverse')))
+                .End
+            )]"
+            onclick = "[GetVariableSystem.Clear('sort_population_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_sol_reverse')]"
+            onclick = "[GetVariableSystem.Toggle('sort_gdp_reverse')]"
             onclick = "[GetVariableSystem.Clear('sort_infrastructure_reverse')]"
             onclick = "[GetVariableSystem.Clear('sort_arable_land_reverse')]"
         }
@@ -571,6 +643,8 @@
                 .End
             )]"
             onclick = "[GetVariableSystem.Clear('sort_population_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_sol_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_gdp_reverse')]"
             onclick = "[GetVariableSystem.Toggle('sort_infrastructure_reverse')]"
             onclick = "[GetVariableSystem.Clear('sort_arable_land_reverse')]"
         }
@@ -595,11 +669,19 @@
                 .End
             )]"
             onclick = "[GetVariableSystem.Clear('sort_population_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_sol_reverse')]"
+            onclick = "[GetVariableSystem.Clear('sort_gdp_reverse')]"
             onclick = "[GetVariableSystem.Clear('sort_infrastructure_reverse')]"
             onclick = "[GetVariableSystem.Toggle('sort_arable_land_reverse')]"
         }
     }
 
+    # Blocks
+    # - stat_population
+    # - stat_sol
+    # - stat_gdp
+    # - stat_infrastructure
+    # - stat_arable_land
     type gate_selector_state_element = hbox {
         layoutpolicy_horizontal = expanding
         layoutpolicy_vertical = expanding
@@ -632,6 +714,7 @@
 
         # Population
         textbox = {
+            block "stat_population" {}
             raw_text = "[State.GetPopulationSize|*v]"
             size = { 70 70 }
             elide = right
@@ -643,6 +726,46 @@
 
         # Divider
         vertical_divider = {
+            block "stat_population" {}
+            blockoverride "size" {
+                size = { 3 70 }
+            }
+        }
+
+        # SoL
+        textbox = {
+            block "stat_sol" {}
+            raw_text = "[LabelingHelper.GetIconForStandardOfLivingCFixedPoint(State.GetAverageStandardOfLivingAll)][State.GetAverageStandardOfLivingAll|1v]"
+            size = { 60 70 }
+            elide = right
+            align = center|nobaseline
+            using = fontsize_medium
+            tooltip = NUM_SOL
+            using = tooltip_ne
+        }
+
+        # Divider
+        vertical_divider = {
+            block "stat_sol" {}
+            blockoverride "size" {
+                size = { 3 70 }
+            }
+        }
+
+        # GDP
+        textbox = {
+            block "stat_gdp" {}
+            raw_text = "@money![State.GetGDPContribution|Dv]"
+            size = { 60 70 }
+            elide = right
+            align = center|nobaseline
+            using = fontsize_medium
+            using = tooltip_ne
+        }
+
+        # Divider
+        vertical_divider = {
+            block "stat_gdp" {}
             blockoverride "size" {
                 size = { 3 70 }
             }
@@ -650,6 +773,7 @@
 
         # Infrastructure
         textbox = {
+            block "stat_infrastructure" {}
             raw_text = "[State.GetInfrastructureBalance|0+=]"
             size = { 60 70 }
             elide = right
@@ -661,6 +785,7 @@
 
         # Divider
         vertical_divider = {
+            block "stat_infrastructure" {}
             blockoverride "size" {
                 size = { 3 70 }
             }
@@ -668,6 +793,7 @@
 
         # Arable Land
         textbox = {
+            block "stat_arable_land" {}
             raw_text = "[State.GetNumFreeArableLand|+=]/[State.GetArableLandCapacity|v]"
             size = { 50 70 }
             elide = right
@@ -679,6 +805,7 @@
 
         # Divider
         vertical_divider = {
+            block "stat_arable_land" {}
             blockoverride "size" {
                 size = { 3 70 }
             }

@@ -150,6 +150,8 @@
             datacontext = "[Scope.GetState]"
         }
         blockoverride "selector_element_button" {
+            onmousehierarchyenter = "[AccessHighlightManager.HighlightState(State.Self)]"
+            onmousehierarchyleave = "[AccessHighlightManager.RemoveHighlight]"
             datacontext = "[GetScriptedGui('gg_project_greenvein_network')]"
             onclick = "[ScriptedGui.Execute(GuiScope.SetRoot(Country.MakeScope).AddScope('state', State.MakeScope).End)]"
             tooltip = gate_project_select_greenvein_network_window_select
@@ -158,6 +160,12 @@
             gate_selector_state_sort_buttons = {
                 blockoverride "sort_button_population" {
                     datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_population')]"
+                }
+                blockoverride "sort_button_sol" {
+                    visible = no
+                }
+                blockoverride "sort_button_gdp" {
+                    visible = no
                 }
                 blockoverride "sort_button_infrastructure" {
                     datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_infrastructure')]"
@@ -168,7 +176,14 @@
             }
         }
         blockoverride "selector_element_content" {
-            gate_selector_state_element = {}
+            gate_selector_state_element = {
+                blockoverride "stat_sol" {
+                    visible = no
+                }
+                blockoverride "stat_gdp" {
+                    visible = no
+                }
+            }
         }
     }
 
@@ -204,9 +219,18 @@
                     datamodel = "[Country.AccessStates]"
                 }
                 blockoverride "selector_element_content" {
-                    gate_selector_state_element = {}
+                    gate_selector_state_element = {
+                        blockoverride "stat_infrastructure" {
+                            visible = no
+                        }
+                        blockoverride "stat_arable_land" {
+                            visible = no
+                        }
+                    }
                 }
                 blockoverride "selector_element_button" {
+                    onmousehierarchyenter = "[AccessHighlightManager.HighlightState(State.Self)]"
+                    onmousehierarchyleave = "[AccessHighlightManager.RemoveHighlight]"
                     datacontext = "[GetScriptedGui('gg_selector_flying_fortress_select')]"
                     enabled = "[ScriptedGui.IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('state', State.MakeScope).End)]"
                     onclick = "[ScriptedGui.Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('state', State.MakeScope).End)]"
@@ -217,13 +241,19 @@
         blockoverride "selector_sort_buttons" {
             gate_selector_state_sort_buttons = {
                 blockoverride "sort_button_population" {
-                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_population')]"
+                    enabled = no
+                }
+                blockoverride "sort_button_sol" {
+                    enabled = no
+                }
+                blockoverride "sort_button_gdp" {
+                    enabled = no
                 }
                 blockoverride "sort_button_infrastructure" {
-                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_infrastructure')]"
+                    visible = no
                 }
                 blockoverride "sort_button_arable_land" {
-                    datacontext = "[GetScriptedGui('gg_project_greenvein_network_selector_sort_arable_land')]"
+                    visible = no
                 }
             }
         }
