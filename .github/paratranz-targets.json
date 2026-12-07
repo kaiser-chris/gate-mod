@@ -1,0 +1,27 @@
+{
+  "_comment": [
+    "Which ParaTranz projects receive localization/english, and from which branch.",
+    "To move a channel to another branch (e.g. beta from 1.15 to 1.16), change its \"branch\" only.",
+    "prefix: folder on ParaTranz that mirrors localization/english/ (\"\" = project root).",
+    "Projects under \"unassigned\" are not pushed; move an entry into a channel's targets to enable it."
+  ],
+  "channels": {
+    "main": {
+      "branch": "master",
+      "targets": [
+        { "name": "German", "project": 14293, "prefix": "german" },
+        { "name": "Chinese", "project": 13081, "prefix": "simp_chinese" },
+        { "name": "Korean", "project": 14270, "prefix": "korean" }
+      ]
+    }
+  },
+  "unassigned": [
+    { "name": "pt-br", "project": 0, "prefix": "" },
+    { "name": "fr", "project": 0, "prefix": "" },
+    { "name": "es", "project": 0, "prefix": "" },
+    { "name": "ja", "project": 0, "prefix": "" },
+    { "name": "pl", "project": 0, "prefix": "" },
+    { "name": "ru", "project": 0, "prefix": "" },
+    { "name": "tr", "project": 0, "prefix": "" }
+  ]
+}
