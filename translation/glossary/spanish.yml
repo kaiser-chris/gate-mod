@@ -1,0 +1,395 @@
+# Mod glossary for spanish. See references/glossary.md in the pdx-translate skill.
+# The game's own vocabulary comes from the game glossary shipped with
+# pdx-translate; entries here add the mod's terms and override game entries
+# with the same source.
+language: spanish
+# Style rules for this mod in this language, shown with every translation batch.
+notes:
+  - "Fantasy races: los elfos, los orcos, los enanos, los gnomos, los ogros; adjectives élfico, orco, enano, gnomo. The mod's English spelling Ork/Orkish is orco in Spanish. Ankaris is the planet beyond the Magic Gate (el Portal mágico)."
+  - "Speak as nosotros (the nation), as the game does, or impersonally; never tú or usted: «Podemos desbloquear X», «Permite desbloquear X»."
+  - "Adjectives follow the noun and agree with it: Consejo arcano, Fortalezas voladoras, minas enanas. Only the first word of a name is capitalized: Portal mágico, Fortaleza voladora."
+  - "Mana is maná, with accent, and masculine: el maná."
+  - Fantasy and in-world names (places, dungeons, characters, councils like Mbudye) stay untranslated unless the glossary gives a translation.
+# $keys$ whose text must be declined in this language. A translation may
+# replace the reference with one of the forms instead of keeping it.
+placeholders:
+  elven:
+    forms: [élfico, élfica, élficos, élficas]
+    note: Adjective after the noun, agreeing in gender and number; or rephrase with «de los elfos».
+  orcish:
+    forms: [orco, orca, orcos, orcas]
+    note: Adjective after the noun, agreeing in gender and number; or rephrase with «de los orcos».
+  dwarven:
+    forms: [enano, enana, enanos, enanas]
+    note: Adjective after the noun, agreeing in gender and number; or rephrase with «de los enanos».
+  gnomish:
+    forms: [gnomo, gnoma, gnomos, gnomas]
+    note: Adjective after the noun, agreeing in gender and number; or rephrase with «de los gnomos».
+# One entry per mod term; add them with: pdx-translate glossary add.
+terms:
+  # The gate and the two worlds
+  - source: Magic Gate
+    target: Portal mágico
+    forms: [Portales mágicos]
+    note: the gate to Ankaris; el Portal mágico
+  - source: Gate
+    target: Portal
+    forms: [Portales]
+    avoid: [Puerta mágica]
+    case_sensitive: true
+    note: the magic gate; the mod's name GATE stays as is
+  - source: Earth
+    target: Tierra
+    forms: [terrestre, terrestres]
+    case_sensitive: true
+  - source: Ankaris
+    keep: true
+    case_sensitive: true
+  - source: Manaflow
+    keep: true
+    note: the mod's name
+  # Magic
+  - source: Magic
+    source_forms: [Magical]
+    target: Magia
+    forms: [mágico, mágica, mágicos, mágicas]
+    case_sensitive: true
+  - source: Magic Technology
+    source_forms: [Magic Technologies]
+    target: Tecnología mágica
+    forms: [Tecnologías mágicas]
+    note: Tecnología as in the game
+  - source: Magic Innovation
+    target: Innovación mágica
+  - source: Magic Research
+    target: Investigación mágica
+    forms: [Investigaciones mágicas]
+  - source: Magic Research Institute
+    target: Instituto de investigación mágica
+    forms: [Institutos de investigación mágica]
+  - source: Magic Dominance
+    target: Dominio mágico
+  - source: Magic Seeds
+    target: Semillas mágicas
+  - source: Magical Phenomena
+    target: Fenómenos mágicos
+  - source: Spellcaster
+    target: Lanzador de conjuros
+    forms: [Lanzadores de conjuros]
+    avoid: [Lanzador de hechizos]
+  - source: Rune Carving
+    target: Tallado de runas
+  - source: Arcane Council
+    target: Consejo arcano
+  - source: High Mage
+    target: Alto mago
+    forms: [Altos magos]
+    avoid: [Archimago]
+    note: leader of the Arcane Council
+  - source: Arcanist
+    target: Arcanista
+  - source: Arcanist Project
+    target: Proyecto de arcanista
+    forms: [Proyectos de arcanista, Proyectos de arcanistas]
+  - source: Arcane Knowledge
+    target: Conocimiento arcano
+    forms: [Conocimientos arcanos]
+  - source: Arcane Domain
+    target: Dominio arcano
+    forms: [Dominios arcanos]
+  - source: Arcane Country
+    source_forms: [Arcane Countries]
+    target: País arcano
+    forms: [Países arcanos]
+  # Mana
+  - source: Mana
+    target: Maná
+    note: 'el maná; compounds with de: densidad de maná, pozo de maná'
+  - source: Mana Density
+    target: Densidad de maná
+  - source: Mana Saturation
+    target: Saturación de maná
+  - source: Mana Well
+    target: Pozo de maná
+    forms: [Pozos de maná]
+  - source: Mana Extraction
+    target: Extracción de maná
+  - source: Mana Extractor
+    target: Extractor de maná
+    forms: [Extractores de maná]
+  - source: Mana Crystal
+    target: Cristal de maná
+    forms: [Cristales de maná]
+  - source: Ley Line
+    target: Línea ley
+    forms: [Líneas ley]
+  # Dungeons and expeditions
+  - source: Dungeon
+    target: Mazmorra
+    avoid: [Calabozo]
+  - source: Dungeon Layer
+    target: Nivel de mazmorra
+    forms: [Niveles de mazmorra, Nivel de la mazmorra, Niveles de la mazmorra]
+  - source: Dungeon Delve
+    target: Incursión en la mazmorra
+    forms: [Incursiones en la mazmorra, Incursión en mazmorra, Incursiones en mazmorras]
+  - source: Dungeon Party
+    target: Grupo de exploración
+    forms: [Grupos de exploración]
+    note: the party delving a dungeon; short form el grupo
+  - source: Party
+    source_forms: [Parties]
+    target: Grupo
+    forms: [Grupos]
+    case_sensitive: true
+    note: the dungeon party, not a political party (Partido in the game)
+  - source: Party Leader
+    target: Líder del grupo
+    forms: [Líderes del grupo, Líder de grupo, Líderes de grupo]
+  - source: Party Cohesion
+    target: Cohesión del grupo
+  - source: Party Condition
+    target: Estado del grupo
+  - source: Party Points
+    target: Puntos de grupo
+    forms: [Puntos del grupo]
+  - source: Renown
+    target: Renombre
+  - source: Expedition Leader
+    target: Líder de la expedición
+    forms: [Líderes de la expedición, Líder de expedición, Líderes de expedición]
+    note: as in the game
+  - source: Expedition Log
+    target: Diario de expedición
+    forms: [Diario de la expedición]
+  # Flying fortresses
+  - source: Flying Fortress
+    source_forms: [Flying Fortresses]
+    target: Fortaleza voladora
+    forms: [Fortalezas voladoras]
+  - source: Flying Fortress Module
+    target: Módulo de fortaleza
+    forms: [Módulos de fortaleza]
+    note: short form; Flying Fortress Module Slot = Ranura de módulo de fortaleza
+  - source: Flying Fortress Module Slot
+    target: Ranura de módulo de fortaleza
+    forms: [Ranuras de módulo de fortaleza]
+  - source: Module Slot
+    target: Ranura de módulo
+    forms: [Ranuras de módulo]
+    note: Ranura as the game's ship module slots
+  - source: Citadel
+    target: Ciudadela
+  # Society, politics and religion
+  - source: Harmony Pledge
+    target: Juramento de armonía
+    forms: [Juramentos de armonía]
+  - source: Pledge
+    target: Juramento
+    case_sensitive: true
+    note: the Harmony Pledge
+  - source: Harmony
+    target: Armonía
+  - source: Disharmony
+    target: Desarmonía
+  - source: Supremacy
+    target: Supremacía
+    note: as the game's Supremacía nacional; superioridad only for 'superiority'
+  - source: Golden Blessing
+    target: Bendición dorada
+    note: the elven religion
+  - source: Vampirism
+    target: Vampirismo
+  - source: Masquerade
+    target: Mascarada
+    note: Lunar Masquerade = Mascarada lunar
+  - source: Shaman
+    target: Chamán
+    forms: [Chamanes]
+    note: as the game's Chamanes paganos
+  - source: German-speaking
+    target: de habla alemana
+    forms: [germanohablante, germanohablantes]
+  # Peoples and monsters
+  - source: Elves
+    target: Elfos
+    forms: [elfo, elfa, élfico, élfica]
+    case_sensitive: true
+  - source: Orcs
+    source_forms: [Orks, Ork]
+    target: Orco
+    forms: [orca]
+    case_sensitive: true
+  - source: Dwarves
+    source_forms: [Dwarf]
+    target: Enano
+    forms: [enana]
+    case_sensitive: true
+  - source: Monster Horde
+    target: Horda de monstruos
+    forms: [Hordas de monstruos]
+  - source: Monster Attack
+    target: Ataque de monstruos
+    forms: [Ataques de monstruos]
+  - source: Monster Hunters
+    target: Cazadores de monstruos
+  - source: Golem
+    target: Gólem
+    forms: [Gólems]
+  - source: Arcturian
+    source_forms: [Arcturians]
+    target: arcturiano
+    forms: [arcturiana, arcturianos, arcturianas]
+    note: 'Adjective lowercase; the country name is capitalized: Arcturian Dominion = Dominio Arcturiano'
+  # Buildings
+  - source: Elven Forest
+    target: Bosque élfico
+    forms: [Bosques élficos]
+  - source: Murk Way
+    target: Senda sombría
+    forms: [Sendas sombrías]
+    note: the dwarves' underground roads
+  # Names
+  - source: Mbudye
+    keep: true
+    case_sensitive: true
+  - source: Bambudye
+    keep: true
+    case_sensitive: true
+  - source: Samadore
+    keep: true
+    case_sensitive: true
+  - source: Deephold
+    keep: true
+    case_sensitive: true
+  - source: Reytu
+    keep: true
+    case_sensitive: true
+  - source: Damavand
+    keep: true
+    case_sensitive: true
+  - source: Barhut
+    keep: true
+    case_sensitive: true
+  - source: Dungeon Party Cohesion
+    target: Cohesión del grupo de exploración
+  - source: Dungeon Party Condition
+    target: Estado del grupo de exploración
+  - source: Arcturian Dominion
+    target: Dominio Arcturiano
+    case_sensitive: true
+    note: Country name, both words capitalized like the game's country names
+  - source: Orkish Supremacy
+    target: Supremacía Orca
+    note: Country name
+  - source: Ursalith Concord
+    target: Concordia Ursalith
+    note: Country name
+  - source: New Samadore
+    target: Nueva Samadore
+    note: Country name
+  - source: Veiled Interior
+    target: Interior velado
+  - source: Qualification Growth
+    target: Crecimiento de cualificaciones
+  - source: Mass Immigration
+    target: Inmigración masiva
+    forms: [Inmigración orca masiva, Inmigración élfica masiva, Inmigración enana masiva, Inmigración gnoma masiva, Inmigración ogra masiva]
+    note: 'The race adjective goes in between: Inmigración orca masiva'
+  - source: Warlord
+    source_forms: [Warlords]
+    target: Caudillo
+    forms: [Caudillos]
+    avoid: [señor de la guerra, señores de la guerra]
+  - source: Wards
+    source_forms: [protective wards, protective ward]
+    target: Salvaguardas
+    forms: [Salvaguarda]
+    note: Protective magic. Not the city district (Anchorage Ward = Distrito del Fondeadero).
+  - source: Ogre
+    source_forms: [Ogres]
+    target: Ogro
+    forms: [Ogros, ogra, ogras]
+  - source: Gnomes
+    source_forms: [Gnome]
+    target: Gnomos
+    forms: [Gnomo, gnoma, gnomas]
+  - source: Vampire
+    source_forms: [Vampires]
+    target: Vampiro
+    forms: [Vampiros, vampírico, vampírica, vampíricos, vampíricas, vampira]
+    note: 'People: vampiro; culture adjective: vampírica'
+  - source: Lunar Masquerade
+    target: Mascarada lunar
+  - source: Blood Monarch
+    target: Monarca de Sangre
+  - source: Druid Grove
+    source_forms: [Druid Groves]
+    target: Arboleda druídica
+    forms: [Arboledas druídicas]
+  - source: Druidic Circles
+    source_forms: [Druidic Circle]
+    target: Círculos druídicos
+    forms: [Círculo druídico]
+  - source: Healing Circles
+    source_forms: [Healing Circle]
+    target: Círculos de sanación
+    forms: [Círculo de sanación]
+  - source: Mage Tower
+    source_forms: [Mage Towers]
+    target: Torre de magos
+    forms: [Torres de magos]
+  - source: Magic Academy
+    source_forms: [Magic Academies]
+    target: Academia de magia
+    forms: [Academias de magia]
+  - source: Runic Paper
+    target: Papel rúnico
+  - source: Mana Core
+    source_forms: [Mana Cores]
+    target: Núcleo de maná
+    forms: [Núcleos de maná]
+  - source: Monster Hunting
+    target: Caza de monstruos
+  - source: Seed Selection
+    target: Selección de semillas
+    forms: [Selección moderna de semillas]
+  - source: Greenvein Network
+    target: Red Venaverde
+  - source: Expedition Map
+    target: Mapa de la expedición
+  - source: Tactical Scrying
+    target: Adivinación táctica
+  - source: Ork Lords
+    source_forms: [Ork Lord]
+    target: Señores orcos
+    forms: [Señor orco]
+  - source: Ork Lowers
+    target: Plebe orca
+  - source: Crystallizing Air
+    target: Aire cristalizante
+  - source: Ley Line Tapping
+    target: Toma de líneas ley
+  - source: Shattered Spine
+    target: Espina Quebrada
+    note: 'Dungeon name: La Espina Quebrada'
+  - source: Bone Shoal
+    target: Bajío de los Huesos
+  - source: Silverwood
+    keep: true
+  - source: Thornhaven
+    keep: true
+  - source: Kaelmont
+    keep: true
+  - source: Shadowfen
+    keep: true
+  - source: Ashcrest
+    keep: true
+  - source: Lunda
+    keep: true
+  - source: Donareiche
+    keep: true
+  - source: Min Raetia
+    keep: true
+  - source: Ursalith
+    keep: true

@@ -1,0 +1,281 @@
+# Mod glossary for french. See references/glossary.md in the pdx-translate skill.
+# The game's own vocabulary comes from the game glossary shipped with
+# pdx-translate; entries here add the mod's terms and override game entries
+# with the same source.
+language: french
+
+# Style rules for this mod in this language, shown with every translation batch.
+notes:
+  - "Fantasy races: les elfes, les orcs, les nains, les gnomes, les ogres; adjectives elfique, orque, nain/naine, gnome. The mod's English spelling Ork/Orkish is orc/orque in French. Ankaris is the planet beyond the Magic Gate (le Portail magique)."
+  - "Address the player as vous or speak as nous (the nation), as the game does; never tu."
+  - "Adjectives follow the noun and agree with it: Conseil arcanique, Forteresses volantes, mines naines. Only the first word of a name is capitalized: Portail magique, Forteresse volante."
+  - "Arcane as an adjective is arcanique; the noun is les arcanes (le savoir des arcanes is fine in running text)."
+  - Fantasy and in-world names (places, dungeons, characters, councils like Mbudye) stay untranslated unless the glossary gives a translation.
+
+# $keys$ whose text must be declined in this language. A translation may
+# replace the reference with one of the forms instead of keeping it.
+placeholders:
+  elven:
+    forms: [elfique, elfiques]
+    note: Adjective after the noun, agreeing in number; or rephrase with « des elfes ».
+  orcish:
+    forms: [orque, orques]
+    note: Adjective after the noun, agreeing in number; or rephrase with « des orcs ».
+  dwarven:
+    forms: [nain, naine, nains, naines]
+    note: Adjective after the noun, agreeing in gender and number; or rephrase with « des nains ».
+  gnomish:
+    forms: [gnome, gnomes]
+    note: Adjective after the noun, agreeing in number; or rephrase with « des gnomes ».
+
+# One entry per mod term; add them with: pdx-translate glossary add.
+terms:
+  # The gate and the two worlds
+  - source: Magic Gate
+    target: Portail magique
+    forms: [Portails magiques]
+    note: the gate to Ankaris; le Portail magique
+  - source: Gate
+    target: Portail
+    forms: [Portails]
+    avoid: [Porte magique]
+    case_sensitive: true
+    note: the magic gate; the mod's name GATE stays as is
+  - source: Earth
+    target: Terre
+    forms: [terrestre, terrestres]
+    case_sensitive: true
+  - source: Ankaris
+    keep: true
+    case_sensitive: true
+  - source: Manaflow
+    keep: true
+    note: the mod's name
+
+  # Magic
+  - source: Magic
+    source_forms: [Magical]
+    target: Magie
+    forms: [magique, magiques]
+    case_sensitive: true
+  - source: Magic Technology
+    source_forms: [Magic Technologies]
+    target: Technologie magique
+    forms: [Technologies magiques]
+    note: Technologie as in the game
+  - source: Magic Innovation
+    target: Innovation magique
+  - source: Magic Research
+    target: Recherche magique
+    forms: [Recherches magiques]
+  - source: Magic Research Institute
+    target: Institut de recherche magique
+    forms: [Instituts de recherche magique]
+  - source: Magic Dominance
+    target: Domination magique
+  - source: Magic Seeds
+    target: Graines magiques
+  - source: Magical Phenomena
+    target: Phénomènes magiques
+  - source: Spellcaster
+    target: Lanceur de sorts
+    forms: [Lanceurs de sorts]
+  - source: Rune Carving
+    target: Gravure de runes
+  - source: Arcane Council
+    target: Conseil arcanique
+  - source: High Mage
+    target: Haut mage
+    forms: [Hauts mages]
+    avoid: [Archimage]
+    note: leader of the Arcane Council
+  - source: Arcanist
+    target: Arcaniste
+  - source: Arcanist Project
+    target: Projet d’arcaniste
+    forms: [Projets d’arcaniste, Projets d’arcanistes]
+  - source: Arcane Knowledge
+    target: Savoir arcanique
+    forms: [Savoirs arcaniques, savoir des arcanes]
+  - source: Arcane Domain
+    target: Domaine arcanique
+    forms: [Domaines arcaniques]
+  - source: Arcane Country
+    source_forms: [Arcane Countries]
+    target: Pays arcanique
+    forms: [Pays arcaniques]
+
+  # Mana
+  - source: Mana
+    keep: true
+    note: 'le mana; compounds with de/en: densité de mana, puits de mana'
+  - source: Mana Density
+    target: Densité de mana
+  - source: Mana Saturation
+    target: Saturation en mana
+    forms: [Saturation de mana]
+  - source: Mana Well
+    target: Puits de mana
+  - source: Mana Extraction
+    target: Extraction de mana
+  - source: Mana Extractor
+    target: Extracteur de mana
+    forms: [Extracteurs de mana]
+  - source: Mana Crystal
+    target: Cristal de mana
+    forms: [Cristaux de mana]
+  - source: Ley Line
+    target: Ligne tellurique
+    forms: [Lignes telluriques]
+    avoid: [Ligne de ley]
+
+  # Dungeons and expeditions
+  - source: Dungeon
+    target: Donjon
+    forms: [Donjons]
+  - source: Dungeon Layer
+    target: Niveau de donjon
+    forms: [Niveaux de donjon, Niveau du donjon, Niveaux du donjon]
+  - source: Dungeon Delve
+    target: Exploration de donjon
+    forms: [Explorations de donjon, Exploration du donjon]
+  - source: Dungeon Party
+    target: Groupe d’exploration
+    forms: [Groupes d’exploration]
+    note: the party delving a dungeon; short form le groupe
+  - source: Party
+    source_forms: [Parties]
+    target: Groupe
+    forms: [Groupes]
+    case_sensitive: true
+    note: the dungeon party, not a political party (Parti in the game)
+  - source: Party Leader
+    target: Chef de groupe
+    forms: [Chefs de groupe, Chef du groupe]
+  - source: Party Cohesion
+    target: Cohésion du groupe
+  - source: Party Condition
+    target: État du groupe
+  - source: Party Points
+    target: Points de groupe
+  - source: Renown
+    target: Renommée
+  - source: Expedition Leader
+    target: Chef de l’expédition
+    forms: [Chef d’expédition, Chefs d’expédition]
+    note: as in the game
+  - source: Expedition Log
+    target: Journal d’expédition
+    forms: [Journal de l’expédition]
+
+  # Flying fortresses
+  - source: Flying Fortress
+    source_forms: [Flying Fortresses]
+    target: Forteresse volante
+    forms: [Forteresses volantes]
+  - source: Flying Fortress Module
+    target: Module de forteresse
+    forms: [Modules de forteresse]
+    note: short form; Flying Fortress Module Slot = Emplacement de module de forteresse
+  - source: Flying Fortress Module Slot
+    target: Emplacement de module de forteresse
+    forms: [Emplacements de module de forteresse]
+  - source: Module Slot
+    target: Emplacement de module
+    forms: [Emplacements de module]
+    note: Emplacement as the game's ship module slots
+  - source: Citadel
+    target: Citadelle
+
+  # Society, politics and religion
+  - source: Harmony Pledge
+    target: Serment d’harmonie
+    forms: [Serments d’harmonie]
+  - source: Pledge
+    target: Serment
+    case_sensitive: true
+    note: the Harmony Pledge
+  - source: Harmony
+    target: Harmonie
+  - source: Disharmony
+    target: Disharmonie
+    forms: [Dysharmonie]
+  - source: Supremacy
+    target: Suprématie
+    avoid: [Supériorité]
+    note: as the game's Suprématie nationale; supériorité only for 'superiority'
+  - source: Golden Blessing
+    target: Bénédiction dorée
+    note: the elven religion
+  - source: Vampirism
+    target: Vampirisme
+  - source: Masquerade
+    target: Mascarade
+    note: Lunar Masquerade = Mascarade lunaire
+  - source: Shaman
+    target: Chaman
+    avoid: [Shaman]
+    note: as the game's Chamans païens
+  - source: German-speaking
+    target: germanophone
+
+  # Peoples and monsters
+  - source: Elves
+    target: Elfes
+    forms: [elfe]
+    case_sensitive: true
+  - source: Orcs
+    source_forms: [Orks, Ork]
+    target: Orc
+    forms: [orque]
+    case_sensitive: true
+  - source: Dwarves
+    source_forms: [Dwarf]
+    target: Nain
+    case_sensitive: true
+  - source: Monster Horde
+    target: Horde de monstres
+    forms: [Hordes de monstres]
+  - source: Monster Attack
+    target: Attaque de monstres
+    forms: [Attaques de monstres]
+  - source: Monster Hunters
+    target: Chasseurs de monstres
+  - source: Golem
+    target: Golem
+  - source: Arcturian
+    source_forms: [Arcturians]
+    target: arcturien
+    note: Arcturian Dominion = Dominion arcturien; les Arcturiens
+
+  # Buildings
+  - source: Elven Forest
+    target: Forêt elfique
+    forms: [Forêts elfiques]
+  - source: Murk Way
+    target: Voie obscure
+    forms: [Voies obscures]
+    note: the dwarves' underground roads
+
+  # Names
+  - source: Mbudye
+    keep: true
+    case_sensitive: true
+  - source: Bambudye
+    keep: true
+    case_sensitive: true
+  - source: Samadore
+    keep: true
+    case_sensitive: true
+  - source: Deephold
+    keep: true
+    case_sensitive: true
+  - source: Reytu
+    keep: true
+    case_sensitive: true
+  - source: Damavand
+    keep: true
+    case_sensitive: true
+  - source: Barhut
+    keep: true
+    case_sensitive: true

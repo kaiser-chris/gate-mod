@@ -17,7 +17,7 @@
  gg_designer_modifier_tooltip: "#header [ModifierEntry.GetName]#!\n[ModifierEntry.GetDesc]"
  gg_designer_modules_info: "Used [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_module_simple|q$')] slots: [Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_selected_modules')|0v]/[Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_available_modules')|0v]"
  gg_designer_modules_info_tooltip: "#header Used [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots_simple|q$')]#!\n[GetScriptedGui('gg_designer_used_modules').ExecuteTooltip(GuiScope.SetRoot(Country.MakeScope).End)]"
- gg_designer_modules_base: "$gate_designer_base_name$"
+ gg_designer_modules_base: "$gate_designer_fortress_base_name$"
  gg_designer_modules_dynamic: "[THIS.Var('name').GetFlagName]"
 # Fortress Designer - Elements
  gate_flying_fortess_debug: "Debug Modules"
@@ -54,7 +54,7 @@
  gate_designer_fortress_tax: "tax"
  gate_designer_fortress_tax_name: "Governmental Office"
  gate_designer_fortress_tax_desc: "An office for the local government to increase local [concept_tax_capacity]."
- gate_designer_fortress_tax_modifier: "gate_flying_fortress_hospital"
+ gate_designer_fortress_tax_modifier: "gate_flying_fortress_tax"
  gate_flying_fortress_tax: "[concept_gate_flying_fortress]: $gate_designer_fortress_tax_name$"
 
 
