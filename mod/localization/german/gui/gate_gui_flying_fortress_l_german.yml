@@ -1,4 +1,8 @@
 ﻿l_german:
+ gg_selector_flying_fortress_title: "Festung stationieren" #loc:4b1d048a:fc885701
+ gg_selector_flying_fortress_sub_title: "Die [concept_gate_flying_fortress] in einem beliebigen [concept_state] eines [Concept('concept_power_bloc_member', 'Machtblockmitglieds')] stationieren" #loc:93fce515:69054f74
+ gg_selector_flying_fortress_select: "#header [State.GetName]#!\nDie [concept_gate_flying_fortress] in diesem [concept_state] stationieren?\nSie lässt sich danach [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.ScriptValue('gate_fortress_move_cooldown')))] lang nicht verlegen.[AddLocalizationIf(State.MakeScope.Var('gate_flying_fortress_entity').IsSet, 'gg_selector_flying_fortress_select_already')]" #loc:77b41570:04434199
+ gg_selector_flying_fortress_select_already: "\n\n@warning! Die [concept_gate_flying_fortress] ist bereits in diesem [concept_state] stationiert." #loc:767e275a:8a5b0fd2
  gg_designer_fortress_title: "Festungsdesigner" #loc:64cda7e6:9e72055e
  gg_designer_fortress_sub_title: "Eine [concept_gate_flying_fortress] für unseren [concept_power_bloc] entwerfen" #loc:3ef5ca2f:8084d7f6
  gg_designer_fortress_info: "[Concept('concept_gate_flying_fortress', '$concept_gate_flying_fortresses|q$')] sind in einem [concept_state] stationiert und gewähren dem Staat selbst sowie den [Concept('concept_unit', '$concept_units|q$')], die in dem Staat kämpfen, Boni." #loc:f0ff1f36:d8645515
@@ -11,12 +15,8 @@
  gg_designer_modifier_tooltip: "#header [ModifierEntry.GetName]#!\n[ModifierEntry.GetDesc]"
  gg_designer_modules_info: "Belegte [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_module_simple|q$')]-Plätze: [Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_selected_modules')|0v]/[Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_available_modules')|0v]" #loc:b8ee9043:b674867c
  gg_designer_modules_info_tooltip: "#header Belegte [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots_simple|q$')]#!\n[GetScriptedGui('gg_designer_used_modules').ExecuteTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:33f9150c:525f2415
- gg_designer_modules_base: "$gate_designer_base_name$"
+ gg_designer_modules_base: "$gate_designer_fortress_base_name$" #loc:f4a8ae59:f4a8ae59
  gg_designer_modules_dynamic: "[THIS.Var('name').GetFlagName]"
- decision_gate_create_flying_fortress: "$concept_gate_flying_fortress$ erschaffen" #loc:56918cd7:d2fe4947
- decision_gate_create_flying_fortress_desc: "Eine neue [concept_gate_flying_fortress] für unseren [concept_power_bloc] erschaffen." #loc:95715a63:a509d49c
- decision_gate_edit_flying_fortress: "$concept_gate_flying_fortress$ verändern" #loc:0920fae3:147134be
- decision_gate_edit_flying_fortress_desc: "Die [concept_gate_flying_fortress] unseres [concept_power_bloc]s verändern." #loc:b5840abc:b0ade25c
 
 # Fortress Designer - Elements
  gate_flying_fortess_debug: "Debug-Module" #loc:677bec8c:c81b510e
@@ -40,3 +40,18 @@
  gate_designer_fortress_weather_desc: "Diese Lenkung reguliert das Wetter in dem [concept_state], in dem die Festung stationiert ist." #loc:317649df:d5eb5e45
  gate_designer_fortress_weather_modifier: "gate_flying_fortress_weather" #loc:9b1918d6:9b1918d6
  gate_flying_fortress_weather: "[concept_gate_flying_fortress]: $gate_designer_fortress_weather_name$"
+ gate_designer_fortress_suppression: "suppression" #loc:ab8b9899:ab8b9899
+ gate_designer_fortress_suppression_name: "Unterdrückungsgarnison" #loc:8e0a0475:04c868be
+ gate_designer_fortress_suppression_desc: "Eine Garnison von Truppen, die örtlichen Widerstand unterdrücken soll." #loc:98ef4066:59bd1988
+ gate_designer_fortress_suppression_modifier: "gate_flying_fortress_suppression" #loc:ec38ac3d:ec38ac3d
+ gate_flying_fortress_suppression: "[concept_gate_flying_fortress]: $gate_designer_fortress_suppression_name$" #loc:62a99297:62a99297
+ gate_designer_fortress_hospital: "hospital" #loc:4282c85b:4282c85b
+ gate_designer_fortress_hospital_name: "Krankenhaus" #loc:bbf4aa0d:3962c198
+ gate_designer_fortress_hospital_desc: "Ein Krankenhaus, das die Zivilbevölkerung medizinisch versorgt und auch zur militärischen Unterstützung genutzt werden kann." #loc:196f5543:1a35c6a2
+ gate_designer_fortress_hospital_modifier: "gate_flying_fortress_hospital" #loc:87ef3a2e:87ef3a2e
+ gate_flying_fortress_hospital: "[concept_gate_flying_fortress]: $gate_designer_fortress_hospital_name$" #loc:c6788759:c6788759
+ gate_designer_fortress_tax: "tax" #loc:8e81ba76:8e81ba76
+ gate_designer_fortress_tax_name: "Verwaltungsamt" #loc:607eb5b6:beb67e7f
+ gate_designer_fortress_tax_desc: "Ein Amt der örtlichen Verwaltung, das die örtliche [concept_tax_capacity] erhöht." #loc:e4fbae32:7f57cee6
+ gate_designer_fortress_tax_modifier: "gate_flying_fortress_tax" #loc:1f7f8923:1f7f8923
+ gate_flying_fortress_tax: "[concept_gate_flying_fortress]: $gate_designer_fortress_tax_name$" #loc:36b02aa3:36b02aa3

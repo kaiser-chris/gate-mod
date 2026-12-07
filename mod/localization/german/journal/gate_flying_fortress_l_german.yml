@@ -1,0 +1,27 @@
+﻿l_german:
+# Decision
+ decision_gate_create_flying_fortress: "$concept_gate_flying_fortress$ erschaffen" #loc:56918cd7:d2fe4947
+ decision_gate_create_flying_fortress_desc: "Eine neue [concept_gate_flying_fortress] für unseren [concept_power_bloc] erschaffen." #loc:95715a63:a509d49c
+# Journal Entry
+ je_gate_flying_fortress: "Fliegende Festung" #loc:3888c4c1:38cedd46
+ je_gate_flying_fortress_reason: "$concept_gate_flying_fortress_desc$" #loc:e8d2d113:e8d2d113 #TODO: je_gate_flying_fortress_reason
+ je_gate_flying_fortress_invalid_conclusion_desc: "Wir sind nicht mehr [concept_power_bloc_leader] oder haben alle Stufen von [GetPowerBlocPrincipleGroup('principle_group_gate_flying_fortress')] ([concept_power_bloc_principle_group]) entfernt" #loc:2610b786:d9b93310
+ je_gate_flying_fortress_modules: "$concept_gate_flying_fortress_modules$" #loc:733e20ec:733e20ec
+ je_gate_flying_fortress_location: "Stationiert in [Scope.Var('location').GetState.GetName], im Besitz von [Scope.Var('location').GetState.GetOwner.GetName]." #loc:8ea03b23:bddcf908
+ je_gate_flying_fortress_no_location: "Nirgendwo stationiert." #loc:105a5495:2a4b2b4c
+ je_gate_flying_fortress_map_legend_fortress: "[concept_gate_flying_fortress]" #loc:da6539ea:da6539ea
+ je_gate_flying_fortress_map_legend_bloc: "[concept_power_bloc_member]" #loc:e84f8239:e84f8239
+ je_gate_flying_fortress_map_tooltip_fortress: "#header [THIS.GetState.GetName]#!\nUnsere [concept_gate_flying_fortress] ist in diesem Staat stationiert." #loc:b07a69e2:71c5e56b
+ je_gate_flying_fortress_map_tooltip_bloc: "#header [THIS.GetState.GetName]#!\nDieser Staat gehört [THIS.GetState.GetCountry.GetName], einem [concept_power_bloc_member]." #loc:145de1e4:4d971524
+ sb_gate_flying_fortress_modify_name: "$concept_gate_flying_fortress$ verändern" #loc:0920fae3:147134be
+ sb_gate_flying_fortress_modify_desc: "Die [concept_gate_flying_fortress] unseres [concept_power_bloc]s verändern." #loc:b5840abc:b0ade25c
+ sb_gate_flying_fortress_station_name: "$concept_gate_flying_fortress$ stationieren" #loc:05591a20:44a1fb13
+ sb_gate_flying_fortress_station_desc: "Die [concept_gate_flying_fortress] in einen neuen [concept_state] verlegen." #loc:4c199a8c:458a6937
+# Effects & Triggers
+ effect_gate_open_fortress_designer: "Designer der [Concept('concept_gate_flying_fortress', 'Fliegenden Festung')] öffnen" #loc:fd72ab0e:277243f3
+ trigger_gate_fortress_designer_open: "Der Festungsdesigner ist #bold nicht#! bereits geöffnet" #loc:4018149c:2a6efb54
+ trigger_gate_fortress_designer_cooldown_on: "Die Festung wurde kürzlich verändert und lässt sich für weitere #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_modify_cooldown'))]#! nicht verändern" #loc:29b61220:9eea1a1e
+ trigger_gate_fortress_designer_cooldown_off: "Die Festung wurde in letzter Zeit #bold nicht#! verändert" #loc:aa352a0b:be77f558
+ trigger_gate_fortress_selector_open: "Die Auswahl des Festungsstandorts ist #bold nicht#! bereits geöffnet" #loc:dc5bb699:3b16acc2
+ trigger_gate_fortress_selector_cooldown_on: "Die Festung wurde kürzlich verlegt und lässt sich für weitere #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_move_cooldown'))]#! nicht verlegen" #loc:fbcaa871:0cec10db
+ trigger_gate_fortress_selector_cooldown_off: "Die Festung wurde in letzter Zeit #bold nicht#! verlegt" #loc:536e6004:b1c3f9f1

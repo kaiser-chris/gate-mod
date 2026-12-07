@@ -5,6 +5,7 @@
  notification_group_gate_veiled_interior: "$je_gate_veiled_interior$" #loc:8d81b8ed:8d81b8ed
  notification_group_gate_dungeon_delve: "[concept_gate_dungeon_delve]" #loc:dd558b8e:dd558b8e
  notification_group_gate_dungeon_party: "[concept_gate_dungeon_party]" #loc:e5a7c45c:e5a7c45c
+ notification_group_gate_flying_fortress: "[concept_gate_flying_fortress]" #loc:da6539ea:da6539ea
 ## Arcane Council
  notification_message_gate_new_high_mage_name: "[TopScope.sCha('new_high_mage').GetFullName] aus [TopScope.sCha('new_high_mage').GetCountry.GetName] wird [concept_gate_arcane_council_high_mage]" #loc:e5938f18:1033f264
  notification_message_gate_new_high_mage_desc: "[TopScope.sCha('new_high_mage').GetFullName] aus [TopScope.sCha('new_high_mage').GetCountry.GetName] wurde zum neuen [concept_gate_arcane_council_high_mage] des [concept_gate_arcane_council] gewählt." #loc:c68cb872:cc786fe2
@@ -29,6 +30,12 @@
  notification_message_gate_arcanist_died_name: "Unser [concept_gate_magic_researcher] [TopScope.sCha('magic_researcher').GetFullName] ist verstorben" #loc:bb6e7b80:995b6f31
  notification_message_gate_arcanist_died_desc: "Unser [concept_gate_magic_researcher] [TopScope.sCha('magic_researcher').GetFullName] ist verstorben." #loc:622170f5:5f93b917
  notification_message_gate_arcanist_died_tooltip: "#header $notification_message_gate_arcanist_died_name$#!\n$TOOLTIP_DELIMITER$\n$notification_message_gate_arcanist_died_desc$"
+ notification_message_gate_flying_fortress_removed_modules_name: "Unsere [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules|q$')] wurden zurückgesetzt" #loc:84ba1556:cca1d820
+ notification_message_gate_flying_fortress_removed_modules_desc: "Da die Anzahl der [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')] verringert wurde, wurden unsere [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules|q$')] zurückgesetzt." #loc:13ebfe45:1d5acb20
+ notification_message_gate_flying_fortress_removed_modules_tooltip: "#header $notification_message_gate_flying_fortress_removed_modules_name$#!\n$TOOLTIP_DELIMITER$\n$notification_message_gate_flying_fortress_removed_modules_desc$" #loc:d41ae7d5:d41ae7d5
+ notification_message_gate_flying_fortress_conquered_location_name: "Standort der [Concept('concept_gate_flying_fortress', 'Fliegenden Festung')] erobert" #loc:9b03e5a1:11f2f1b3
+ notification_message_gate_flying_fortress_conquered_location_desc: "Der [concept_state], in dem die [concept_gate_flying_fortress] stationiert war, wurde von einem anderen Land erobert." #loc:c702a768:f2ec50a1
+ notification_message_gate_flying_fortress_conquered_location_tooltip: "#header $notification_message_gate_flying_fortress_conquered_location_name$#!\n$TOOLTIP_DELIMITER$\n$notification_message_gate_flying_fortress_conquered_location_desc$" #loc:30b88f5b:30b88f5b
 ## Dungeon Delve
  notification_message_gate_dungeon_delve_advance_name: "Unsere [concept_gate_dungeon_party] ist zur nächsten [concept_gate_dungeon_layer] vorgerückt" #loc:b6cc1776:5c732c68
  notification_message_gate_dungeon_delve_advance_desc: "Bei der [concept_gate_dungeon_delve] im [concept_gate_dungeon] #v [TopScope.sJE('journal_entry').MakeScope.Var('expedition').Var('dungeon').Var('name').GetFlagName]#! ist unsere [concept_gate_dungeon_party] zur nächsten [concept_gate_dungeon_layer] vorgerückt." #loc:e1478352:17d24caf
