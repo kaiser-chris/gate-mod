@@ -1,46 +1,46 @@
 ﻿l_spanish:
 # Monster Congress
- je_gate_monster_congress: "National Congress on Monsters"
- je_gate_monster_congress_custom_goal: "The Congress has concluded."
- je_gate_monster_congress_reason: "The grand hall buzzed with tension as the National Congress on Monsters convened, bringing together politicians, researchers, and military leaders under one roof. Charts filled the walls, displaying the devastation of past attacks. Researchers spoke urgently of patterns and anomalies in monster behavior, their voices laced with unease. Military commanders outlined new strategies, their plans bristling with firepower and precision. Politicians argued fiercely, torn between allocating resources for defense and investing in research to uncover the root cause."
- je_gate_monster_congress_in_progress: "We are enacting the [TopScope.sJE('journal_entry').MakeScope.Var('selected_law').GetLawType.GetName] [concept_law]."
- je_gate_monster_congress_not_started: "We need to select a law and start the congress."
- je_gate_monster_congress_button_start: "Start enacting selected law"
- je_gate_monster_congress_button_start_desc: "Starts our Congress on how to handle future monster attacks."
- je_gate_monster_congress_button_start_block_started: "The Congress has not started"
- je_gate_monster_congress_button_start_block_no_law: "We have selected a law"
- je_monster_congress_button_start_effect: "Starts enacting the selected [concept_law]."
- pb_gate_monster_congress_name: "Congress Progress"
- pb_gate_monster_congress_desc: "Progress: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)6')|0]#! of 6 months"
- pb_gate_monster_congress_block: "the Congress has not Started"
- pb_gate_monster_congress_progress: "the Congress is in Progress"
+ je_gate_monster_congress: "Congreso nacional sobre monstruos" #loc:335c767f:5a1e6a05
+ je_gate_monster_congress_custom_goal: "El congreso ha concluido." #loc:f1621a13:9689bb47
+ je_gate_monster_congress_reason: "La gran sala bullía de tensión cuando se reunió el Congreso nacional sobre monstruos, que congregó bajo un mismo techo a políticos, investigadores y mandos militares. Las paredes estaban cubiertas de gráficos que mostraban la devastación de los ataques anteriores. Los investigadores hablaban con urgencia de patrones y anomalías en el comportamiento de los monstruos, con la voz teñida de inquietud. Los comandantes militares exponían nuevas estrategias, con planes erizados de potencia de fuego y precisión. Los políticos discutían con ferocidad, divididos entre destinar recursos a la defensa o invertir en investigación para descubrir la causa de fondo." #loc:25ae7258:6332143d
+ je_gate_monster_congress_in_progress: "Estamos promulgando la [concept_law|l] [TopScope.sJE('journal_entry').MakeScope.Var('selected_law').GetLawType.GetName]." #loc:c713cfa5:87db13cb
+ je_gate_monster_congress_not_started: "Tenemos que seleccionar una ley e iniciar el congreso." #loc:4014f7a8:94886eee
+ je_gate_monster_congress_button_start: "Empezar a promulgar la ley seleccionada" #loc:21044345:2d3075f5
+ je_gate_monster_congress_button_start_desc: "Inicia nuestro congreso sobre cómo afrontar futuros ataques de monstruos." #loc:f20508cd:fb45a8ed
+ je_gate_monster_congress_button_start_block_started: "El congreso no ha comenzado" #loc:19b5c384:cff5bc73
+ je_gate_monster_congress_button_start_block_no_law: "Hemos seleccionado una ley" #loc:31b4c036:b6a89d54
+ je_monster_congress_button_start_effect: "Empieza a promulgar la [concept_law|l] seleccionada." #loc:38fd8306:01d85d6f
+ pb_gate_monster_congress_name: "Progreso del congreso" #loc:1a86486b:77c3d56d
+ pb_gate_monster_congress_desc: "Progreso: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)6')|0]#! de 6 meses" #loc:41266389:caf89d16
+ pb_gate_monster_congress_block: "el congreso no ha comenzado" #loc:e0b759b8:731cead9
+ pb_gate_monster_congress_progress: "el congreso está en curso" #loc:be9b974b:013e9a80
 # Modifiers
- modifier_gate_monster_horde_cost: "Monster Horde Help"
- modifier_gate_monster_congress: "Monster Congress in Progress"
+ modifier_gate_monster_horde_cost: "Ayuda contra la horda de monstruos" #loc:b4787012:c32c0857
+ modifier_gate_monster_congress: "Congreso sobre monstruos en curso" #loc:c9b9026b:ea47ad22
 # Events
- gate_monster_attack.1.t: "A Horde of Monsters"
- gate_monster_attack.1.d: "A horde of Monsters spawned form the rising [concept_gate_mana_density] in [SCOPE.sState('monster_horde_state').GetName]."
- gate_monster_attack.1.f: "As mana seeped into the earth, it unleashed a torrent of ancient, forgotten horrors. From the cracks in the ground, a horde of monstrous creatures erupted, their eyes glowing with the wild, untamed energy of the arcane."
- gate_monster_attack.1.a1: "We shall help with all we have."
- gate_monster_attack.1.b1: "Send help and researchers."
- gate_monster_attack.1.c1: "There is nothing we can do."
- gate_monster_attack.1.a2: "We shall help with all we have."
- gate_monster_attack.1.b2: "Send help and researchers."
- gate_monster_attack.1.c2: "There is nothing we can do."
- gate_monster_attack.2.t: "The Army was Victorious"
- gate_monster_attack.2.d: "Our army defended our civilians with minimal casualties."
- gate_monster_attack.2.f: "As the beasts descended upon the countryside, chaos erupted in the villages. Yet, amidst the panic, the army held their ground. Soldiers in splendid uniforms and polished boots formed disciplined lines, muskets at the ready. Cannons roared, their thunder shaking the earth as grapeshot tore into the monstrous horde. Bayonets gleamed in the torchlight as cavalry swept in, sabers flashing against the night."
- gate_monster_attack.2.a: "Congratulate them."
- gate_monster_attack.2.b: "Investigate the Aftermath."
- gate_monster_attack.3.t: "Civilians defended Themself"
- gate_monster_attack.3.d: "Local civilians were forced to defend themself, which lead to major casualties and destruction."
- gate_monster_attack.3.f: "The monsters came as the civilians had long feared, tearing through homes and fields under a blood-red sky. Their pleas for protection had been dismissed, their warnings ignored. Left to their own devices, they fought back with whatever they could muster—makeshift barricades, hunting rifles, torches, and sheer desperation. The battle was chaotic and grim, courage born from necessity as they stood against the beasts. Though some managed to fell the creatures with fire and steel, the cost was staggering. Entire towns were left in ruins, and countless lives were lost."
- gate_monster_attack.3.a: "Devastating."
- gate_monster_attack.4.t: "Congress on Monsters has Concluded"
- gate_monster_attack.4.d: "We have successfully enacted the [TopScope.sLaw('selected_law').GetName] [concept_law] and we are now able to enact laws in the [GetLawGroup('lawgroup_gate_monster_hunting').GetName] [concept_law_group]."
- gate_monster_attack.4.f: "The debates at the National Congress on Monsters grew more heated as the hours passed, each faction vying for their vision of survival. Researchers called for deeper understanding, urging caution and investment in studying the monsters’ origins and weaknesses. The military demanded immediate action, proposing preemptive strikes and bolstered defenses, while politicians struggled to balance these strategies with the needs of a shaken populace."
- gate_monster_attack.4.a: "Good now we can combat this Problem."
+ gate_monster_attack.1.t: "Una horda de monstruos" #loc:81958adf:28a84604
+ gate_monster_attack.1.d: "Una horda de monstruos ha surgido de la creciente [concept_gate_mana_density|l] en [SCOPE.sState('monster_horde_state').GetName]." #loc:ae14b776:3cb176e7
+ gate_monster_attack.1.f: "Al filtrarse en la tierra, el maná desató un torrente de horrores antiguos y olvidados. De las grietas del suelo brotó una horda de criaturas monstruosas, con los ojos brillantes de la energía salvaje e indómita de lo arcano." #loc:f121cc24:240053c2
+ gate_monster_attack.1.a1: "Ayudaremos con todo lo que tenemos." #loc:47b0de22:0ea437b4
+ gate_monster_attack.1.b1: "Enviar ayuda e investigadores." #loc:42c528a0:d91f1168
+ gate_monster_attack.1.c1: "No podemos hacer nada." #loc:8dc19c03:d216d151
+ gate_monster_attack.1.a2: "Ayudaremos con todo lo que tenemos." #loc:47b0de22:0ea437b4
+ gate_monster_attack.1.b2: "Enviar ayuda e investigadores." #loc:42c528a0:d91f1168
+ gate_monster_attack.1.c2: "No podemos hacer nada." #loc:8dc19c03:d216d151
+ gate_monster_attack.2.t: "El ejército salió victorioso" #loc:aba215ca:957d7dec
+ gate_monster_attack.2.d: "Nuestro ejército defendió a la población civil con bajas mínimas." #loc:0441fbc1:1a61614e
+ gate_monster_attack.2.f: "Cuando las bestias cayeron sobre la campiña, el caos estalló en las aldeas. Pero, en medio del pánico, el ejército aguantó la posición. Soldados de espléndidos uniformes y botas lustradas formaron líneas disciplinadas, con los mosquetes prestos. Los cañones rugieron y su trueno sacudió la tierra mientras la metralla desgarraba a la monstruosa horda. Las bayonetas relucían a la luz de las antorchas cuando irrumpió la caballería, con los sables centelleando en la noche." #loc:f70bcdc4:586dc93a
+ gate_monster_attack.2.a: "Felicitarlos." #loc:f4740742:cdb9466c
+ gate_monster_attack.2.b: "Investigar las secuelas." #loc:6c06b822:0c159452
+ gate_monster_attack.3.t: "Los civiles se defendieron solos" #loc:63eb7947:83ce1064
+ gate_monster_attack.3.d: "Los civiles de la zona se vieron obligados a defenderse solos, lo que causó numerosas bajas y gran destrucción." #loc:62b3eefc:b1590abb
+ gate_monster_attack.3.f: "Los monstruos llegaron tal como los civiles temían desde hacía tiempo y arrasaron casas y campos bajo un cielo rojo sangre. Sus súplicas de protección habían sido desoídas, y sus advertencias, ignoradas. Abandonados a su suerte, se defendieron con lo que pudieron reunir: barricadas improvisadas, escopetas de caza, antorchas y pura desesperación. La batalla fue caótica y sombría, con un valor nacido de la necesidad mientras plantaban cara a las bestias. Aunque algunos lograron abatir a las criaturas a fuego y acero, el precio fue abrumador. Pueblos enteros quedaron en ruinas, y se perdieron incontables vidas." #loc:77a9bf66:8de5fdc9
+ gate_monster_attack.3.a: "Devastador." #loc:de734615:7a512fa1
+ gate_monster_attack.4.t: "El congreso sobre monstruos ha concluido" #loc:74ffdf2c:34b4d4a3
+ gate_monster_attack.4.d: "Hemos promulgado con éxito la [concept_law|l] [TopScope.sLaw('selected_law').GetName] y ahora podemos promulgar leyes del [concept_law_group|l] [GetLawGroup('lawgroup_gate_monster_hunting').GetName]." #loc:057a0907:31ca6955
+ gate_monster_attack.4.f: "Los debates del Congreso nacional sobre monstruos se fueron acalorando con el paso de las horas, mientras cada facción pugnaba por imponer su visión de la supervivencia. Los investigadores pedían una comprensión más profunda e instaban a la cautela y a invertir en el estudio de los orígenes y las debilidades de los monstruos. Los militares exigían acción inmediata y proponían ataques preventivos y defensas reforzadas, mientras los políticos se esforzaban por conciliar estas estrategias con las necesidades de una población conmocionada." #loc:b3f03cb7:c057f860
+ gate_monster_attack.4.a: "Bien, ahora podemos combatir este problema." #loc:7159d856:3f476a4f
  gate_monster_attack.5.t: "$gate_monster_attack$"
- gate_monster_attack.5.d: "[GetHarvestConditionType('gate_monster_attack').GetNameNoIcon] spawned by the increasing [concept_gate_mana_density] are ravaging our civilians in the [TopScope.sState('monster_attack_state').GetName] [concept_state]. Our experts have setup a #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] #yellow [TopScope.sJE('journal_entry').GetName]#!#! to address this problem in the future."
- gate_monster_attack.5.f: "As mana seeped into the earth, it unleashed a torrent of ancient, forgotten horrors. From the cracks in the ground, a horde of monstrous creatures erupted, their eyes glowing with the wild, untamed energy of the arcane."
- gate_monster_attack.5.a: "We need to do something."
+ gate_monster_attack.5.d: "Los [GetHarvestConditionType('gate_monster_attack').GetNameNoIcon] surgidos de la creciente [concept_gate_mana_density|l] están causando estragos entre nuestra población civil en el [concept_state|l] de [TopScope.sState('monster_attack_state').GetName]. Nuestros expertos han organizado un #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] #yellow [TopScope.sJE('journal_entry').GetName]#!#! para abordar este problema en el futuro." #loc:2320a230:b488c943
+ gate_monster_attack.5.f: "Al filtrarse en la tierra, el maná desató un torrente de horrores antiguos y olvidados. De las grietas del suelo brotó una horda de criaturas monstruosas, con los ojos brillantes de la energía salvaje e indómita de lo arcano." #loc:f121cc24:240053c2
+ gate_monster_attack.5.a: "Tenemos que hacer algo." #loc:f9f27c8d:8ff58061

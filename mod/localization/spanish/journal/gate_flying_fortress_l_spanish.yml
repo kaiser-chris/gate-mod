@@ -1,0 +1,27 @@
+﻿l_spanish:
+# Decision
+ decision_gate_create_flying_fortress: "Crear una $concept_gate_flying_fortress$" #loc:56918cd7:ad82265b
+ decision_gate_create_flying_fortress_desc: "Crea una nueva [concept_gate_flying_fortress|l] para tu [concept_power_bloc|l]." #loc:95715a63:2823314b
+# Journal Entry
+ je_gate_flying_fortress: "Fortaleza voladora" #loc:3888c4c1:3b8e2c8a
+ je_gate_flying_fortress_reason: "$concept_gate_flying_fortress_desc$" #loc:e8d2d113:e8d2d113 #TODO: je_gate_flying_fortress_reason
+ je_gate_flying_fortress_invalid_conclusion_desc: "Ya no somos el [concept_power_bloc_leader|l] o hemos eliminado todos los niveles del [concept_power_bloc_principle_group|l] [GetPowerBlocPrincipleGroup('principle_group_gate_flying_fortress')]" #loc:2610b786:d966702d
+ je_gate_flying_fortress_modules: "$concept_gate_flying_fortress_modules$" #loc:733e20ec:733e20ec
+ je_gate_flying_fortress_location: "Estacionada en [Scope.Var('location').GetState.GetName] por [Scope.Var('location').GetState.GetOwner.GetName]." #loc:8ea03b23:7a96c0bf
+ je_gate_flying_fortress_no_location: "No está estacionada en ningún lugar." #loc:105a5495:f51f9f92
+ je_gate_flying_fortress_map_legend_fortress: "[concept_gate_flying_fortress]" #loc:da6539ea:da6539ea
+ je_gate_flying_fortress_map_legend_bloc: "[concept_power_bloc_member]" #loc:e84f8239:e84f8239
+ je_gate_flying_fortress_map_tooltip_fortress: "#header [THIS.GetState.GetName]#!\nNuestra [concept_gate_flying_fortress|l] está estacionada en este estado." #loc:b07a69e2:6a1a3366
+ je_gate_flying_fortress_map_tooltip_bloc: "#header [THIS.GetState.GetName]#!\nEste estado pertenece a [THIS.GetState.GetCountry.GetName], un [concept_power_bloc_member|l]." #loc:145de1e4:feec0d7c
+ sb_gate_flying_fortress_modify_name: "Modificar la $concept_gate_flying_fortress$" #loc:0920fae3:26a2efef
+ sb_gate_flying_fortress_modify_desc: "Modifica la [concept_gate_flying_fortress|l] de tu [concept_power_bloc|l]." #loc:b5840abc:0c419df2
+ sb_gate_flying_fortress_station_name: "Estacionar la $concept_gate_flying_fortress$" #loc:05591a20:cd1ee5c5
+ sb_gate_flying_fortress_station_desc: "Mueve la [concept_gate_flying_fortress|l] a un nuevo [concept_state|l]." #loc:4c199a8c:a5c81e38
+# Effects & Triggers
+ effect_gate_open_fortress_designer: "Abre el diseñador de la [concept_gate_flying_fortress|l]" #loc:fd72ab0e:91a79892
+ trigger_gate_fortress_designer_open: "El diseñador de la fortaleza #bold no#! está ya abierto" #loc:4018149c:e5b50e3d
+ trigger_gate_fortress_designer_cooldown_on: "La fortaleza se ha modificado hace poco y no podrás modificarla durante otros #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_modify_cooldown'))]#!" #loc:29b61220:0490c43d
+ trigger_gate_fortress_designer_cooldown_off: "La fortaleza #bold no#! se ha modificado hace poco" #loc:aa352a0b:696718ba
+ trigger_gate_fortress_selector_open: "El selector de ubicación de la fortaleza #bold no#! está ya abierto" #loc:dc5bb699:40212445
+ trigger_gate_fortress_selector_cooldown_on: "La fortaleza se ha movido hace poco y no podrás moverla durante otros #v [LabelingHelper.GetDaysLocWithoutTooltip(GetPlayer.MakeScope.VarRemaining('gate_fortress_move_cooldown'))]#!" #loc:fbcaa871:275501a7
+ trigger_gate_fortress_selector_cooldown_off: "La fortaleza #bold no#! se ha movido hace poco" #loc:536e6004:c874042c

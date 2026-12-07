@@ -1,13 +1,13 @@
 ﻿l_spanish:
 # Expedition Panel
- gg_panel_expedition_title: "Expedition"
- gg_panel_expedition_action: "Expedition Panel"
- gg_panel_expedition_leader_empty: "No Leader"
+ gg_panel_expedition_title: "Expedición" #loc:49cf93ae:7f1bb66a
+ gg_panel_expedition_action: "Panel de expedición" #loc:f7f5cac2:0512b186
+ gg_panel_expedition_leader_empty: "Sin líder" #loc:75a209f2:cc68992b
  gg_panel_expedition_leader_type: "[AddLocalizationIf(Not(Scope.Var('leader_type').IsSet), 'gg_panel_expedition_leader_empty')][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_militarist')), GC('concept_gate_expedition_leader_militarist').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_politician')), GC('concept_gate_expedition_leader_politician').GetName)][AddTextIf(EqualTo_CFixedPoint(Scope.Var('leader_type').GetValue, Scope.ScriptValue('gate_expedition_leader_industrialist')), GC('concept_gate_expedition_leader_industrialist').GetName)]"
- gg_panel_expedition_no_activity: "Expedition is Idle"
- gg_panel_expedition_no_activity_blink: "#BOLD Start a new Activity#!"
- gg_panel_expedition_activity_header: "General Activities"
- gg_panel_expedition_button_uncover: "Send out Scouts"
- gg_panel_expedition_button_uncover_tooltip: "#header $gg_panel_expedition_button_uncover$#!\nSend our scouts to uncover a new chunk of the [concept_gate_expedition_map].\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]"
- gg_panel_expedition_button_cancel: "End Expedition"
- gg_panel_expedition_button_cancel_tooltip: "#header $gg_panel_expedition_button_cancel$#!\nPack our things and return home.\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]"
+ gg_panel_expedition_no_activity: "La expedición está inactiva" #loc:47e52e13:d01208ee
+ gg_panel_expedition_no_activity_blink: "#BOLD Inicia una nueva actividad#!" #loc:d2cf3bbf:a61e5d3a
+ gg_panel_expedition_activity_header: "Actividades generales" #loc:b90f90a1:3f8aa75f
+ gg_panel_expedition_button_uncover: "Enviar exploradores" #loc:8343bb69:b3f2effe
+ gg_panel_expedition_button_uncover_tooltip: "#header $gg_panel_expedition_button_uncover$#!\nEnvía a nuestros exploradores a descubrir una nueva porción del [concept_gate_expedition_map|l].\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:8e5aa528:941a670e
+ gg_panel_expedition_button_cancel: "Terminar expedición" #loc:e73915cd:66db4d40
+ gg_panel_expedition_button_cancel_tooltip: "#header $gg_panel_expedition_button_cancel$#!\nRecogemos nuestras cosas y volvemos a casa.\n$TOOLTIP_DELIMITER$\n[ScriptedGui.BuildTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:810f074d:151bf307

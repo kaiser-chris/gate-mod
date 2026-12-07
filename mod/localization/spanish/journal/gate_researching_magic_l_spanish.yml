@@ -1,52 +1,52 @@
 ﻿l_spanish:
- magic_researcher_decision: "Hire a new Arcanist"
- magic_researcher_decision_desc: "A [concept_gate_magic_researcher] is needed to lead our [GetBuildingType('building_gate_magic_research_institute').GetName]."
- magic_researcher_decision_no_researcher_tooltip: "We do not have a [concept_gate_magic_researcher]"
- magic_researcher_decision_actively_searching_tooltip: "We are not already searching for a [concept_gate_magic_researcher]"
- research_magic_decision: "Hire a [concept_gate_magic_researcher] and establish our Magic Research Institute"
- research_magic_decision_desc: "Research Magic to learn [concept_gate_magic_knowledge]."
- je_gate_researching_magic: "Researching Magic"
- je_gate_researching_magic_reason: "As mana seeped into the earth, strange disturbances rippled across the land, altering weather patterns and warping the natural world. In response, the country's brightest minds gathered, determined to unravel the mystery behind this newfound force. Researchers, scientists, and mystics alike studied the arcane energy that pulsed beneath the surface, racing against time to comprehend its power."
- je_gate_researching_magic_goal_tt: "Our research has concluded"
- je_gate_researching_magic_missing_researcher: "We do not have a [concept_gate_magic_researcher]."
- je_gate_researching_magic_missing_institute: "We need to construct a [GetBuildingType('building_gate_magic_research_institute').GetName] in our capital."
- je_gate_researching_magic_hiring_researcher: "We are searching for an [concept_gate_magic_researcher]."
- je_gate_researching_magic_low_progress: "Our Research is in its early stages."
- je_gate_researching_magic_medium_progress: "Our Research is bearing fruit."
- je_gate_researching_magic_high_progress: "We are close to understanding Magic."
- je_gate_researching_magic_button_focus_academia: "Focus all our Efforts"
- je_gate_researching_magic_button_focus_academia_desc: "We will focus all our efforts on this research, even if it hurts our technological progress."
- je_gate_researching_magic_button_cancel_focus_academia: "Cancel our focus on Magic"
- je_gate_researching_magic_button_cancel_focus_academia_desc: "We can not continue to focus all our efforts on researching magic."
- pb_gate_researching_magic_name: "Research Progress"
- pb_gate_researching_magic_desc: "Progress: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)"
- pb_gate_researching_magic_missing_institute: "missing [GetBuildingType('building_gate_magic_research_institute').GetName]"
- pb_gate_researching_magic_researcher_busy: "busy [concept_gate_magic_researcher]"
- pb_gate_researching_magic_researcher_dead: "no [concept_gate_magic_researcher]"
- pb_gate_researching_magic_base_value: "our [GetBuildingType('building_gate_magic_research_institute').GetName]"
- pb_gate_researching_magic_focused_efforts: "Focused Efforts"
- pb_gate_researching_magic_magic_gate: "Researching captured [GetBuildingType('building_gate_alxa').GetName]"
- pb_gate_researching_magic_interest_group_leader: "Interest Group Leaders that are Arcanists"
- modifier_gate_focus_researching_magic_cost: "Focused Research"
- character_opinion_magic_researcher: "Magic is our future!"
- character_opinion_magic_researcher_busy: "I am currently on a research expedition."
- character_opinion_magic_researcher_missing_institute: "We need a [GetBuildingType('building_gate_magic_research_institute').GetName]!"
- researching_magic_discovery.t: "An Amazing Discovery"
- researching_magic_discovery.d: "Our understanding of [concept_gate_magic_knowledge] is increasing."
- researching_magic_discovery.result: "We have learned more about magic."
- researching_magic.1.f: "In the wake of the monster horde's devastation, the researchers sifted through the wreckage, desperate for answers. Amid the scorched earth and shattered cities, they uncovered strange, glowing sigils burned into the ground—symbols not seen for centuries. As they studied the remnants, they realized these markings were tied to an ancient form of magic, one that had been awakened by the surge of mana."
- researching_magic.1.a: "Fascinating and Horrifying."
- researching_magic.2.f: "In the aftermath of a bizarre event where a forest sprouted overnight, researchers flocked to the site, intrigued by the rapid growth. The air was thick with mana, a shimmering haze that pulsed with life. Examining the plants, they found leaves etched with glowing veins and roots that delved impossibly deep, drawing from a source beyond the natural world."
- researching_magic.2.a: "Fascinating."
- researching_magic.3.t: "Research Institute Established"
- researching_magic.3.d: "We have established our [GetBuildingType('building_gate_magic_research_institute').GetName]."
- researching_magic.3.f: "Amid the rising tides of arcane energy, there is a need to understand the mysteries of mana reshaping the world. The Magic Research Institute has been founded, dedicated to growing mankind's understanding of magic. The grand halls, walls etched with glowing runes, and a growing collection of curio stand as testaments to humanity's determination to master the forces now coursing through the Earth."
- researching_magic.3.a: "We will conquer Magic."
- researching_magic.4.t: "Arcanist Hired"
- researching_magic.4.d: "We have hired a new [concept_gate_magic_researcher]."
- researching_magic.4.f: "In a move poised to shape the future of magical discovery, our nation has appointed a new lead Arcanist to head the Magic Research Institute. Renowned for their groundbreaking work on mana-flow dynamics and interdimensional theory, the researcher brings a bold, ambitious vision to the forefront of magical study. Scholars buzz with anticipation, while skeptics question whether their unorthodox methods will yield results—or chaos. As the first experiments begin, the nation watches closely, hoping this appointment will unlock secrets to secure prosperity and power in an increasingly magical world."
- researching_magic.4.a: "Start work immediately."
- researching_magic.4.a.tt: "[SCOPE.sCharacter('magic_researcher').GetFullName] will become our new [concept_gate_magic_researcher]."
- researching_magic.5.t: "Mysteries Revealed"
- researching_magic.5.f: "An unusual magical phenomenon recently swept through the region—its cause uncertain, its form difficult to define. While others watched with apprehension, one of our leading arcane scholars turned curiosity into discovery. Through diligent observation and relentless analysis, they have distilled valuable insights from the chaos. Though the event has passed, its lingering traces have deepened our understanding of magic’s elusive nature, laying the groundwork for future breakthroughs."
- researching_magic.5.a: "Fascinating."
+ magic_researcher_decision: "Contratar a un nuevo arcanista" #loc:5563abb7:e20f403d
+ magic_researcher_decision_desc: "Hace falta un [concept_gate_magic_researcher|l] que dirija nuestro [GetBuildingType('building_gate_magic_research_institute').GetName]." #loc:6a8f2237:869bc8b6
+ magic_researcher_decision_no_researcher_tooltip: "No tenemos un [concept_gate_magic_researcher|l]" #loc:b2070095:a2c6f308
+ magic_researcher_decision_actively_searching_tooltip: "No estamos buscando ya un [concept_gate_magic_researcher|l]" #loc:93ec100a:a3921d62
+ research_magic_decision: "Contratar a un [concept_gate_magic_researcher|l] y fundar nuestro Instituto de investigación mágica" #loc:3d517f78:71e5cc3a
+ research_magic_decision_desc: "Investiga la magia para adquirir [concept_gate_magic_knowledge|l]." #loc:31e55a49:d5cce176
+ je_gate_researching_magic: "La investigación de la magia" #loc:6968f7e2:7a138517
+ je_gate_researching_magic_reason: "A medida que el maná se filtraba en la tierra, extrañas perturbaciones recorrieron el territorio, alteraron el clima y deformaron el mundo natural. En respuesta, las mentes más brillantes del país se reunieron, decididas a desentrañar el misterio de esta nueva fuerza. Investigadores, científicos y místicos estudiaron la energía arcana que palpitaba bajo la superficie, en una carrera contrarreloj por comprender su poder." #loc:ee721151:4e450dc4
+ je_gate_researching_magic_goal_tt: "Nuestra investigación ha concluido" #loc:8ae5e0d0:350510fc
+ je_gate_researching_magic_missing_researcher: "No tenemos un [concept_gate_magic_researcher|l]." #loc:8e038289:00adac83
+ je_gate_researching_magic_missing_institute: "Tenemos que construir un [GetBuildingType('building_gate_magic_research_institute').GetName] en nuestra capital." #loc:513ebf15:4edfcd0c
+ je_gate_researching_magic_hiring_researcher: "Estamos buscando un [concept_gate_magic_researcher|l]." #loc:62e17911:4d900262
+ je_gate_researching_magic_low_progress: "Nuestra investigación está en sus primeras fases." #loc:9223fe40:a3bf9fb2
+ je_gate_researching_magic_medium_progress: "Nuestra investigación está dando frutos." #loc:693182a6:b66c7691
+ je_gate_researching_magic_high_progress: "Estamos cerca de comprender la magia." #loc:b08ca511:e652bee9
+ je_gate_researching_magic_button_focus_academia: "Volcar todos nuestros esfuerzos" #loc:9863642e:222761c8
+ je_gate_researching_magic_button_focus_academia_desc: "Volcaremos todos nuestros esfuerzos en esta investigación, aunque perjudique nuestro progreso tecnológico." #loc:4ca4c2fe:d7af943d
+ je_gate_researching_magic_button_cancel_focus_academia: "Cancelar la prioridad de la magia" #loc:03654e9b:268470be
+ je_gate_researching_magic_button_cancel_focus_academia_desc: "No podemos seguir volcando todos nuestros esfuerzos en investigar la magia." #loc:823d5aa4:43500b9d
+ pb_gate_researching_magic_name: "Progreso de la investigación" #loc:2735f924:9f21f1be
+ pb_gate_researching_magic_desc: "Progreso: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)" #loc:36b6d4dc:e9b0b966
+ pb_gate_researching_magic_missing_institute: "falta el [GetBuildingType('building_gate_magic_research_institute').GetName]" #loc:3dcced24:2209611b
+ pb_gate_researching_magic_researcher_busy: "[concept_gate_magic_researcher|l] ocupado" #loc:54d3c6d3:0df29865
+ pb_gate_researching_magic_researcher_dead: "sin [concept_gate_magic_researcher|l]" #loc:d4b88db2:93d287d7
+ pb_gate_researching_magic_base_value: "nuestro [GetBuildingType('building_gate_magic_research_institute').GetName]" #loc:d8555f5f:2d19fe67
+ pb_gate_researching_magic_focused_efforts: "Esfuerzos concentrados" #loc:2a3f6d90:bddaed69
+ pb_gate_researching_magic_magic_gate: "Investigación de un [GetBuildingType('building_gate_alxa').GetName] capturado" #loc:54da89eb:1544eb02
+ pb_gate_researching_magic_interest_group_leader: "Líderes de grupos de interés que son arcanistas" #loc:51e605bc:04ab3c1d
+ modifier_gate_focus_researching_magic_cost: "Investigación concentrada" #loc:3390957a:96ea9740
+ character_opinion_magic_researcher: "¡La magia es nuestro futuro!" #loc:95afef2c:34b7acaf
+ character_opinion_magic_researcher_busy: "Ahora mismo estoy en una expedición de investigación." #loc:da6c4b91:9adb776e
+ character_opinion_magic_researcher_missing_institute: "¡Necesitamos un [GetBuildingType('building_gate_magic_research_institute').GetName]!" #loc:e294acef:a847887b
+ researching_magic_discovery.t: "Un descubrimiento asombroso" #loc:9afcd712:f15ecc6c
+ researching_magic_discovery.d: "Nuestra comprensión del [concept_gate_magic_knowledge|l] va en aumento." #loc:03fe017d:41f37dd9
+ researching_magic_discovery.result: "Hemos aprendido más sobre la magia." #loc:5b48734c:4186e297
+ researching_magic.1.f: "Tras la devastación causada por la horda de monstruos, los investigadores rebuscaron entre los restos, desesperados por hallar respuestas. Entre la tierra calcinada y las ciudades destrozadas descubrieron extraños sigilos brillantes grabados a fuego en el suelo, símbolos que no se veían desde hacía siglos. Al estudiar los vestigios, comprendieron que aquellas marcas estaban ligadas a una antigua forma de magia, despertada por la oleada de maná." #loc:5c3726c8:abfac6ef
+ researching_magic.1.a: "Fascinante y aterrador." #loc:f9b7a72b:16ef5e21
+ researching_magic.2.f: "Tras un extraño suceso en el que un bosque brotó de la noche a la mañana, los investigadores acudieron en masa al lugar, intrigados por aquel crecimiento vertiginoso. El aire estaba cargado de maná, una bruma trémula que palpitaba de vida. Al examinar las plantas, hallaron hojas surcadas de venas brillantes y raíces que se hundían hasta profundidades imposibles para beber de una fuente ajena al mundo natural." #loc:3e4a33af:cd29d1e8
+ researching_magic.2.a: "Fascinante." #loc:649ba6a9:38cabe36
+ researching_magic.3.t: "Instituto de investigación fundado" #loc:93be97f3:cf4f65fe
+ researching_magic.3.d: "Hemos fundado nuestro [GetBuildingType('building_gate_magic_research_institute').GetName]." #loc:8fb2167d:924decae
+ researching_magic.3.f: "Ante la marea creciente de energía arcana, es necesario comprender los misterios del maná que está transformando el mundo. Se ha fundado el Instituto de investigación mágica, dedicado a ampliar lo que la humanidad sabe de la magia. Sus grandes salas, sus muros grabados con runas brillantes y una colección creciente de curiosidades dan fe de la determinación de la humanidad por dominar las fuerzas que ahora recorren la Tierra." #loc:e2904ca0:c69f8002
+ researching_magic.3.a: "Conquistaremos la magia." #loc:e3150364:c5d0664a
+ researching_magic.4.t: "Arcanista contratado" #loc:30041852:a9b929cf
+ researching_magic.4.d: "Hemos contratado a un nuevo [concept_gate_magic_researcher|l]." #loc:0f359f81:c6f355f3
+ researching_magic.4.f: "En una decisión llamada a marcar el futuro de los descubrimientos mágicos, nuestra nación ha nombrado a un nuevo arcanista jefe para dirigir el Instituto de investigación mágica. De renombre por sus trabajos pioneros sobre la dinámica del flujo de maná y la teoría interdimensional, aporta una visión audaz y ambiciosa a la vanguardia del estudio de la magia. Los eruditos bullen de expectación, mientras los escépticos se preguntan si sus métodos poco ortodoxos darán resultados… o caos. Con los primeros experimentos en marcha, la nación observa con atención, esperando que este nombramiento desvele secretos que aseguren la prosperidad y el poder en un mundo cada vez más mágico." #loc:18b2ba6a:af78ac4f
+ researching_magic.4.a: "Que empiece a trabajar de inmediato." #loc:5994f521:098f324a
+ researching_magic.4.a.tt: "[SCOPE.sCharacter('magic_researcher').GetFullName] será nuestro nuevo [concept_gate_magic_researcher|l]." #loc:9e72fe14:556e4b50
+ researching_magic.5.t: "Misterios revelados" #loc:5ab66385:282f978d
+ researching_magic.5.f: "Un fenómeno mágico inusual ha recorrido hace poco la región; su causa es incierta y su forma, difícil de definir. Mientras otros observaban con aprensión, uno de nuestros principales eruditos arcanos convirtió la curiosidad en descubrimiento. Con observación diligente y análisis incansable, ha extraído del caos valiosas conclusiones. Aunque el suceso ha pasado, sus huellas han profundizado nuestra comprensión de la esquiva naturaleza de la magia y han sentado las bases de futuros avances." #loc:f16bf3c2:e29730ad
+ researching_magic.5.a: "Fascinante." #loc:649ba6a9:38cabe36

@@ -1,93 +1,93 @@
 ﻿l_spanish:
- je_gate_mana_saturation: "Global Mana Saturation"
- je_gate_mana_saturation_goal: "[concept_gate_mana_saturation] has reached its maximum"
- je_gate_mana_saturation_reason: "As the veil between realms thins, mana begins to seep into our world, its presence growing stronger with each passing day. The air hums with newfound energy, and the very fabric of reality seems to shimmer with potential. This steady influx of mana promises to reshape our understanding of magic and power, heralding an era of unprecedented change and opportunity."
- je_gate_mana_saturation_low_progress: "Average [concept_gate_mana_density] around the world is low."
- je_gate_mana_saturation_medium_progress: "Average [concept_gate_mana_density] around the world is getting higher."
- je_gate_mana_saturation_high_progress: "Average [concept_gate_mana_density] around the world is high."
- je_gate_mana_saturation_button_slave_ritual: "Sacrifice Slaves"
- je_gate_mana_saturation_button_slave_ritual_desc: "Sacrifice [GetPopType('slaves').GetName] to increase [concept_gate_mana_density] in one of our states."
- je_gate_mana_saturation_button_slave_ritual_infamy: "Infamy of [SCOPE.sCountry('loc_country_scope').GetName] is less than 100."
- je_gate_mana_saturation_button_slave_ritual_mana_density: "[concept_gate_mana_density] of one of our states is less than 100%."
- je_gate_mana_saturation_button_slave_ritual_cooldown: "Has not executed a slave ritual for one year"
- je_gate_mana_saturation_map_tooltip_gate: "#header Gate to [concept_gate_planet]#!\n[THIS.GetStateRegion.GetName] has a Gate to the planet of [concept_gate_planet]."
- je_gate_mana_saturation_map_tooltip_general: "#header [concept_gate_mana_density]#!\n[THIS.GetStateRegion.GetName] has a [concept_gate_mana_density] of [THIS.Var('mana_density').GetValue|0v]."
- je_gate_mana_saturation_map_tooltip_empty: "#header [concept_gate_mana_density]#!\n[THIS.GetStateRegion.GetName] has no mana yet."
- je_gate_mana_saturation_map_legend_gate: "Magic Gate"
- je_gate_mana_saturation_map_legend_low: "Low [concept_gate_mana_density]"
- je_gate_mana_saturation_map_legend_high: "High [concept_gate_mana_density]"
- gate_mana_saturation_buildings_progress_bar_balance: "$gate_mana$ usage in buildings"
+ je_gate_mana_saturation: "Saturación global de maná" #loc:86c037bf:28bd71c8
+ je_gate_mana_saturation_goal: "La [concept_gate_mana_saturation|l] ha alcanzado su máximo" #loc:3d615f75:6b983a0b
+ je_gate_mana_saturation_reason: "A medida que el velo entre los reinos se adelgaza, el maná empieza a filtrarse en nuestro mundo, y su presencia se hace más fuerte cada día. El aire vibra con una energía nueva, y el tejido mismo de la realidad parece relucir de posibilidades. Este flujo constante de maná promete transformar nuestra comprensión de la magia y del poder, y anuncia una era de cambios y oportunidades sin precedentes." #loc:2b24773d:bae88dee
+ je_gate_mana_saturation_low_progress: "La [concept_gate_mana_density|l] media en el mundo es baja." #loc:32361773:974e2e9b
+ je_gate_mana_saturation_medium_progress: "La [concept_gate_mana_density|l] media en el mundo va en aumento." #loc:dc917585:14d9f963
+ je_gate_mana_saturation_high_progress: "La [concept_gate_mana_density|l] media en el mundo es alta." #loc:ad04463c:343c02ec
+ je_gate_mana_saturation_button_slave_ritual: "Sacrificar esclavos" #loc:1a731e7a:4f7c4abd
+ je_gate_mana_saturation_button_slave_ritual_desc: "Sacrifica [GetPopType('slaves').GetName] para aumentar la [concept_gate_mana_density|l] en uno de nuestros estados." #loc:ef0d9beb:5092487a
+ je_gate_mana_saturation_button_slave_ritual_infamy: "La infamia de [SCOPE.sCountry('loc_country_scope').GetName] es inferior a 100." #loc:09c5b5e7:ebc8a20a
+ je_gate_mana_saturation_button_slave_ritual_mana_density: "La [concept_gate_mana_density|l] de uno de nuestros estados es inferior al 100 %." #loc:879dc4c7:ca8063b3
+ je_gate_mana_saturation_button_slave_ritual_cooldown: "No ha ejecutado un ritual de esclavos durante un año" #loc:4a66bab1:d2667f35
+ je_gate_mana_saturation_map_tooltip_gate: "#header Portal a [concept_gate_planet]#!\n[THIS.GetStateRegion.GetName] tiene un portal al planeta [concept_gate_planet]." #loc:e91e7fd3:b43e0c10
+ je_gate_mana_saturation_map_tooltip_general: "#header [concept_gate_mana_density]#!\n[THIS.GetStateRegion.GetName] tiene una [concept_gate_mana_density|l] de [THIS.Var('mana_density').GetValue|0v]." #loc:679dd6de:9e514343
+ je_gate_mana_saturation_map_tooltip_empty: "#header [concept_gate_mana_density]#!\n[THIS.GetStateRegion.GetName] aún no tiene maná." #loc:73cdc4db:29c25466
+ je_gate_mana_saturation_map_legend_gate: "Portal mágico" #loc:712a6b53:66cd7022
+ je_gate_mana_saturation_map_legend_low: "[concept_gate_mana_density] baja" #loc:7a23f09e:a85450ce
+ je_gate_mana_saturation_map_legend_high: "[concept_gate_mana_density] alta" #loc:4ca18e9c:667853ac
+ gate_mana_saturation_buildings_progress_bar_balance: "Uso de $gate_mana$ en edificios" #loc:ac0ef0c9:a8f19253
  gate_mana_saturation_mages_progress_bar_balance: "[GetPopType('gate_mages').GetName]"
- gate_mana_saturation_ritual_progress_bar_balance: "Rituals"
+ gate_mana_saturation_ritual_progress_bar_balance: "Rituales" #loc:1f3fcae9:de5f1fca
 
 ## Mana Saturation Events
- gate_mana_saturation.1.t: "A World of Magic"
- gate_mana_saturation.1.d: "[concept_gate_mana_saturation] has reached its maximum."
- gate_mana_saturation.1.f: "The world now thrums with a constant, low vibration, the air thick with the shimmer of unseen forces. Every stone, every leaf, every breath hums with the raw, pulsing energy of mana. The oceans glow with an eerie light, and the sky dances with colors never before seen by human eyes. The earth has become a living conduit of power, its very core saturated with magic."
- gate_mana_saturation.1.a: "Nothing will ever be the same."
- gate_mana_saturation.2.t: "Heinous Ritual"
- gate_mana_saturation.2.d: "Increase [concept_gate_mana_density] through ritual sacrifices."
- gate_mana_saturation.2.f: "In the shadow of towering spires, whispers of dark rituals filled the air. The council decreed that to saturate the earth with mana, the blood of the enslaved would be spilled. Beneath a blood-red moon, the condemned were led to ancient altars, their lives exchanged for the promise of arcane power. The earth drank deeply, its veins pulsing with new energy, as the price of power was paid in the currency of despair."
- gate_mana_saturation.2.a: "This world needs more magic whatever the price."
- gate_mana_saturation.2.a_progress_tt: "Increases [concept_gate_mana_density] by 50% in [SCOPE.sStateRegion('ritual_state_region').GetName]."
- gate_mana_saturation.2.b: "We need to stop this madness."
- gate_mana_saturation.3.t: "Mana Bloom"
- gate_mana_saturation.3.d: "Through increased [concept_gate_mana_density] plants are growing faster in [SCOPE.sState('magic_growing_state').GetName]."
- gate_mana_saturation.3.f: "As the veil between worlds thinned, mana seeped into the earth like a whispered secret. Overnight, seeds burst into bloom, vines spiraled skyward, and ancient trees unfurled leaves of radiant green. The land hummed with newfound life, a vibrant pulse in every root and branch, as nature thrived in this enchanted dawn."
- gate_mana_saturation.3.a: "This will change how we grow crops."
- gate_mana_saturation.3.b: "Send our [concept_gate_magic_researcher]."
- gate_mana_saturation.4.t: "Crystallizing Air"
- gate_mana_saturation.4.d: "The [concept_gate_mana_density] in [SCOPE.sState('mana_crystalizing_state').GetName] has reached a critical level and now increases [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')] but also boosts our [GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName] output."
- gate_mana_saturation.4.f: "In [SCOPE.sState('mana_crystalizing_state').GetNameNoFormatting], the air itself has begun to condense into mana crystals, forming along eaves, fields, and even in open sky without ritual or guidance. What was once the careful work of trained mages now occurs unbidden, a sign of magical saturation beyond anything previously recorded. The economic potential is immense, and extraction has already begun in earnest. Yet alongside this abundance comes a cost: laborers and residents alike report a persistent ailment, as fine crystalline particulates settle in the lungs. Physicians have named it “crystal lung,” a slow and debilitating condition that spreads with every breath. For now, the flow of mana crystals continues—and few are willing to halt it."
- gate_mana_saturation.4.a: "A boon or catastrophe?"
- gate_mana_saturation.4.b: "Send our [concept_gate_magic_researcher]."
+ gate_mana_saturation.1.t: "Un mundo de magia" #loc:af8bbe62:5276a437
+ gate_mana_saturation.1.d: "La [concept_gate_mana_saturation|l] ha alcanzado su máximo." #loc:2e8606ae:996da3f0
+ gate_mana_saturation.1.f: "El mundo late ahora con una vibración constante y grave, y el aire está cargado del resplandor de fuerzas invisibles. Cada piedra, cada hoja, cada aliento vibra con la energía pura y palpitante del maná. Los océanos brillan con una luz espectral, y en el cielo danzan colores que ningún ojo humano había visto jamás. La tierra se ha convertido en un conducto vivo de poder, con su núcleo mismo saturado de magia." #loc:9bd6c189:f88627c3
+ gate_mana_saturation.1.a: "Nada volverá a ser igual." #loc:4d5feb78:fafce0ec
+ gate_mana_saturation.2.t: "Ritual atroz" #loc:2b853247:d7aeb0f9
+ gate_mana_saturation.2.d: "Aumenta la [concept_gate_mana_density|l] mediante sacrificios rituales." #loc:da5517ab:40b217db
+ gate_mana_saturation.2.f: "A la sombra de altísimas agujas, el aire se llenó de susurros sobre rituales oscuros. El consejo decretó que, para saturar la tierra de maná, se derramaría la sangre de los esclavizados. Bajo una luna roja como la sangre, los condenados fueron conducidos a antiguos altares, y sus vidas se cambiaron por la promesa del poder arcano. La tierra bebió con avidez, y sus venas palpitaron con nueva energía, mientras el precio del poder se pagaba en la moneda de la desesperación." #loc:caaad976:0cf8ea49
+ gate_mana_saturation.2.a: "Este mundo necesita más magia, cueste lo que cueste." #loc:4fc72e36:ac54f4cc
+ gate_mana_saturation.2.a_progress_tt: "Aumenta la [concept_gate_mana_density|l] un 50 % en [SCOPE.sStateRegion('ritual_state_region').GetName]." #loc:0dd71438:88057e8a
+ gate_mana_saturation.2.b: "Tenemos que detener esta locura." #loc:9424cd9b:c3c9cc4b
+ gate_mana_saturation.3.t: "Floración de maná" #loc:edf4246d:59283794
+ gate_mana_saturation.3.d: "Por el aumento de la [concept_gate_mana_density|l], las plantas crecen más deprisa en [SCOPE.sState('magic_growing_state').GetName]." #loc:8fa05195:92ac4fa7
+ gate_mana_saturation.3.f: "Al adelgazarse el velo entre los mundos, el maná se filtró en la tierra como un secreto susurrado. De la noche a la mañana, las semillas estallaron en flor, las enredaderas treparon hacia el cielo y los árboles centenarios desplegaron hojas de un verde radiante. La tierra vibraba de vida nueva, con un pulso vigoroso en cada raíz y cada rama, mientras la naturaleza prosperaba en este amanecer encantado." #loc:0224db66:46699305
+ gate_mana_saturation.3.a: "Esto cambiará nuestra forma de cultivar." #loc:a514fc5b:ea3bf599
+ gate_mana_saturation.3.b: "Enviar a nuestro [concept_gate_magic_researcher|l]." #loc:518a8104:fc6810c1
+ gate_mana_saturation.4.t: "Aire cristalizante" #loc:30b62a4f:5ffa1df0
+ gate_mana_saturation.4.d: "La [concept_gate_mana_density|l] en [SCOPE.sState('mana_crystalizing_state').GetName] ha alcanzado un nivel crítico: ahora aumenta la [Concept('concept_pop_growth', '$concept_pop_growth_mortality|q$')], pero también impulsa la producción de nuestros edificios del tipo [GetBuildingType('building_gate_mana_extractor').GetBuildingGroupName]." #loc:08a5bf70:f3d3c98c
+ gate_mana_saturation.4.f: "En [SCOPE.sState('mana_crystalizing_state').GetNameNoFormatting], el propio aire ha empezado a condensarse en cristales de maná, que se forman en los aleros, en los campos e incluso a cielo abierto sin ritual ni guía alguna. Lo que antes era el cuidadoso trabajo de magos adiestrados ocurre ahora de forma espontánea, señal de una saturación mágica que supera todo lo registrado. El potencial económico es inmenso, y la extracción ya ha comenzado en serio. Pero esta abundancia tiene un coste: trabajadores y vecinos sufren una dolencia persistente, pues finas partículas cristalinas se depositan en los pulmones. Los médicos la han llamado «pulmón de cristal», una afección lenta y debilitante que se extiende con cada respiración. Por ahora, el flujo de cristales de maná continúa, y pocos están dispuestos a detenerlo." #loc:b356412b:424c3e6c
+ gate_mana_saturation.4.a: "¿Bendición o catástrofe?" #loc:2b96ba21:4d8c6d54
+ gate_mana_saturation.4.b: "Enviar a nuestro [concept_gate_magic_researcher|l]." #loc:518a8104:fc6810c1
 
 ## Ley Line Events
- gate_ley_line.1.t: "Stonehenge Stirs"
- gate_ley_line.1.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus in Stonehenge."
- gate_ley_line.1.f: "In the quiet mists of the West Country, #v ancient stones long thought silent have begun to hum#!. As mana density surges across the region, Stonehenge—once a solemn monument to forgotten rites—#v awakens in resonance with the arcane energies beneath the earth#!.\n\nGlowing runes now pulse faintly across its weathered surface, and strange phenomena have begun to ripple through the countryside: crops bloom out of season, the sick recover with uncanny speed, and animals gather around the stones in eerie silence.\n\nDruids, #v flock to the site#!, claiming it as a sacred nexus of natural power. With each passing day, the surrounding land grows richer in magic—a beacon of primal energy in a rapidly changing world."
- gate_ley_line.1.a: "This is unexpected."
- gate_ley_line.2.t: "Awakening at Ise"
- gate_ley_line.2.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Ise Shrine."
- gate_ley_line.2.f: "The ley line nexus beneath the Ise Shrine stirs with ancient force as mana density swells across Kansai. In a blinding cascade of celestial light, Amaterasu herself materializes briefly within the inner sanctum. Witnessed by priests and pilgrims alike, she proclaims that the time of divine slumber has ended—and that Toyouke-hime, goddess of agriculture and industry, shall now guide the hands of artisans and laborers through the age of magic and machines. As quickly as she appeared, Amaterasu vanishes, leaving behind a sanctified hush—and industries already reporting strange, inspired advancements."
- gate_ley_line.2.a: "This is wonderful!"
- gate_ley_line.3.t: "Whispers Beneath the First Emperor"
- gate_ley_line.3.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Mausoleum of Qin Shi Huang."
- gate_ley_line.3.f: "In the ancient city of Xian, the ley lines have surged—awakening the long-dormant nexus beneath the Mausoleum of Qin Shi Huang. Peasants laboring nearby speak of a strange pressure in the air, a compulsion to toil without rest, and the faint, rhythmic sound of distant marching echoing from deep underground. Cultivators across the region sense a profound disturbance, a stirring of something immense and buried, yet their scrying yields no answers."
- gate_ley_line.3.a: "This is concerning."
- gate_ley_line.4.t: "The Singing Heart of Uluru"
- gate_ley_line.4.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under Uluru."
- gate_ley_line.4.f: "As mana surges through the ley lines of the Northern Territories, Uluru—the sacred red monolith—awakens with quiet majesty. From its base, crystal-clear water begins to flow, forming an oasis where none existed. The land blossoms in defiance of the desert, blooming with ancestral memories. At night, luminous wisps drift above the waters, pulsing with otherworldly colors—believed by locals to be the spirits of the Dreaming. These ancestral lights stir something deep within the soul, and artists across the region begin creating works infused with vision, reverence, and the echo of ancient songs. The heart of the land sings once more."
- gate_ley_line.4.a: "This is wonderful!"
- gate_ley_line.5.t: "The Return of the Thunder Oak"
- gate_ley_line.5.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Donareiche."
- gate_ley_line.5.f: "In the heart of Hesse, where the ancient Donareiche once stood, the earth trembles—and the great oak rises anew. Fed by the awakened ley lines, its roots crack stone and its canopy stretches wide, pulsing with raw, ancestral power. Though the air around it hums with a deep sense of betrayal, the land flourishes: crops grow fuller, animals are born strong, and the rain falls just when needed. Locals gather in hushed reverence, feeling the weight of forgotten oaths and ancient presence. Whispers of the old gods stir, and prayers once buried under centuries of silence rise once more. The thunder returns—not in fury, but in judgment."
- gate_ley_line.5.a: "This is concerning."
- gate_ley_line.6.t: "Whispers of Stone and Flame"
- gate_ley_line.6.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Rök Rune Stone."
- gate_ley_line.6.f: "As mana thickens in the air of Götaland, a ripple of arcane resonance travels north—awakening the ley line nexus beneath the ancient Rök Rune Stone in Götaland. Its carved runes shimmer with radiant energy, casting flickering light across the countryside. Soon, rune stones across Scandinavia begin to glow, humming softly with long-dormant enchantments. Scholars scramble to decipher the arcane patterns, unlocking long-lost principles of runic magic. In Götaland, local runecarvers become sought-after artisans, their empowered inscriptions accelerating industrial workflows and magical integration. The old stones speak once more, not with words—but with power."
- gate_ley_line.6.a: "Good."
- gate_ley_line.7.t: "The Hunt Rekindled"
- gate_ley_line.7.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Carnac Stones."
- gate_ley_line.7.f: "As mana surges across the land, the ley lines beneath the Carnac Stones blaze to life, casting the ancient monoliths in a spectral glow. In their wake, something stirs—primal and wild. The local people speak of vivid dreams filled with chase and shadow, and a newfound urge to roam the woods and coasts. Passed down instincts long buried reawaken, and with them, the silent call of ancestral hunter-gatherers. The Hunt has returned to Brittany."
- gate_ley_line.7.a: "This is unexpected."
- gate_ley_line.8.t: "The Dragon’s Heart Stirs"
- gate_ley_line.8.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the St. Beatus Caves."
- gate_ley_line.8.f: "Deep within the mist-veiled St. Beatus Caves, long regarded as the stuff of legend and pious folklore, the earth itself has trembled with newfound mana. In the shadows of the awakened ley line, explorers uncovered a pulsing relic nestled in stone—a crystalline core, warm to the touch and humming with ancient power. Scholars now believe it to be the Heart of a Dragon, preserved in slumber since a forgotten age. As it beats faintly once more, it floods the caverns with raw arcane energy, offering insight into primordial magic. One truth becomes clear: the myths of dragons may have held more than fire and fear—they held knowledge."
- gate_ley_line.8.a: "A national treasure."
- gate_ley_line.9.t: "The Burning Vein"
- gate_ley_line.9.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Eternal Flame of Baba Gurgur."
- gate_ley_line.9.f: "As mana density surges across Mesopotamia, the ancient Eternal Flame of Baba Gurgur roars higher, its blue-gold hues flickering with arcane intensity. Beneath its ever-burning presence, geologists and mystics alike are stunned to discover hidden oil wells, pulsing with both black gold and magical resonance. Output surges beyond reason, drawing the attention of industrialists and elementalists in equal measure. Some whisper that the earth itself has been stirred awake—and is bleeding power."
- gate_ley_line.9.a: "That will propel our industry forward."
- gate_ley_line.10.t: "The Sevenfold Blaze"
- gate_ley_line.10.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under the Ateshgah of Baku."
- gate_ley_line.10.f: "In the ancient temple of Ateshgah, where sacred fire has danced for centuries, the mana-rich air now feeds the flames with supernatural vigor. The seven eternal fires roar higher than any living soul remembers, casting radiant light across the Baku sky. Strangely, across the region, fires in forges and furnaces burn hotter and more efficiently, empowering local steelworks with an almost divine heat. Some speak of the fire spirits stirring, others of forgotten prayers being answered. Whatever the truth, the forge gods seem pleased."
- gate_ley_line.10.a: "This is concerning."
- gate_ley_line.11.t: "Waters of Shining Purity"
- gate_ley_line.11.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under Ganges river."
- gate_ley_line.11.f: "The ancient city of Varanasi, long sanctified by tradition and time, now stirs with newfound arcane energy. As the ley line beneath the Ganges awakens, the sacred river glows faintly under moonlight, its waters imbued with gentle, restorative magic. Locals speak of old ailments fading and a sense of deep calm returning to those who bathe along its ghats. With reverence and awe, pilgrims and scholars alike gather to witness the Ganges' rebirth—not just as a spiritual lifeline, but now as a conduit of living mana."
- gate_ley_line.11.a: "This is wonderful!"
- gate_ley_line.12.t: "Blessings of the Lord of the Seven Hills"
- gate_ley_line.12.d: "An increase in the local [concept_gate_mana_density] has lead to the awakening of the ancient [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] nexus under Venkateswara Temple."
- gate_ley_line.12.f: "The awakening of the ley line beneath the Venkateswara Temple has woven ancient divinity with modern arcana. Pilgrims and scholars alike report visions, revelations, and impossible clarity when in the temple's shadow. It is said that Lord Venkateswara now whispers truths through the ley currents—gifting insight to those who dare listen."
- gate_ley_line.12.a: "This is wonderful!"
+ gate_ley_line.1.t: "Stonehenge despierta" #loc:5a3e1a01:362e1a7d
+ gate_ley_line.1.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] de Stonehenge." #loc:a7f2510c:9850f984
+ gate_ley_line.1.f: "En las silenciosas brumas del West Country, #v unas piedras antiguas que se creían mudas han empezado a zumbar#!. Mientras la densidad de maná se dispara en la región, Stonehenge, antaño un solemne monumento a ritos olvidados, #v despierta en resonancia con las energías arcanas que yacen bajo la tierra#!.\n\nUnas runas brillantes palpitan ahora débilmente sobre su superficie erosionada, y extraños fenómenos han empezado a extenderse por la campiña: los cultivos florecen fuera de temporada, los enfermos se recuperan con una rapidez insólita y los animales se reúnen en torno a las piedras en un silencio inquietante.\n\nLos druidas #v acuden en masa al lugar#! y lo reclaman como nexo sagrado del poder de la naturaleza. Cada día que pasa, las tierras de alrededor son más ricas en magia: un faro de energía primigenia en un mundo que cambia a toda prisa." #loc:2696a057:f725804c
+ gate_ley_line.1.a: "Esto es inesperado." #loc:f8d37e01:a0ef4c08
+ gate_ley_line.2.t: "El despertar de Ise" #loc:3ec28ddd:6be10793
+ gate_ley_line.2.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el santuario de Ise." #loc:87405603:c96670d5
+ gate_ley_line.2.f: "El nexo de líneas ley bajo el santuario de Ise se agita con una fuerza ancestral mientras la densidad de maná crece en todo Kansai. En una cascada cegadora de luz celestial, la propia Amaterasu se materializa brevemente en el santuario interior. Ante sacerdotes y peregrinos, proclama que el tiempo del letargo divino ha terminado y que Toyouke-hime, diosa de la agricultura y la industria, guiará desde ahora las manos de artesanos y obreros a través de la era de la magia y las máquinas. Tan deprisa como apareció, Amaterasu se desvanece y deja tras de sí un silencio santificado… e industrias que ya hablan de avances extraños e inspirados." #loc:395615b3:6bf4b39f
+ gate_ley_line.2.a: "¡Esto es maravilloso!" #loc:30937aae:9ad87a8a
+ gate_ley_line.3.t: "Susurros bajo el Primer Emperador" #loc:12d1b55e:95700a2b
+ gate_ley_line.3.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el mausoleo de Qin Shi Huang." #loc:dd3f4600:46cc0f44
+ gate_ley_line.3.f: "En la antigua ciudad de Xian, las líneas ley se han desbordado y han despertado el nexo que dormía desde hacía siglos bajo el mausoleo de Qin Shi Huang. Los campesinos que trabajan en las cercanías hablan de una extraña presión en el aire, de un impulso de trabajar sin descanso y del sonido tenue y rítmico de una marcha lejana que resuena en las profundidades. Los cultivadores de toda la región perciben una profunda perturbación, el despertar de algo inmenso y enterrado, pero sus artes adivinatorias no arrojan respuesta alguna." #loc:048d3e84:bd2d29b8
+ gate_ley_line.3.a: "Esto es preocupante." #loc:a478de8c:cb67840e
+ gate_ley_line.4.t: "El corazón cantor de Uluru" #loc:0a460755:432d3fd3
+ gate_ley_line.4.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo Uluru." #loc:6401052c:269626d8
+ gate_ley_line.4.f: "Mientras el maná recorre las líneas ley de los Territorios del Norte, Uluru, el sagrado monolito rojo, despierta con serena majestad. De su base empieza a manar un agua cristalina que forma un oasis donde antes no lo había. La tierra florece desafiando al desierto, rebosante de recuerdos ancestrales. De noche, unos fuegos fatuos luminosos flotan sobre las aguas y palpitan con colores de otro mundo; los lugareños creen que son los espíritus del Tiempo del Sueño. Esas luces ancestrales remueven algo profundo en el alma, y los artistas de toda la región empiezan a crear obras llenas de visión, de reverencia y del eco de antiguos cantos. El corazón de la tierra vuelve a cantar." #loc:1bd2eeb1:7bc3eb7f
+ gate_ley_line.4.a: "¡Esto es maravilloso!" #loc:30937aae:9ad87a8a
+ gate_ley_line.5.t: "El regreso del Roble del Trueno" #loc:1b65bf2c:2f9e1296
+ gate_ley_line.5.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el Donareiche." #loc:bf703d7f:b860d1e7
+ gate_ley_line.5.f: "En el corazón de Hesse, donde antaño se alzaba el antiguo Donareiche, la tierra tiembla y el gran roble se yergue de nuevo. Alimentado por las líneas ley despiertas, sus raíces quiebran la piedra y su copa se extiende, palpitante de un poder puro y ancestral. Aunque el aire a su alrededor vibra con un hondo sentimiento de traición, la tierra prospera: las cosechas son más abundantes, los animales nacen fuertes y la lluvia cae justo cuando hace falta. Los lugareños se reúnen en callada reverencia y sienten el peso de juramentos olvidados y de una presencia antigua. Los susurros de los viejos dioses se agitan, y plegarias enterradas bajo siglos de silencio vuelven a alzarse. El trueno regresa, no con furia, sino con juicio." #loc:872774b7:584ad9fa
+ gate_ley_line.5.a: "Esto es preocupante." #loc:a478de8c:cb67840e
+ gate_ley_line.6.t: "Susurros de piedra y llama" #loc:1ef36634:c8ac9d39
+ gate_ley_line.6.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo la piedra rúnica de Rök." #loc:dd768efc:b07a0641
+ gate_ley_line.6.f: "Mientras el maná se espesa en el aire de Götaland, una onda de resonancia arcana viaja hacia el norte y despierta el nexo de líneas ley bajo la antigua piedra rúnica de Rök. Sus runas talladas resplandecen con una energía radiante que proyecta una luz trémula sobre la campiña. Pronto, las piedras rúnicas de toda Escandinavia empiezan a brillar y a zumbar suavemente con encantamientos largo tiempo dormidos. Los eruditos se afanan por descifrar los patrones arcanos y desvelan principios de la magia rúnica que se creían perdidos. En Götaland, los talladores de runas locales se convierten en artesanos muy solicitados, y sus inscripciones potenciadas aceleran los procesos industriales y la integración de la magia. Las viejas piedras vuelven a hablar, no con palabras, sino con poder." #loc:3de4be71:4742908d
+ gate_ley_line.6.a: "Bien." #loc:d178bb60:cb8b0690
+ gate_ley_line.7.t: "La caza reavivada" #loc:5070d976:335d0c03
+ gate_ley_line.7.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo los alineamientos de Carnac." #loc:8d9aae31:cbb53fd7
+ gate_ley_line.7.f: "Mientras el maná recorre la tierra, las líneas ley bajo los alineamientos de Carnac cobran vida y bañan los antiguos monolitos en un resplandor espectral. A su paso, algo se agita: algo primario y salvaje. Los lugareños hablan de sueños vívidos llenos de persecución y sombra, y de un nuevo impulso de vagar por bosques y costas. Instintos heredados y largo tiempo enterrados vuelven a despertar, y con ellos la llamada silenciosa de los cazadores-recolectores ancestrales. La Caza ha regresado a Bretaña." #loc:f2586384:75a5b4c7
+ gate_ley_line.7.a: "Esto es inesperado." #loc:f8d37e01:a0ef4c08
+ gate_ley_line.8.t: "El corazón del dragón despierta" #loc:fd3bad39:6c4d7a84
+ gate_ley_line.8.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo las cuevas de San Beato." #loc:10f661bc:eb09aa77
+ gate_ley_line.8.f: "En lo profundo de las cuevas de San Beato, envueltas en bruma y tenidas durante siglos por cosa de leyenda y folclore piadoso, la propia tierra ha temblado con un maná nuevo. A la sombra de la línea ley despierta, los exploradores descubrieron una reliquia palpitante engastada en la roca: un núcleo cristalino, cálido al tacto y vibrante de un poder antiguo. Los eruditos creen ahora que es el corazón de un dragón, conservado en letargo desde una era olvidada. Al volver a latir débilmente, inunda las cavernas de energía arcana pura y ofrece una ventana a la magia primordial. Una verdad queda clara: los mitos sobre dragones quizá encerraban algo más que fuego y miedo; encerraban conocimiento." #loc:b3733f7c:573dae77
+ gate_ley_line.8.a: "Un tesoro nacional." #loc:ecee081d:6abb82b4
+ gate_ley_line.9.t: "La vena ardiente" #loc:8d066de4:1f1b914f
+ gate_ley_line.9.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo la Llama Eterna de Baba Gurgur." #loc:0bdefd88:5e7b087c
+ gate_ley_line.9.f: "Mientras la densidad de maná se dispara en Mesopotamia, la antigua Llama Eterna de Baba Gurgur ruge más alto, y sus tonos azules y dorados titilan con intensidad arcana. Bajo su presencia siempre ardiente, geólogos y místicos descubren atónitos pozos de petróleo ocultos, que palpitan tanto de oro negro como de resonancia mágica. La producción se dispara más allá de toda lógica y atrae por igual la atención de industriales y elementalistas. Algunos susurran que la propia tierra ha despertado… y sangra poder." #loc:d6e01c97:8059ea3a
+ gate_ley_line.9.a: "Eso impulsará nuestra industria." #loc:70de03bc:1c7336cf
+ gate_ley_line.10.t: "La llamarada séptuple" #loc:60f0db24:1783e85b
+ gate_ley_line.10.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el Ateshgah de Bakú." #loc:6977247d:b8bb80fc
+ gate_ley_line.10.f: "En el antiguo templo de Ateshgah, donde el fuego sagrado ha danzado durante siglos, el aire cargado de maná alimenta ahora las llamas con un vigor sobrenatural. Los siete fuegos eternos rugen más alto de lo que recuerda alma viviente alguna y proyectan una luz radiante sobre el cielo de Bakú. Curiosamente, en toda la región los fuegos de forjas y hornos arden con más calor y eficacia, y dotan a las acerías locales de un calor casi divino. Unos hablan de espíritus del fuego que despiertan; otros, de plegarias olvidadas que hallan respuesta. Sea cual sea la verdad, los dioses de la forja parecen complacidos." #loc:7b9c4565:f0c842e0
+ gate_ley_line.10.a: "Esto es preocupante." #loc:a478de8c:cb67840e
+ gate_ley_line.11.t: "Aguas de pureza resplandeciente" #loc:171a6f2d:2edb3cfb
+ gate_ley_line.11.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el río Ganges." #loc:f43d8ba1:67af898e
+ gate_ley_line.11.f: "La antigua ciudad de Benarés, santificada desde hace siglos por la tradición y el tiempo, se agita ahora con una energía arcana nueva. Al despertar la línea ley bajo el Ganges, el río sagrado brilla tenuemente a la luz de la luna, y sus aguas están impregnadas de una magia suave y reparadora. Los lugareños cuentan que viejas dolencias se desvanecen y que una calma profunda vuelve a quienes se bañan en sus ghats. Con reverencia y asombro, peregrinos y eruditos se reúnen para presenciar el renacer del Ganges, ya no solo como sustento espiritual, sino como conducto de maná vivo." #loc:6678e5b7:a8e9ebbe
+ gate_ley_line.11.a: "¡Esto es maravilloso!" #loc:30937aae:9ad87a8a
+ gate_ley_line.12.t: "Bendiciones del Señor de las Siete Colinas" #loc:c4f9102c:3e5de64b
+ gate_ley_line.12.d: "El aumento de la [concept_gate_mana_density|l] local ha despertado el antiguo nexo de [Concept('concept_gate_ley_lines','$concept_gate_ley_line|q$')] bajo el templo de Venkateswara." #loc:d1e111d5:df7ab7cb
+ gate_ley_line.12.f: "El despertar de la línea ley bajo el templo de Venkateswara ha entretejido la divinidad antigua con los arcanos modernos. Peregrinos y eruditos hablan por igual de visiones, revelaciones y una claridad imposible a la sombra del templo. Se dice que el Señor Venkateswara susurra ahora verdades a través de las corrientes ley y concede lucidez a quienes se atreven a escuchar." #loc:fa101720:c7eef1b6
+ gate_ley_line.12.a: "¡Esto es maravilloso!" #loc:30937aae:9ad87a8a

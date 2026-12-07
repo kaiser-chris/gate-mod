@@ -1,60 +1,47 @@
 ﻿l_spanish:
 # Placeholders
- gate_create_bug_report: "CREATE A BUG REPORT IF YOU SEE THIS"
+ gate_create_bug_report: "SI VES ESTO, CREA UN INFORME DE ERROR" #loc:31beb797:6cda2c89
  orphan_fix.1: "$gate_create_bug_report$"
  idle: "$gate_create_bug_report$"
  commander_vs_left: "$gate_create_bug_report$"
  commander_vs_right: "$gate_create_bug_report$"
 # Debug Decisions
- debug_decision_gate_mana_saturation_decision: "DEBUG: Complete $je_gate_mana_saturation$"
- debug_decision_gate_mana_saturation_decision_desc: "Complete $je_gate_mana_saturation$ Journal Entry."
- debug_decision_gate_complete_sg_magic_knowledge: "DEBUG: Complete $je_obj_gate_magic_knowledge$"
- debug_decision_gate_complete_sg_magic_knowledge_desc: "Complete $je_obj_gate_magic_knowledge$ Objective."
- debug_decision_gate_complete_sg_magic_academy: "DEBUG: Complete $je_obj_gate_magic_academy$"
- debug_decision_gate_complete_sg_magic_academy_desc: "Complete $je_obj_gate_magic_academy$ Objective."
- debug_decision_gate_dragon_greenland_decision: "DEBUG: Trigger Greenland Dragon"
- debug_decision_gate_dragon_greenland_decision_desc: "Trigger $gate_dragon.t$ Event in Greenland."
- debug_decision_gate_dragon_california_decision: "DEBUG: Trigger California Dragon"
- debug_decision_gate_dragon_california_decision_desc: "Trigger $gate_dragon.t$ Event in California."
- debug_decision_gate_dragon_kolyma_decision: "DEBUG: Trigger Siberia Dragon"
- debug_decision_gate_dragon_kolyma_decision_desc: "Trigger $gate_dragon.t$ Event in Siberia."
- debug_decision_gate_dragon_himalaya_decision: "DEBUG: Trigger Himalayas Dragon"
- debug_decision_gate_dragon_himalaya_decision_desc: "Trigger $gate_dragon.t$ Event in the Himalayas."
- debug_decision_gate_magic_growing_decision: "DEBUG: Trigger $gate_mana_saturation.3.t$"
- debug_decision_gate_magic_growing_decision_desc: "Trigger $gate_mana_saturation.3.t$ Event."
- debug_decision_gate_monster_horde_decision: "DEBUG: Trigger $gate_monster_attack.1.t$"
- debug_decision_gate_monster_horde_decision_desc: "Trigger $gate_monster_attack.1.t$ Event."
- debug_decision_gate_monster_attack_decision: "DEBUG: Trigger $gate_monster_attack$"
- debug_decision_gate_monster_attack_decision_desc: "Trigger $gate_monster_attack$ harvest condition in our capital."
- debug_decision_gate_toggle_busy_researcher_decision: "DEBUG: Toggle Arcanist Busy"
- debug_decision_gate_toggle_busy_researcher_decision_desc: "Makes our countries [concept_gate_magic_researcher] busy or not."
- debug_decision_gate_trigger_ethics_decision: "DEBUG: Choose Magic Ethic"
- debug_decision_gate_trigger_ethics_decision_desc: "Choose a new Magic Ethic"
- debug_decision_gate_increase_magical_innovation_decision: "DEBUG: Add Magic Innovation"
- debug_decision_gate_increase_magical_innovation_decision_desc: "Adds #v 10000#! [concept_gate_magic_innovation] while ignoring the banking limit."
- debug_decision_gate_accept_vampires: "DEBUG: Accept Vampires"
- debug_decision_gate_accept_vampires_desc: "Starts [concept_gate_vampirism] movement."
- debug_decision_gate_enact_vampire_monarchy: "DEBUG: Enact Eternal Monarchy"
- debug_decision_gate_enact_vampire_monarchy_desc: "Embrace [concept_gate_vampirism]."
- debug_decision_gate_reset_reytu: "DEBUG: Reset Reytu Expedition"
- debug_decision_gate_reset_reytu_desc: "Reload the Reytu Expedition configuration."
- debug_decision_gate_start_reytu: "DEBUG: Start Reytu Expedition"
- debug_decision_gate_start_reytu_desc: "Directly start the Reytu Expedition."
- debug_decision_gate_join_mage_council: "DEBUG: Join $io_gate_arcane_council$"
- debug_decision_gate_join_mage_council_desc: "Create and join this organization."
+ debug_decision_gate_mana_saturation_decision: "DEBUG: Completar $je_gate_mana_saturation$" #loc:52f7d099:aa53fa60
+ debug_decision_gate_mana_saturation_decision_desc: "Completa la anotación en el diario $je_gate_mana_saturation$." #loc:710dcc45:9e4dca47
+ debug_decision_gate_complete_sg_magic_knowledge: "DEBUG: Completar $je_obj_gate_magic_knowledge$" #loc:6857f0f3:dfee692b
+ debug_decision_gate_complete_sg_magic_knowledge_desc: "Completa el objetivo $je_obj_gate_magic_knowledge$." #loc:e85e3990:47d59572
+ debug_decision_gate_complete_sg_magic_academy: "DEBUG: Completar $je_obj_gate_magic_academy$" #loc:cddeeb3f:d31b80b9
+ debug_decision_gate_complete_sg_magic_academy_desc: "Completa el objetivo $je_obj_gate_magic_academy$." #loc:cf6a78f0:dff20494
+ debug_decision_gate_dragon_greenland_decision: "DEBUG: Activar dragón de Groenlandia" #loc:f5c720e4:c5f81dd9
+ debug_decision_gate_dragon_greenland_decision_desc: "Activa el evento $gate_dragon.t$ en Groenlandia." #loc:1b0b30ff:3bf632ea
+ debug_decision_gate_dragon_california_decision: "DEBUG: Activar dragón de California" #loc:89f2b130:caef5215
+ debug_decision_gate_dragon_california_decision_desc: "Activa el evento $gate_dragon.t$ en California." #loc:4983fd80:3143a60a
+ debug_decision_gate_dragon_kolyma_decision: "DEBUG: Activar dragón de Siberia" #loc:4259809e:ed847756
+ debug_decision_gate_dragon_kolyma_decision_desc: "Activa el evento $gate_dragon.t$ en Siberia." #loc:1a3c9284:459c9ca9
+ debug_decision_gate_dragon_himalaya_decision: "DEBUG: Activar dragón del Himalaya" #loc:a84aefa8:21afc346
+ debug_decision_gate_dragon_himalaya_decision_desc: "Activa el evento $gate_dragon.t$ en el Himalaya." #loc:546e4f14:d2f9a316
+ debug_decision_gate_magic_growing_decision: "DEBUG: Activar $gate_mana_saturation.3.t$" #loc:aec761be:e653323a
+ debug_decision_gate_magic_growing_decision_desc: "Activa el evento $gate_mana_saturation.3.t$." #loc:bf0b019f:83cbfb64
+ debug_decision_gate_monster_horde_decision: "DEBUG: Activar $gate_monster_attack.1.t$" #loc:5870fe68:7e1531cf
+ debug_decision_gate_monster_horde_decision_desc: "Activa el evento $gate_monster_attack.1.t$." #loc:208f8020:f436c977
+ debug_decision_gate_monster_attack_decision: "DEBUG: Activar $gate_monster_attack$" #loc:dacbd155:1fd61f81
+ debug_decision_gate_monster_attack_decision_desc: "Activa la condición de cosecha $gate_monster_attack$ en nuestra capital." #loc:6ae87ee0:14b6bfb7
+ debug_decision_gate_toggle_busy_researcher_decision: "DEBUG: Alternar arcanista ocupado" #loc:1a5a17de:5378b6a3
+ debug_decision_gate_toggle_busy_researcher_decision_desc: "Marca al [concept_gate_magic_researcher|l] de nuestro país como ocupado o libre." #loc:34448015:3bc31564
+ debug_decision_gate_trigger_ethics_decision: "DEBUG: Elegir ética mágica" #loc:73c2347b:44031bcf
+ debug_decision_gate_trigger_ethics_decision_desc: "Elige una nueva ética mágica" #loc:a3936781:e26b5250
+ debug_decision_gate_increase_magical_innovation_decision: "DEBUG: Añadir innovación mágica" #loc:b134eec8:07c30133
+ debug_decision_gate_increase_magical_innovation_decision_desc: "Añade #v 10000#! de [concept_gate_magic_innovation|l] ignorando el límite de acumulación." #loc:4e330ddd:3f2aff21
+ debug_decision_gate_accept_vampires: "DEBUG: Aceptar vampiros" #loc:af589a83:c7652a6e
+ debug_decision_gate_accept_vampires_desc: "Inicia el movimiento del [concept_gate_vampirism|l]." #loc:0a0a082a:d69e4de5
+ debug_decision_gate_enact_vampire_monarchy: "DEBUG: Promulgar la Monarquía eterna" #loc:7b9688f2:7c4fc9f3
+ debug_decision_gate_enact_vampire_monarchy_desc: "Abraza el [concept_gate_vampirism|l]." #loc:bc2960b0:ef03755b
+ debug_decision_gate_reset_reytu: "DEBUG: Reiniciar la expedición de Reytu" #loc:8bd6adea:61881fa1
+ debug_decision_gate_reset_reytu_desc: "Recarga la configuración de la expedición de Reytu." #loc:c11c9e71:31893a9a
+ debug_decision_gate_start_reytu: "DEBUG: Iniciar la expedición de Reytu" #loc:3bb435b0:27863d9d
+ debug_decision_gate_start_reytu_desc: "Inicia directamente la expedición de Reytu." #loc:1fc91fd9:7ef40982
+ debug_decision_gate_join_mage_council: "DEBUG: Unirse al $io_gate_arcane_council$" #loc:829c8954:390e19b9
+ debug_decision_gate_join_mage_council_desc: "Crea esta organización y se une a ella." #loc:77d1ad92:2dcf1745
+ debug_decision_gate_open_fortress_designer: "DEBUG: Abrir el diseñador de fortalezas voladoras" #loc:aea8fc72:f51c6697
+ debug_decision_gate_open_fortress_designer_desc: "Abre la ventana del diseñador de fortalezas voladoras." #loc:0c79813b:6476aec7
 # Debug Alerts
- alert_alert_gate_debug_base_panel_name: "Base Panel" #TODO: Write alert_gate_space_alert_name
- alert_alert_gate_debug_base_panel_desc: "TODO" #TODO: Write alert_gate_space_alert_desc
- alert_alert_gate_debug_base_panel_hint: "TODO" #TODO: Write alert_gate_space_alert_hint
- alert_alert_gate_debug_base_panel_action: "$gg_panel_base_action$"
- alert_gate_debug_base_panel_setting_name: "Space has Action" #TODO: Write gate_space_alert_setting_name
- alert_expedition_alert_name: "Expedition" #TODO: Write alert_expedition_alert_name
- alert_expedition_alert_desc: "TODO" #TODO: Write alert_expedition_alert_desc
- alert_expedition_alert_hint: "TODO" #TODO: Write alert_expedition_alert_hint
- alert_expedition_alert_action: "$gg_panel_expedition_action$"
- expedition_alert_setting_name: "Expedition has Action" #TODO: Write expedition_alert_setting_name
- alert_gate_space_alert_name: "Space" #TODO: Write alert_gate_space_alert_name
- alert_gate_space_alert_desc: "TODO" #TODO: Write alert_gate_space_alert_desc
- alert_gate_space_alert_hint: "TODO" #TODO: Write alert_gate_space_alert_hint
- alert_gate_space_alert_action: "$gg_panel_space_action$"
- gate_space_alert_setting_name: "Space has Action" #TODO: Write gate_space_alert_setting_name

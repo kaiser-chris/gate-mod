@@ -1,0 +1,60 @@
+﻿l_spanish:
+ # Fortress Selector
+ gg_selector_flying_fortress_title: "Estacionar fortaleza" #loc:4b1d048a:15ec4686
+ gg_selector_flying_fortress_sub_title: "Estaciona tu [concept_gate_flying_fortress|l] en cualquier [concept_state|l] de un [concept_power_bloc_member|l]" #loc:93fce515:2b73e040
+ gg_selector_flying_fortress_select: "#header [State.GetName]#!\n¿Estacionar tu [concept_gate_flying_fortress|l] en este [concept_state|l]?\nNo podrás moverla durante [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.ScriptValue('gate_fortress_move_cooldown')))].[AddLocalizationIf(State.MakeScope.Var('gate_flying_fortress_entity').IsSet, 'gg_selector_flying_fortress_select_already')]" #loc:77b41570:2af48972
+ gg_selector_flying_fortress_select_already: "\n\n@warning! Tu [concept_gate_flying_fortress|l] ya está estacionada en este [concept_state|l]." #loc:767e275a:24203fba
+# Fortress Designer
+ gg_designer_fortress_title: "Diseñador de fortalezas" #loc:64cda7e6:37164ea3
+ gg_designer_fortress_sub_title: "Diseña una [concept_gate_flying_fortress|l] para tu [concept_power_bloc|l]" #loc:3ef5ca2f:cb7a0389
+ gg_designer_fortress_info: "Las [Concept('concept_gate_flying_fortress', '$concept_gate_flying_fortresses|q$')] se estacionan en un [concept_state|l] y otorgan bonificaciones directamente al estado y a las [Concept('concept_unit', '$concept_units|q$')] que combaten en él." #loc:f0ff1f36:0fff86bf
+ gg_designer_button_finish: "Terminar fortaleza" #loc:e136d86f:ac775bf5
+ gg_designer_button_cancel: "Cancelar" #loc:51bac044:8c454102
+ gg_designer_button_reset: "Restablecer [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')]" #loc:89969ee4:f7f44526
+ gg_designer_button_reset_confirm_title: "Restablecer [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')]" #loc:89969ee4:f7f44526
+ gg_designer_button_reset_confirm_text: "¿Seguro que quieres restablecer los [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_modules_simple|q$')] seleccionados?" #loc:bb996c2c:a4e7abc1
+ gg_designer_element_tooltip: "#header [Scope.Var('name').GetFlagName]#!\n[Scope.Var('desc').GetFlagName]" #loc:86b95f05:86b95f05
+ gg_designer_modifier_tooltip: "#header [ModifierEntry.GetName]#!\n[ModifierEntry.GetDesc]" #loc:604de589:604de589
+ gg_designer_modules_info: "Ranuras de [Concept('concept_gate_flying_fortress_module', '$concept_gate_flying_fortress_module_simple|q$')] usadas: [Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_selected_modules')|0v]/[Country.MakeScope.Var('gate_flying_fortress_temp').ScriptValue('gate_fortress_available_modules')|0v]" #loc:b8ee9043:409d2821
+ gg_designer_modules_info_tooltip: "#header [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots_simple|q$')] usadas#!\n[GetScriptedGui('gg_designer_used_modules').ExecuteTooltip(GuiScope.SetRoot(Country.MakeScope).End)]" #loc:33f9150c:aef94ac6
+ gg_designer_modules_base: "$gate_designer_fortress_base_name$" #loc:f4a8ae59:f4a8ae59
+ gg_designer_modules_dynamic: "[THIS.Var('name').GetFlagName]" #loc:02f2badf:02f2badf
+# Fortress Designer - Elements
+ gate_flying_fortess_debug: "Módulos de depuración" #loc:677bec8c:5991fce9
+ gate_designer_fortress_base: "base" #loc:c0b4fe61:c0b4fe61
+ gate_designer_fortress_base_name: "Núcleo" #loc:cbbf2a71:e98a2477
+ gate_designer_fortress_base_desc: "El elemento básico, sin modificar." #loc:485ea4a9:701c99e2
+ gate_designer_fortress_base_modifier: "gate_flying_fortress_core" #loc:701dde07:701dde07
+ gate_flying_fortress_core: "[concept_gate_flying_fortress]: núcleo" #loc:a8110ac5:408ae109
+ gate_designer_fortress_armored: "armored" #loc:f180e6d1:f180e6d1
+ gate_designer_fortress_armored_name: "Blindaje" #loc:48d311dd:14ee7c6f
+ gate_designer_fortress_armored_desc: "Permite a la fortaleza recibir más daño antes de quedar fuera de combate." #loc:561b6b18:0e05f739
+ gate_designer_fortress_armored_modifier: "gate_flying_fortress_armored" #loc:26492d69:26492d69
+ gate_flying_fortress_armored: "[concept_gate_flying_fortress]: $gate_designer_fortress_armored_name$" #loc:0e5b7cdd:0e5b7cdd
+ gate_designer_fortress_cannons: "cannons" #loc:6898f657:6898f657
+ gate_designer_fortress_cannons_name: "Cañones" #loc:a725cfcb:a5a0ae93
+ gate_designer_fortress_cannons_desc: "Permite a la fortaleza infligir daño por sí misma." #loc:97228dd3:d85329e3
+ gate_designer_fortress_cannons_modifier: "gate_flying_fortress_cannons" #loc:bf513def:bf513def
+ gate_flying_fortress_cannons: "[concept_gate_flying_fortress]: $gate_designer_fortress_cannons_name$" #loc:c13de095:c13de095
+ gate_designer_fortress_weather: "weather" #loc:4cd0d36e:4cd0d36e
+ gate_designer_fortress_weather_name: "Controlador climático" #loc:8cc994d8:72e409fc
+ gate_designer_fortress_weather_desc: "Este controlador ayuda regulando el clima del [concept_state|l] en el que está estacionada la fortaleza." #loc:317649df:9a078f7a
+ gate_designer_fortress_weather_modifier: "gate_flying_fortress_weather" #loc:9b1918d6:9b1918d6
+ gate_flying_fortress_weather: "[concept_gate_flying_fortress]: $gate_designer_fortress_weather_name$" #loc:8a8d886a:8a8d886a
+ gate_designer_fortress_suppression: "suppression" #loc:ab8b9899:ab8b9899
+ gate_designer_fortress_suppression_name: "Guarnición de represión" #loc:8e0a0475:f5649d1f
+ gate_designer_fortress_suppression_desc: "Una guarnición de tropas destinada a reprimir la disidencia local." #loc:98ef4066:5006ffc0
+ gate_designer_fortress_suppression_modifier: "gate_flying_fortress_suppression" #loc:ec38ac3d:ec38ac3d
+ gate_flying_fortress_suppression: "[concept_gate_flying_fortress]: $gate_designer_fortress_suppression_name$" #loc:62a99297:62a99297
+ gate_designer_fortress_hospital: "hospital" #loc:4282c85b:4282c85b
+ gate_designer_fortress_hospital_name: "Hospital" #loc:bbf4aa0d:bbf4aa0d
+ gate_designer_fortress_hospital_desc: "Un hospital que ofrece servicios médicos a la población civil y que también puede usarse como apoyo militar." #loc:196f5543:4b0c087c
+ gate_designer_fortress_hospital_modifier: "gate_flying_fortress_hospital" #loc:87ef3a2e:87ef3a2e
+ gate_flying_fortress_hospital: "[concept_gate_flying_fortress]: $gate_designer_fortress_hospital_name$" #loc:c6788759:c6788759
+ gate_designer_fortress_tax: "tax" #loc:8e81ba76:8e81ba76
+ gate_designer_fortress_tax_name: "Oficina gubernamental" #loc:607eb5b6:44d53157
+ gate_designer_fortress_tax_desc: "Una oficina del Gobierno local para aumentar la [concept_tax_capacity|l] local." #loc:e4fbae32:51d9b6ec
+ gate_designer_fortress_tax_modifier: "gate_flying_fortress_tax" #loc:1f7f8923:1f7f8923
+ gate_flying_fortress_tax: "[concept_gate_flying_fortress]: $gate_designer_fortress_tax_name$" #loc:36b02aa3:36b02aa3
+
+

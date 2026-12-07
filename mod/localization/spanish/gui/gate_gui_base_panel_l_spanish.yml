@@ -1,47 +1,46 @@
 ﻿l_spanish:
 # Button
- gate_button_main: "gate_button_main"
+ gate_button_main: "gate_button_main" #loc:8b944410:8b944410
  gate_button_main_desc: "$gg_panel_base_title$"
- gate_button_main_tooltip: "#header $gg_panel_base_title$#!\nShortcut: #V $gg_panel_base_title$#! (#V CTRL + T#!)"
- gg_panel_base_action: "Manaflow Panel"
- gate_button_mana_saturation: "gate_button_mana_saturation"
+ gate_button_main_tooltip: "#header $gg_panel_base_title$#!\nAtajo: #V $gg_panel_base_title$#! (#V CTRL + T#!)" #loc:cfa800e8:47e638e2
+ gg_panel_base_action: "Panel de Manaflow" #loc:40ec5f4d:10d91456
+ gate_button_mana_saturation: "gate_button_mana_saturation" #loc:e6092d76:e6092d76
 # Panel
- gg_panel_base_title: "Manaflow"
- gg_panel_base_tab_general: "General"
- gg_panel_base_no_researcher: "No [concept_gate_magic_researcher]"
- gg_panel_base_no_researcher_tooltip: "#header No [concept_gate_magic_researcher]#!\n$alert_has_no_magic_researcher_alert_desc$\n\n$alert_has_no_magic_researcher_alert_hint$\n\n#instruction Click to open the $NATIONAL_CAST$ panel#!"
- gg_panel_base_no_researcher_blink: "#BOLD Hire a new Arcanist#!"
- gg_mana_saturation: "Mana Saturation"
- gg_mana_saturation_tooltip: "#header [concept_gate_mana_saturation]#!\nCurrently #v [GetGlobalVariable('global_mana_saturation').GetValue|1]%#! of earth is covered in Mana. [concept_gate_mana_saturation] is calculated based on the average [concept_gate_mana_density] in each [concept_state_region].\n\nMana is the foundation of all [concept_gate_magical_phenomena] and is used extensively in [concept_gate_magic_technology]."
+ gg_panel_base_title: "Manaflow" #loc:1f5376bf:1f5376bf
+ gg_panel_base_tab_general: "General" #loc:01940fd6:01940fd6
+ gg_panel_base_no_researcher: "Sin [concept_gate_magic_researcher|l]" #loc:9fd4bef4:57aa3ead
+ gg_panel_base_no_researcher_tooltip: "#header Sin [concept_gate_magic_researcher|l]#!\n$alert_alert_gate_has_no_magic_researcher_desc$\n\n$alert_alert_gate_has_no_magic_researcher_hint$\n\n#instruction Haz clic para abrir el panel de $NATIONAL_CAST$#!" #loc:79e43fa2:a9ec0790
+ gg_panel_base_no_researcher_blink: "#BOLD Contrata a un nuevo arcanista#!" #loc:95a22473:a3f669bf
+ gg_mana_saturation: "Saturación de maná" #loc:b777dbb9:86576ae0
+ gg_mana_saturation_tooltip: "#header [concept_gate_mana_saturation]#!\nActualmente, el #v [GetGlobalVariable('global_mana_saturation').GetValue|1] %#! de la Tierra está cubierto de maná. La [concept_gate_mana_saturation|l] se calcula a partir de la [concept_gate_mana_density|l] media de cada [concept_state_region|l].\n\nEl maná es la base de todos los [concept_gate_magical_phenomena|l] y se usa ampliamente en la [concept_gate_magic_technology|l]." #loc:4508e315:c324cb89
  gg_header_magic_ethic: "[Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]"
- gg_header_magic_countries: "Arcane Countries"
- gg_ethic_empty_slot: "Empty Domain Slot"
- gg_ethic_empty_slot_tooltip: "#header [concept_gate_magic_ethic]#!\nThis [concept_gate_magic_ethic] slot is empty and can be unlocked by fulfilling the following requirements.\n\n#title Unlocked#!\n$gg_ethic_empty_slot_tooltip_condition_one$\n$gg_ethic_empty_slot_tooltip_condition_two$\n$gg_ethic_empty_slot_tooltip_condition_three$"
- gg_ethic_empty_slot_tooltip_condition_one: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_knowledge').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Learning [concept_gate_magic_knowledge]#!"
- gg_ethic_empty_slot_tooltip_condition_two: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_project').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] The #bold $je_gate_project_domain$#! [concept_gate_project]#!"
- gg_ethic_empty_slot_tooltip_condition_three: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_science').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Researching [GetTechnology('gate_magic_science').GetName]#!"
- gg_magic_countries_us: "Our Country"
- gg_magic_countries_relations: "$concept_relations$: #v [Country.GetRelationsWithDesc(GetPlayer)]#! (#v [Country.GetRelationsWith(GetPlayer)|0]#!)"
- gg_magic_countries_relations_region: "#header [DiplomaticAction.GetName]#!\n@red_cross! Can only be done when you have [concept_interest] in their [concept_strategic_region]."
- gg_header_magic_innovation: "Magic Innovation"
+ gg_header_magic_countries: "Países arcanos" #loc:778d1536:31b9452a
+ gg_ethic_empty_slot: "Ranura de dominio vacía" #loc:b7ba1766:86c9cc9b
+ gg_ethic_empty_slot_tooltip: "#header [concept_gate_magic_ethic]#!\nEsta ranura de [concept_gate_magic_ethic|l] está vacía y puede desbloquearse cumpliendo los siguientes requisitos.\n\n#title Desbloqueo#!\n$gg_ethic_empty_slot_tooltip_condition_one$\n$gg_ethic_empty_slot_tooltip_condition_two$\n$gg_ethic_empty_slot_tooltip_condition_three$" #loc:3bdf2157:aaa2d807
+ gg_ethic_empty_slot_tooltip_condition_one: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_knowledge').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Obtener [concept_gate_magic_knowledge|l]#!" #loc:dcc0c589:ae291692
+ gg_ethic_empty_slot_tooltip_condition_two: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_project').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] El [concept_gate_project|l] #bold $je_gate_project_domain$#!#!" #loc:c25e79d5:0a5cdae9
+ gg_ethic_empty_slot_tooltip_condition_three: "#indent_newline:3 [Select_CString(GetScriptedGui('sgui_gate_ethic_unlocked_magic_science').IsShown(GuiScope.SetRoot(Country.MakeScope).End), '@green_checkmark_box!', '@simple_box!')] Investigar [GetTechnology('gate_magic_science').GetName]#!" #loc:ea305c19:761dc379
+ gg_magic_countries_us: "Nuestro país" #loc:18d6b498:ca67ae00
+ gg_magic_countries_relations: "$concept_relations$: #v [Country.GetRelationsWithDesc(GetPlayer)]#! (#v [Country.GetRelationsWith(GetPlayer)|0]#!)" #loc:e25c0bf7:e25c0bf7
+ gg_magic_countries_relations_region: "#header [DiplomaticAction.GetName]#!\n@red_cross! Solo puede hacerse cuando tienes un [concept_interest|l] en su [concept_strategic_region|l]." #loc:7e6ed722:fcb365af
+ gg_header_magic_innovation: "Innovación mágica" #loc:55e01126:94ec44e3
 # Magic Innovation
- gg_magic_innovation_total: "Currently banked [concept_gate_magic_innovation]: #v @magic_innovation![GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0]#!"
- gg_magic_innovation_warning_calc: "Any [concept_gate_magic_innovation] we are not using will be #v lost#!."
- gg_monthly_magic_innovation: "We are generating #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation!$gg_monthly_magic_innovation_value$#! [concept_gate_magic_innovation] each month."
- gg_monthly_magic_innovation_no_magic: "We are not producing any [concept_gate_magic_innovation].\nWe need to research [concept_gate_magic_knowledge] first."
+ gg_magic_innovation_total: "[concept_gate_magic_innovation] acumulada actualmente: #v @magic_innovation![GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0]#!" #loc:ef5e41d7:335439dc
+ gg_magic_innovation_warning_calc: "Toda la [concept_gate_magic_innovation|l] que no usemos se #v perderá#!." #loc:9f9ffa14:df1dc8e7
+ gg_monthly_magic_innovation: "Generamos #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation!$gg_monthly_magic_innovation_value$#! de [concept_gate_magic_innovation|l] cada mes." #loc:db471849:a0e10ae8
+ gg_monthly_magic_innovation_no_magic: "No producimos [concept_gate_magic_innovation|l].\nAntes debemos investigar el [concept_gate_magic_knowledge|l]." #loc:6c75257b:04471977
  gg_monthly_magic_innovation_value: "#bold [Country.MakeScope.ScriptValue('gate_magic_innovation')|g]#!"
- gg_monthly_magic_innovation_tooltip: "#header [concept_gate_magic_innovation]#!\nWe are generating #bold [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation')|g]#! [concept_gate_magic_innovation] each month:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetBreakdownFor('country_gate_magical_innovation_add').GetBreakdown]\n\nWith a multiplier of [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_mult')]\n\nUp to a maximum of [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|v] [concept_gate_magic_innovation] per month:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|+=] [GetMetaPlayer.GetPlayedOrObservedCountry.GetName]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_base')|+=] Base Value\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_literacy')|+=] [concept_literacy]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_max_add')] Modifiers"
+ gg_monthly_magic_innovation_tooltip: "#header [concept_gate_magic_innovation]#!\nGeneramos #bold [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation')|g]#! de [concept_gate_magic_innovation|l] cada mes:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetBreakdownFor('country_gate_magical_innovation_add').GetBreakdown]\n\nCon un multiplicador de [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_mult')]\n\nHasta un máximo de [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|v] de [concept_gate_magic_innovation|l] al mes:\n[AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max')|+=] [GetMetaPlayer.GetPlayedOrObservedCountry.GetName]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_base')|+=] Valor base\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.MakeScope.ScriptValue('gate_magic_innovation_max_literacy')|+=] [concept_literacy]\n  [AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessModifier.GetValueWithBreakdownFor('country_gate_magical_innovation_max_add')] Modificadores" #loc:3ab6197a:bf103768
 # Projects
- gg_projects_no_active_project: "Our [concept_gate_magic_researcher] is currently idle."
- gg_projects_invalid_arcanist: "Our [concept_gate_project] is stalled until we hire a new [concept_gate_magic_researcher]."
- gg_projects_active_project: "Our [concept_gate_magic_researcher] is currently working on #v [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetName]#!."
+ gg_projects_no_active_project: "Nuestro [concept_gate_magic_researcher|l] está inactivo." #loc:981529a9:efcc81de
+ gg_projects_invalid_arcanist: "Nuestro [concept_gate_project|l] está parado hasta que contratemos a un nuevo [concept_gate_magic_researcher|l]." #loc:38f0ed6a:ec7734e4
+ gg_projects_active_project: "Nuestro [concept_gate_magic_researcher|l] trabaja actualmente en #v [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetName]#!." #loc:564f6448:4f482e1c
  gg_projects_active_project_desc: "[SelectLocalization(GetScriptedGui('sgui_gate_has_researcher').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End), 'gg_projects_active_project', 'gg_projects_invalid_arcanist')]"
- gg_projects_progress_months: "[GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.CalcCurrentGoalValue|v0] of [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetTotalGoalValue|v0] months"
- gg_projects_progress_construction: "[GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.CalcCurrentGoalValue|v0] of [GetPlayer.MakeScope.Var('gate_magic_project').GetJournalEntry.GetTotalGoalValue|v0K] [concept_construction]"
+ gg_projects_progress: "$pb_gate_project_progress_name$: [GetPlayer.MakeScope.Var('gate_magic_project').ScriptValue('gate_project_implementation_percent')|v2%]" #loc:dc8e5120:dc8e5120
 # Arcanist Stats
- gg_arcanist_statistics_header: "Statistics"
- gg_arcanist_statistics_flavor: "Our [concept_gate_magic_researcher] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetPrimaryRoleTitle] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName] has been in his [concept_character_role] for [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.Var('gate_magic_researcher').ScriptValue('gate_character_hired_days')))]."
+ gg_arcanist_statistics_header: "Estadísticas" #loc:ad8e88f2:67b7d523
+ gg_arcanist_statistics_flavor: "Nuestro [concept_gate_magic_researcher|l], [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetPrimaryRoleTitle] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName], lleva en su [concept_character_role|l] [LabelingHelper.GetDaysLocWithoutTooltip(FixedPointToInt(GetPlayer.MakeScope.Var('gate_magic_researcher').ScriptValue('gate_character_hired_days')))]." #loc:b8d2ef6b:e0c9d0f0
  gg_arcanist_statistics_experience: "[GetPlayer.GetCustom('gg_mr_magic_researcher_experience_custom_loc')] ([Character.MakeScope.Var('magic_experience').GetValue|v0])"
- gg_arcanist_statistics_status: "Status"
- gg_arcanist_statistics_popularity: "#tooltippable_name #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0]#!#!)"
- gg_arcanist_statistics_prominence: "#tooltippable_name #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [LabelingHelper.GetLabelForProminenceCFixedPoint(Character.GetProminence)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [Character.GetProminence|0]#!#!)"
+ gg_arcanist_statistics_status: "Estado" #loc:7cac602a:21f1e4d5
+ gg_arcanist_statistics_popularity: "#tooltippable_name #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0]#!#!)" #loc:2787eb40:2787eb40
+ gg_arcanist_statistics_prominence: "#tooltippable_name #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [LabelingHelper.GetLabelForProminenceCFixedPoint(Character.GetProminence)]#!#! (#tooltippable #tooltip:[Character.GetTooltipTag],PROMINENCE_BREAKDOWN [Character.GetProminence|0]#!#!)" #loc:02bc6ab0:02bc6ab0

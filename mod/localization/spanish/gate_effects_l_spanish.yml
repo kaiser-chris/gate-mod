@@ -1,51 +1,53 @@
 ﻿l_spanish:
- effect_gate_add_magic_innovation: "Add [SCOPE.GetLocalVariable('added_innovation').GetValue|+=0] [concept_gate_magic_innovation]"
- effect_gate_add_mana_density: "Add [SCOPE.GetLocalVariable('added_mana_density').GetValue|+=0] [concept_gate_mana_density]"
- effect_gate_learn_magic: "[SCOPE.sCountry('gate_magic_learner').GetName] learns [concept_gate_magic_knowledge]"
- effect_gate_establish_treaty: "Establish #bold [SCOPE.GetLocalVariable('gate_treaty_name').GetFlagName]#! [concept_treaty] between [SCOPE.GetLocalVariable('gate_treaty_source').GetCountry.GetName] and [SCOPE.GetLocalVariable('gate_treaty_target').GetCountry.GetName]"
- effect_pops_embrace_vampirism: "A part of our population embrace [concept_gate_vampirism] and convert to the [GetCulture('vampire').GetName] culture and the [GetReligion('gate_lunar_masquerade').GetName] religion"
- effect_characters_embrace_vampirism: "Our leaders and politicians embrace [concept_gate_vampirism] and convert to the [GetCulture('vampire').GetName] culture and the [GetReligion('gate_lunar_masquerade').GetName] religion"
- effect_gate_magic_experience: "[THIS.GetCharacter.GetFullName] will receive [SCOPE.GetLocalVariable('added_experience').GetValue|+=0] [concept_gate_character_experience]"
- effect_gate_expedition_uncover: "Uncover a new region of the [concept_gate_expedition_map]"
- effect_gate_expedition_open_map: "Open [concept_gate_expedition_map]"
- effect_gate_expedition_change_budget: "Changes our [concept_gate_expedition_budget] by [SCOPE.GetValue('budget_change')|+=0]"
- effect_gate_expedition_start_activity: "Embarks on an [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] for [SCOPE.GetValue('months')|0v] months"
- effect_gate_start_magic_project: "Start #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! [concept_gate_project]. This project will take #v [SCOPE.GetLocalVariable('months').GetValue|0] months#! and will cost us @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v] every month"
- effect_gate_start_magic_infrastructure_project: "Start #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#! [concept_gate_project]. This project will take #v [SCOPE.GetLocalVariable('construction').GetValue|0]#! [concept_construction] and will cost us @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v] every month. While active infrastructure focused [Concept('concept_gate_project','$concept_gate_projects|q$')] will reduce our normal [concept_construction] output by #v half#!!"
- effect_gate_stop_magic_project: "Stop currently active [concept_gate_project]"
- effect_gate_activate_magic_researcher: "[SCOPE.GetLocalVariable('gate_magic_researcher').GetCharacter.GetFullNameWithTitle] will become our new [concept_gate_magic_researcher]"
- effect_gate_found_arcane_council: "[THIS.GetCountry.GetName] founds the [concept_gate_arcane_council]."
- effect_gate_join_arcane_council: "[THIS.GetCountry.GetName] joins the [concept_gate_arcane_council]."
- effect_gate_leave_arcane_council: "[THIS.GetCountry.GetName] leaves the [concept_gate_arcane_council]."
- effect_gate_reset_ethics: "Remove all [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]."
- effect_gate_set_arcanist_traits_basic: "[THIS.GetCharacter.GetFullName] will become a [GetCharacterTrait('character_trait_gate_arcanist_basic').GetName]"
- effect_gate_set_arcanist_traits_experienced: "[THIS.GetCharacter.GetFullName] will become an [GetCharacterTrait('character_trait_gate_arcanist_experienced').GetName]"
- effect_gate_set_arcanist_traits_expert: "[THIS.GetCharacter.GetFullName] will become an [GetCharacterTrait('character_trait_gate_arcanist_expert').GetName]"
+ effect_gate_add_magic_innovation: "Añade [SCOPE.GetLocalVariable('added_innovation').GetValue|+=0] de [concept_gate_magic_innovation|l]" #loc:9534e6d2:ac65ee94
+ effect_gate_add_mana_density: "Añade [SCOPE.GetLocalVariable('added_mana_density').GetValue|+=0] de [concept_gate_mana_density|l]" #loc:7eb8f648:ce3d29e5
+ effect_gate_learn_magic: "[SCOPE.sCountry('gate_magic_learner').GetName] obtiene [concept_gate_magic_knowledge|l]" #loc:2b759513:669f5136
+ effect_gate_establish_treaty: "Se establece el [concept_treaty|l] #bold [SCOPE.GetLocalVariable('gate_treaty_name').GetFlagName]#! entre [SCOPE.GetLocalVariable('gate_treaty_source').GetCountry.GetName] y [SCOPE.GetLocalVariable('gate_treaty_target').GetCountry.GetName]" #loc:c1f3691d:b0cbe5c9
+ effect_pops_embrace_vampirism: "Una parte de nuestra población abraza el [concept_gate_vampirism|l] y se convierte a la cultura [GetCulture('vampire').GetName] y a la religión de la [GetReligion('gate_lunar_masquerade').GetName]" #loc:2384c817:02aec159
+ effect_characters_embrace_vampirism: "Nuestros líderes y políticos abrazan el [concept_gate_vampirism|l] y se convierten a la cultura [GetCulture('vampire').GetName] y a la religión de la [GetReligion('gate_lunar_masquerade').GetName]" #loc:c14fa4b1:5b9e7412
+ effect_gate_magic_experience: "[THIS.GetCharacter.GetFullName] recibirá [SCOPE.GetLocalVariable('added_experience').GetValue|+=0] de [concept_gate_character_experience|l]" #loc:6fdb5865:ed09ad28
+ effect_gate_expedition_uncover: "Descubre una nueva región del [concept_gate_expedition_map|l]" #loc:ff44bd1c:59b2e435
+ effect_gate_expedition_open_map: "Abrir el [concept_gate_expedition_map|l]" #loc:322f396f:32e4a019
+ effect_gate_expedition_change_budget: "Cambia nuestro [concept_gate_expedition_budget|l] en [SCOPE.GetValue('budget_change')|+=0]" #loc:c60cc501:e4e99505
+ effect_gate_expedition_start_activity: "Emprende una [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] durante [SCOPE.GetValue('months')|0v] meses" #loc:bd5fb53f:21e9f383
+ effect_gate_start_magic_project: "Inicia el [concept_gate_project|l] #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#!. Este proyecto durará #v [SCOPE.GetLocalVariable('months').GetValue|0] meses#! y nos costará @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v] cada mes" #loc:e6b7c8ba:0849bb79
+ effect_gate_start_magic_infrastructure_project: "Inicia el [concept_gate_project|l] #bold [SCOPE.GetLocalVariable('gate_project_name').GetFlagName]#!. Este proyecto requerirá #v [SCOPE.GetLocalVariable('construction').GetValue|0]#! de [concept_construction|l] y nos costará @money!#r -#![SCOPE.GetLocalVariable('monthly_cost').GetValue|-0v] cada mes. Mientras estén activos, los [Concept('concept_gate_project','$concept_gate_projects|q$')] centrados en infraestructuras reducirán nuestra producción normal de [concept_construction|l] a la #v mitad#!." #loc:70794247:0adfe130
+ effect_gate_stop_magic_project: "Detiene el [concept_gate_project|l] activo" #loc:dc85ee57:574fa582
+ effect_gate_activate_magic_researcher: "[SCOPE.GetLocalVariable('gate_magic_researcher').GetCharacter.GetFullNameWithTitle] será nuestro nuevo [concept_gate_magic_researcher|l]" #loc:e389e9f7:64b4934d
+ effect_gate_found_arcane_council: "[THIS.GetCountry.GetName] funda el [concept_gate_arcane_council]." #loc:a0918c01:005ea9f7
+ effect_gate_join_arcane_council: "[THIS.GetCountry.GetName] se une al [concept_gate_arcane_council]." #loc:ee235f70:d893161b
+ effect_gate_leave_arcane_council: "[THIS.GetCountry.GetName] abandona el [concept_gate_arcane_council]." #loc:29fc0d29:72ae78ac
+ effect_gate_reset_ethics: "Elimina todos los [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]." #loc:5341712f:45f2dbe7
+ effect_gate_set_arcanist_traits_basic: "[THIS.GetCharacter.GetFullName] pasará a ser [GetCharacterTrait('character_trait_gate_arcanist_basic').GetName]" #loc:33c44139:d88fd518
+ effect_gate_set_arcanist_traits_experienced: "[THIS.GetCharacter.GetFullName] pasará a ser [GetCharacterTrait('character_trait_gate_arcanist_experienced').GetName]" #loc:dd1cb7d3:6ce256ef
+ effect_gate_set_arcanist_traits_expert: "[THIS.GetCharacter.GetFullName] pasará a ser [GetCharacterTrait('character_trait_gate_arcanist_expert').GetName]" #loc:42c4e1ed:59e4ae8f
 
- effect_gate_dungeon_start: "Start exploration of the #bold [SCOPE.GetLocalVariable('gate_dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon]"
- effect_gate_dungeon_complete: "The exploration of the #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon] will be completed"
- effect_gate_dungeon_advance: "The exploration of the #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! [concept_gate_dungeon] advances to the next [Concept('concept_gate_dungeon_layer','$concept_gate_dungeon_layer_simple|q$')]"
+ effect_gate_dungeon_start: "Inicia la exploración de la [concept_gate_dungeon|l] #bold [SCOPE.GetLocalVariable('gate_dungeon').Var('name').GetFlagName]#!" #loc:496afcc7:5e3a9cce
+ effect_gate_dungeon_complete: "Se completará la exploración de la [concept_gate_dungeon|l] #bold [THIS.Var('dungeon').Var('name').GetFlagName]#!" #loc:fa6b90c7:6e2e7465
+ effect_gate_dungeon_advance: "La exploración de la [concept_gate_dungeon|l] #bold [THIS.Var('dungeon').Var('name').GetFlagName]#! avanza al siguiente [Concept('concept_gate_dungeon_layer','$concept_gate_dungeon_layer_simple|q$')]" #loc:ec8a5c11:9334a56a
 
- effect_add_gate_society_harmony_progress: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_antinomian]"
- effect_add_gate_society_harmony_progress_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_stratified]"
- effect_add_gate_society_harmony_progress_first: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_antinomian]"
- effect_add_gate_society_harmony_progress_first_negative: "[concept_gate_harmony_pledge_society] in [COUNTRY.GetName] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_stratified]"
+ effect_add_gate_society_harmony_progress: "La [concept_gate_harmony_pledge_society|l] de [COUNTRY.GetName] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_antinomian|l]" #loc:837926b6:7539f2d5
+ effect_add_gate_society_harmony_progress_negative: "La [concept_gate_harmony_pledge_society|l] de [COUNTRY.GetName] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_stratified|l]" #loc:3d2698fc:12b17553
+ effect_add_gate_society_harmony_progress_first: "La [concept_gate_harmony_pledge_society|l] de [COUNTRY.GetName] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_antinomian|l]" #loc:837926b6:7539f2d5
+ effect_add_gate_society_harmony_progress_first_negative: "La [concept_gate_harmony_pledge_society|l] de [COUNTRY.GetName] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_stratified|l]" #loc:3d2698fc:12b17553
 
- effect_add_gate_economy_harmony_progress: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_febrile]"
- effect_add_gate_economy_harmony_progress_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetName] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_cartelised]"
- effect_add_gate_economy_harmony_progress_first: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_febrile]"
- effect_add_gate_economy_harmony_progress_first_negative: "[concept_gate_harmony_pledge_economy] in [COUNTRY.GetNameNoFlag] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_cartelised]"
+ effect_add_gate_economy_harmony_progress: "La [concept_gate_harmony_pledge_economy|l] de [COUNTRY.GetName] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_febrile|l]" #loc:be135bd1:bf9a4ab8
+ effect_add_gate_economy_harmony_progress_negative: "La [concept_gate_harmony_pledge_economy|l] de [COUNTRY.GetName] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_cartelised|l]" #loc:e37530f9:fd3d3545
+ effect_add_gate_economy_harmony_progress_first: "La [concept_gate_harmony_pledge_economy|l] de [COUNTRY.GetNameNoFlag] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_febrile|l]" #loc:a4e1d9d0:4345ab96
+ effect_add_gate_economy_harmony_progress_first_negative: "La [concept_gate_harmony_pledge_economy|l] de [COUNTRY.GetNameNoFlag] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_cartelised|l]" #loc:b8b1332d:17c69c17
 
- effect_add_gate_legislative_harmony_progress: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_anaemic]"
- effect_add_gate_legislative_harmony_progress_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetName] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_despotic]"
- effect_add_gate_legislative_harmony_progress_first: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold advances#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_anaemic]"
- effect_add_gate_legislative_harmony_progress_first_negative: "[concept_gate_harmony_pledge_legislative] in [COUNTRY.GetNameNoFlag] #bold retreats#! by $VALUE|v0$ towards [concept_gate_harmony_pledge_despotic]"
+ effect_add_gate_legislative_harmony_progress: "La [concept_gate_harmony_pledge_legislative|l] de [COUNTRY.GetName] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_anaemic|l]" #loc:560f2b9d:f42a5216
+ effect_add_gate_legislative_harmony_progress_negative: "La [concept_gate_harmony_pledge_legislative|l] de [COUNTRY.GetName] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_despotic|l]" #loc:fdb677f1:de1058c3
+ effect_add_gate_legislative_harmony_progress_first: "La [concept_gate_harmony_pledge_legislative|l] de [COUNTRY.GetNameNoFlag] #bold avanza#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_anaemic|l]" #loc:ecb6f6bb:824ca5e5
+ effect_add_gate_legislative_harmony_progress_first_negative: "La [concept_gate_harmony_pledge_legislative|l] de [COUNTRY.GetNameNoFlag] #bold retrocede#! $VALUE|v0$ hacia [concept_gate_harmony_pledge_despotic|l]" #loc:2f014bd1:70899cf7
 
- effect_gate_dungeon_party_condition_change: "[concept_gate_dungeon_party_condition] #bold increases#! by $VALUE|v1$"
- effect_gate_dungeon_party_condition_change_negative: "[concept_gate_dungeon_party_condition] #bold decreases#! by $VALUE|v1$"
+ effect_gate_dungeon_party_condition_change: "El [concept_gate_dungeon_party_condition|l] #bold aumenta#! en $VALUE|v1$" #loc:524e27f8:5ba80a12
+ effect_gate_dungeon_party_condition_change_negative: "El [concept_gate_dungeon_party_condition|l] #bold disminuye#! en $VALUE|v1$" #loc:aa60fb2c:4c68c9ec
 
- effect_gate_dungeon_party_cohesion_change: "[concept_gate_dungeon_party_cohesion] #bold increases#! by $VALUE|v1$"
- effect_gate_dungeon_party_cohesion_change_negative: "[concept_gate_dungeon_party_cohesion] #bold decreases#! by $VALUE|v1$"
+ effect_gate_dungeon_party_cohesion_change: "La [concept_gate_dungeon_party_cohesion|l] #bold aumenta#! en $VALUE|v1$" #loc:0579f956:d0fc6804
+ effect_gate_dungeon_party_cohesion_change_negative: "La [concept_gate_dungeon_party_cohesion|l] #bold disminuye#! en $VALUE|v1$" #loc:fd572582:f34cf71b
 
- effect_gate_dungeon_party_renown_change: "[concept_gate_dungeon_party_renown] #bold increases#! by $VALUE|v1$"
- effect_gate_dungeon_party_renown_change_negative: "[concept_gate_dungeon_party_renown] #bold decreases#! by $VALUE|v1$"
+ effect_gate_dungeon_party_renown_change: "El [concept_gate_dungeon_party_renown|l] #bold aumenta#! en $VALUE|v1$" #loc:5f7f6a96:c975a2c0
+ effect_gate_dungeon_party_renown_change_negative: "El [concept_gate_dungeon_party_renown|l] #bold disminuye#! en $VALUE|v1$" #loc:a751b642:276bd776
+ effect_add_gate_magic_project_progress: "$pb_gate_project_progress_name$ de [JOURNAL_ENTRY.GetName] #bold avanza#! un $VALUE|v2$ %" #loc:fa9812a6:048a6f4e
+ effect_add_gate_magic_project_progress_negative: "$pb_gate_project_progress_name$ de [JOURNAL_ENTRY.GetName] #bold retrocede#! un $VALUE|v2$ %" #loc:3bdc941f:0e02dfe2

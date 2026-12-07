@@ -1,68 +1,68 @@
 ﻿l_spanish:
 # Journal Entry
- je_gate_expedition_dungeon: "Dungeon Delve"
- je_gate_expedition_dungeon_reason: "Our [concept_gate_dungeon_party] has entered the [concept_gate_dungeon] and is now isolated from the rest of the world. We can only hope that they will be able to deal with all challenges that await them."
- je_gate_expedition_dungeon_complete: "Has completed the #v [TopScope.sJE('journal_entry').MakeScope.Var('last_layer').Var('name').GetFlagName]#! [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')]"
- je_gate_expedition_dungeon_fail: "The [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] of the [concept_gate_dungeon_party] falls to #v 0#!"
- je_gate_expedition_dungeon_on_complete: "Unlock this [concept_gate_dungeon] for exploitation"
+ je_gate_expedition_dungeon: "Incursión en la mazmorra" #loc:98d12d45:aaeaf87e
+ je_gate_expedition_dungeon_reason: "Nuestro [concept_gate_dungeon_party|l] ha entrado en la [concept_gate_dungeon|l] y ha quedado aislado del resto del mundo. Solo podemos esperar que sea capaz de superar todos los desafíos que lo aguardan." #loc:2e6d8bdc:ecf9733f
+ je_gate_expedition_dungeon_complete: "Ha completado el [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] #v [TopScope.sJE('journal_entry').MakeScope.Var('last_layer').Var('name').GetFlagName]#!" #loc:0af0b277:11140c37
+ je_gate_expedition_dungeon_fail: "El [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] del [concept_gate_dungeon_party|l] cae a #v 0#!" #loc:4b6bf1df:45077c09
+ je_gate_expedition_dungeon_on_complete: "Desbloquea esta [concept_gate_dungeon|l] para su explotación" #loc:4a4dd01e:40c95e98
  je_gate_expedition_dungeon_party_leader: "[Concept('concept_gate_dungeon_party_leader', '$concept_gate_dungeon_party_leader_simple|q$')]"
- je_gate_expedition_dungeon_party_leader_empty: "Empty"
- je_gate_expedition_dungeon_status_pending_event: "Our [concept_gate_dungeon_party] is dealing with an urgent event."
- je_gate_expedition_dungeon_name: "[concept_gate_dungeon] Name"
- je_gate_expedition_dungeon_location: "[concept_gate_dungeon] Location"
+ je_gate_expedition_dungeon_party_leader_empty: "Vacío" #loc:a90612c0:b399da2d
+ je_gate_expedition_dungeon_status_pending_event: "Nuestro [concept_gate_dungeon_party|l] está ocupándose de un evento urgente." #loc:68cc3b86:dc9b5805
+ je_gate_expedition_dungeon_name: "Nombre de la [concept_gate_dungeon|l]" #loc:61fb1860:6d838eb2
+ je_gate_expedition_dungeon_location: "Ubicación de la [concept_gate_dungeon|l]" #loc:f30ef4ac:993b0a59
  je_gate_expedition_dungeon_layer_count: "[Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layers|q$')]"
- je_gate_expedition_dungeon_layer_active: "Current [concept_gate_dungeon_layer]"
- je_gate_expedition_dungeon_layer_all: "Show all [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layers|q$')]"
- je_gate_expedition_dungeon_log_entries_header_type: "Type"
- je_gate_expedition_dungeon_log_entries_header_event: "Event"
- je_gate_expedition_dungeon_log_entries_header_date: "Date"
- je_gate_expedition_dungeon_log_entries_all: "Show [concept_gate_dungeon] delve event log"
- je_gate_expedition_dungeon_log_entries_limit: "Showing the latest #bold 10#! out of #bold [GetDataModelSize(ScriptContainer.MakeScope.GetList('log_entries'))|0]#! log entries"
- je_gate_expedition_dungeon_log_entries_empty: "No log entries yet"
- je_gate_expedition_dungeon_layer_done: "This [concept_gate_dungeon_layer] has been #bold completed#!."
- je_gate_expedition_dungeon_layer_open: "This [concept_gate_dungeon_layer] is #bold not completed#! yet."
- je_gate_expedition_dungeon_cohesion_tooltip: "#header [concept_gate_dungeon_party_cohesion]#!\nHow well this [concept_gate_dungeon_party] is holding together. If it reaches zero, the party fractures and the delve ends in failure.\n\nCurrent: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_value')|0v] / [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_max_value')|0]"
- je_gate_expedition_dungeon_condition_tooltip: "#header [concept_gate_dungeon_party_condition]#!\nThe state of this [concept_gate_dungeon_party]'s provisions, equipment, and supplies. Runs down over the course of the delve and leaves the party worse equipped as it drops.\n\nCurrent: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_value')|0v] / [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_max_value')|0]"
- je_gate_expedition_dungeon_renown_tooltip: "#header [concept_gate_dungeon_party_renown]#!\nThe skill and standing this [concept_gate_dungeon_party] has earned. Rarely changes during a delve, but a high enough $concept_gate_dungeon_party_renown_simple$ can unlock additional options in the [concept_gate_dungeon]'s events.\n\nCurrent: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_renown_value')|0v]"
- je_gate_expedition_dungeon_layer_in_progress: "This [concept_gate_dungeon_layer] is #bold in progress#!."
- je_gate_expedition_dungeon_name_and_location: "[Scope.Var('name').GetFlagName] in [Scope.Var('location').GetStateRegion.GetName]"
- je_gate_expedition_dungeon_name_and_location_selector: "[Scope.Var('dungeon').Var('name').GetFlagName] in [Scope.Var('dungeon').Var('location').GetStateRegion.GetName]"
- sb_gate_dungeon_debug_on_action: "#debug Trigger pulse on action#!"
- sb_gate_dungeon_debug_on_action_desc: "Execute the monthly on action manually."
- sb_gate_dungeon_debug_advance: "#debug Complete layer#!"
- sb_gate_dungeon_debug_advance_desc: "Complete the current layer and advance to the next or complete the dungeon."
+ je_gate_expedition_dungeon_layer_active: "[concept_gate_dungeon_layer] actual" #loc:f21ab1fa:cb611ce6
+ je_gate_expedition_dungeon_layer_all: "Mostrar todos los [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layers|q$')]" #loc:25551a63:873f8ffb
+ je_gate_expedition_dungeon_log_entries_header_type: "Tipo" #loc:2cecf817:d01fb279
+ je_gate_expedition_dungeon_log_entries_header_event: "Evento" #loc:fa6f25a3:402a0e33
+ je_gate_expedition_dungeon_log_entries_header_date: "Fecha" #loc:0aac9844:c06998dd
+ je_gate_expedition_dungeon_log_entries_all: "Mostrar el registro de eventos de la incursión en la [concept_gate_dungeon|l]" #loc:34ecaee2:afac1583
+ je_gate_expedition_dungeon_log_entries_limit: "Se muestran las últimas #bold 10#! de #bold [GetDataModelSize(ScriptContainer.MakeScope.GetList('log_entries'))|0]#! entradas del registro" #loc:1b1a7b53:95278c4a
+ je_gate_expedition_dungeon_log_entries_empty: "Aún no hay entradas en el registro" #loc:31d2b34f:f3929517
+ je_gate_expedition_dungeon_layer_done: "Este [concept_gate_dungeon_layer|l] se ha #bold completado#!." #loc:d5506b9a:b250b9a6
+ je_gate_expedition_dungeon_layer_open: "Este [concept_gate_dungeon_layer|l] aún #bold no se ha completado#!." #loc:93ca6af8:646ee1a4
+ je_gate_expedition_dungeon_cohesion_tooltip: "#header [concept_gate_dungeon_party_cohesion]#!\nLo unido que se mantiene este [concept_gate_dungeon_party|l]. Si llega a cero, el grupo se rompe y la incursión termina en fracaso.\n\nActual: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_value')|0v] / [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_max_value')|0]" #loc:8342ef71:2ec66cd9
+ je_gate_expedition_dungeon_condition_tooltip: "#header [concept_gate_dungeon_party_condition]#!\nEl estado de las provisiones, el equipo y los suministros de este [concept_gate_dungeon_party|l]. Se va agotando a lo largo de la incursión y, a medida que baja, deja al grupo peor equipado.\n\nActual: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_value')|0v] / [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_max_value')|0]" #loc:f9176ce1:699108bd
+ je_gate_expedition_dungeon_renown_tooltip: "#header [concept_gate_dungeon_party_renown]#!\nLa pericia y el prestigio que se ha ganado este [concept_gate_dungeon_party|l]. Rara vez cambia durante una incursión, pero un $concept_gate_dungeon_party_renown_simple$ lo bastante alto puede desbloquear opciones adicionales en los eventos de la [concept_gate_dungeon|l].\n\nActual: [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_renown_value')|0v]" #loc:45f121c4:5b75331d
+ je_gate_expedition_dungeon_layer_in_progress: "Este [concept_gate_dungeon_layer|l] está #bold en curso#!." #loc:4588eddf:60a06333
+ je_gate_expedition_dungeon_name_and_location: "[Scope.Var('name').GetFlagName] en [Scope.Var('location').GetStateRegion.GetName]" #loc:2ef8d94f:dfec02de
+ je_gate_expedition_dungeon_name_and_location_selector: "[Scope.Var('dungeon').Var('name').GetFlagName] en [Scope.Var('dungeon').Var('location').GetStateRegion.GetName]" #loc:2cfbe650:df3323e9
+ sb_gate_dungeon_debug_on_action: "#debug Lanzar el pulso de on_action#!" #loc:a9e19474:6adb594a
+ sb_gate_dungeon_debug_on_action_desc: "Ejecuta manualmente el on_action mensual." #loc:7f64d862:1178c857
+ sb_gate_dungeon_debug_advance: "#debug Completar nivel#!" #loc:230bfdf6:b70be556
+ sb_gate_dungeon_debug_advance_desc: "Completa el nivel actual y avanza al siguiente o completa la mazmorra." #loc:d8b01beb:8bb11dc4
 # Events
- gate_dungeon_setup.1.t: "Setup your [concept_gate_dungeon_party]"
- gate_dungeon_setup.1.points: "We have a limited budget of [concept_gate_dungeon_party_points] to distribute. Each attribute has their own use and points should be distributed to best fit the [concept_gate_dungeon] you want to delve into.\nPoints can be distributed by clicking on the bars below." #TODO: Write party setup points
- gate_dungeon_setup.1.leaders: "For each dungeon exploration we need to chose a [Concept('concept_gate_dungeon_party_leader','$concept_gate_dungeon_party_leader_simple|q$')]. A leaders [Concept('concept_character_trait','$concept_character_traits|q$')] can influence the [Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')] budget or [Concept('concept_gate_dungeon_party','$concept_gate_dungeon_party_simple|q$')] attributes like [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')], [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] and [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')]."
- gate_dungeon_setup.1.a: "Start [concept_gate_dungeon] delve."
- gate_dungeon_setup.1.b: "Cancel [concept_gate_dungeon] delve."
- gate_dungeon_setup.2.t: "A Dungeon appeared"
+ gate_dungeon_setup.1.t: "Configura tu [concept_gate_dungeon_party|l]" #loc:4e5b3279:0c2eb678
+ gate_dungeon_setup.1.points: "Tenemos un presupuesto limitado de [concept_gate_dungeon_party_points|l] para repartir. Cada atributo tiene su propia utilidad, y los puntos deben repartirse como mejor convenga a la [concept_gate_dungeon|l] en la que quieras adentrarte.\nLos puntos se reparten haciendo clic en las barras de abajo." #loc:c4420920:282a4ce2 #TODO: Write party setup points
+ gate_dungeon_setup.1.leaders: "Para cada exploración de una mazmorra tenemos que elegir un [Concept('concept_gate_dungeon_party_leader','$concept_gate_dungeon_party_leader_simple|q$')]. Los [Concept('concept_character_trait','$concept_character_traits|q$')] de un líder pueden influir en el presupuesto de [Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')] o en atributos del [Concept('concept_gate_dungeon_party','$concept_gate_dungeon_party_simple|q$')] como [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')], [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] y [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')]." #loc:aae8c60d:54f21458
+ gate_dungeon_setup.1.a: "Iniciar la incursión en la [concept_gate_dungeon|l]." #loc:9754fb7e:c131cc32
+ gate_dungeon_setup.1.b: "Cancelar la incursión en la [concept_gate_dungeon|l]." #loc:f5e7a7a0:c4d050fa
+ gate_dungeon_setup.2.t: "Ha aparecido una mazmorra" #loc:f554bf4c:c4280664
  gate_dungeon_setup.2.d: "[TopScope.GetLocalVariable('gate_dungeon').Var('name').GetFlagName]"
  gate_dungeon_setup.2.f: "[TopScope.GetLocalVariable('gate_dungeon').Var('desc').GetFlagName]"
- gate_dungeon_setup.2.a: "We need to explore it!"
- event_gate_dungeon_cancel_exploration_tooltip: "Cancel the planned [concept_gate_dungeon] delve"
- event_gate_dungeon_dismiss_leaders_tooltip: "Dismiss all [Concept('concept_gate_dungeon_party_leader','$concept_gate_dungeon_party_leaders_simple|q$')]"
- event_gate_dungeon_cooldown_tooltip: "\n@warning! You will not be able to start another [concept_gate_dungeon] delve again for #v 180 days#!"
- event_gate_dungeon_has_leader_tooltip: "Has selected a [concept_gate_dungeon_party_leader]"
- event_gate_dungeon_valid_points_tooltip: "Used up all available [concept_gate_dungeon_party_points]"
- event_gate_dungeon: "Event in #yellow [Scope.Var('name').GetFlagName]#! [concept_gate_dungeon]"
- event_gate_dungeon_party_points: "Available [Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')]"
+ gate_dungeon_setup.2.a: "¡Tenemos que explorarla!" #loc:bfc2c21c:cf7c6190
+ event_gate_dungeon_cancel_exploration_tooltip: "Cancela la incursión prevista en la [concept_gate_dungeon|l]" #loc:35f9b63d:476fd69b
+ event_gate_dungeon_dismiss_leaders_tooltip: "Despide a todos los [Concept('concept_gate_dungeon_party_leader','$concept_gate_dungeon_party_leaders_simple|q$')]" #loc:69c1815a:0ca344ac
+ event_gate_dungeon_cooldown_tooltip: "\n@warning! No podrás iniciar otra incursión en una [concept_gate_dungeon|l] durante #v 180 días#!" #loc:cc742b06:15913a14
+ event_gate_dungeon_has_leader_tooltip: "Ha seleccionado un [concept_gate_dungeon_party_leader|l]" #loc:c6e9f330:ff0e308b
+ event_gate_dungeon_valid_points_tooltip: "Ha gastado todos los [concept_gate_dungeon_party_points|l] disponibles" #loc:baf77aee:0739ab73
+ event_gate_dungeon: "Evento en la [concept_gate_dungeon|l] #yellow [Scope.Var('name').GetFlagName]#!" #loc:a61ba948:305021a7
+ event_gate_dungeon_party_points: "[Concept('concept_gate_dungeon_party_points','$concept_gate_dungeon_party_points_simple|q$')] disponibles" #loc:109600e2:3ef03554
  event_gate_dungeon_party_points_cohesion: "[ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_value')|0v][AddLocalizationIf(NotZero_CFixedPoint(ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_modifier_value')), 'event_gate_dungeon_party_points_cohesion_modifier')]"
  event_gate_dungeon_party_points_condition: "[ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_value')|0v][AddLocalizationIf(NotZero_CFixedPoint(ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_modifier_value')), 'event_gate_dungeon_party_points_condition_modifier')]"
  event_gate_dungeon_party_points_renown: "[ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_renown_value')|0v][AddLocalizationIf(NotZero_CFixedPoint(ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_renown_modifier_value')), 'event_gate_dungeon_party_points_renown_modifier')]"
  event_gate_dungeon_party_points_cohesion_modifier: " #tooltippable;tooltip:[GetRawTextTooltipTag('event_gate_dungeon_party_points_modifier_tooltip')] [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_cohesion_modifier_value')|1+=]#!"
  event_gate_dungeon_party_points_condition_modifier: " #tooltippable;tooltip:[GetRawTextTooltipTag('event_gate_dungeon_party_points_modifier_tooltip')] [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_condition_modifier_value')|1+=]#!"
  event_gate_dungeon_party_points_renown_modifier: " #tooltippable;tooltip:[GetRawTextTooltipTag('event_gate_dungeon_party_points_modifier_tooltip')] [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_renown_modifier_value')|1+=]#!"
- event_gate_dungeon_party_points_modifier_tooltip: "From your party leaders [Concept('concept_character_trait','$concept_character_traits|q$')]."
- event_gate_tab_dungeon: "Dungeon"
- event_gate_tab_dungeon_leader: "Leader"
- event_gate_tab_dungeon_party: "Focus"
- event_gate_dungeon_stats_layer_count: "Layer Count"
- event_gate_dungeon_stats_location: "Location"
- event_gate_dungeon_stats_discovery_date: "Discovery"
- event_gate_dungeon_header_location: " in [ScriptContainer.MakeScope.Var('dungeon').Var('location').GetStateRegion.GetName]"
- event_gate_dungeon_party_points_tooltip: "#header [concept_gate_dungeon_party_points]#!\nWe currently have [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_points')|0+] available points, this is due to:#indent_newline:3 \n[ScriptContainer.MakeScope.GetScriptValueDesc('gate_dungeon_party_points')]#!"
+ event_gate_dungeon_party_points_modifier_tooltip: "De los [Concept('concept_character_trait','$concept_character_traits|q$')] de tu líder del grupo." #loc:de7199da:200deb93
+ event_gate_tab_dungeon: "Mazmorra" #loc:f047260c:22ecc38e
+ event_gate_tab_dungeon_leader: "Líder" #loc:f24fefe1:31b3d469
+ event_gate_tab_dungeon_party: "Enfoque" #loc:a30165ed:f6359431
+ event_gate_dungeon_stats_layer_count: "Número de niveles" #loc:b39ad694:b0dcdd2e
+ event_gate_dungeon_stats_location: "Ubicación" #loc:a7e8eb9d:16c79166
+ event_gate_dungeon_stats_discovery_date: "Descubrimiento" #loc:d6c98e8c:6a999be0
+ event_gate_dungeon_header_location: " en [ScriptContainer.MakeScope.Var('dungeon').Var('location').GetStateRegion.GetName]" #loc:2f7bc627:218a4fe1
+ event_gate_dungeon_party_points_tooltip: "#header [concept_gate_dungeon_party_points]#!\nAhora mismo tenemos [ScriptContainer.MakeScope.ScriptValue('gate_dungeon_party_points')|0+] puntos disponibles, debido a:#indent_newline:3 \n[ScriptContainer.MakeScope.GetScriptValueDesc('gate_dungeon_party_points')]#!" #loc:9444e628:628fbd17
 # Log Entries
  gate_dungeon_rating_positive: "@gate_rating_good!"
  gate_dungeon_rating_neutral: "@gate_rating_average!"
@@ -70,54 +70,54 @@
  gate_dungeon_log_cohesion: "[concept_gate_dungeon_party_cohesion]"
  gate_dungeon_log_condition: "[concept_gate_dungeon_party_condition]"
  gate_dungeon_log_renown: "[concept_gate_dungeon_party_renown]"
- gate_dungeon_log_advance: "Advanced to the next [concept_gate_dungeon_layer]"
- gate_dungeon_log_finish: "Finished exploring the [concept_gate_dungeon]"
- gate_dungeon_log_stall: "No progress"
- gate_dungeon_log_notification_header: "Event"
+ gate_dungeon_log_advance: "Avance al siguiente [concept_gate_dungeon_layer|l]" #loc:904e31f6:c9b1a27e
+ gate_dungeon_log_finish: "Exploración de la [concept_gate_dungeon|l] terminada" #loc:20f4c7a9:db5eb0f5
+ gate_dungeon_log_stall: "Sin avances" #loc:0a877374:def8a04e
+ gate_dungeon_log_notification_header: "Evento" #loc:fa6f25a3:402a0e33
 # Values
- gate_dungeon_party_points_format: "$VALUE|0=+$ from $KEY$"
- gate_dungeon_party_points_from_base: "Base Exploration Budget"
- gate_dungeon_party_points_from_chosen_value: "Selected Budget"
+ gate_dungeon_party_points_format: "$VALUE|0=+$ de $KEY$" #loc:cf4b3996:b1cce553
+ gate_dungeon_party_points_from_base: "Presupuesto base de exploración" #loc:2627102f:4df62bc4
+ gate_dungeon_party_points_from_chosen_value: "Presupuesto seleccionado" #loc:1a11c156:5f7be87d
  gate_dungeon_party_points_from_party_leader: "[concept_gate_dungeon_party_leader]"
- gate_dungeon_party_points_from_cohesion: "selected [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')]"
- gate_dungeon_party_points_from_condition: "selected [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')]"
- gate_dungeon_party_points_from_renown: "selected [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')]"
+ gate_dungeon_party_points_from_cohesion: "[Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')] seleccionada" #loc:bf507cdb:e7544852
+ gate_dungeon_party_points_from_condition: "[Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] seleccionado" #loc:6113641f:0ce6de04
+ gate_dungeon_party_points_from_renown: "[Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')] seleccionado" #loc:49c3770c:93dcfb73
 # Decision
- decision_gate_start_dungeon_exploration: "Start exploring a [concept_gate_dungeon]"
- decision_gate_start_dungeon_exploration_desc: "Open the [concept_gate_dungeon] selector and start a new delve."
- decision_gate_start_dungeon_exploration_selector_tooltip: "Open the [concept_gate_dungeon] selector"
- decision_gate_start_dungeon_exploration_is_selector_open_tooltip: "#bold Not#! already planning a [concept_gate_dungeon] delve"
- decision_gate_start_dungeon_exploration_cooldown_tooltip: "An attempted [concept_gate_dungeon] delve was made too recently. Wait another #v [LabelingHelper.GetDaysLocWithoutTooltip(TopScope.GetRootScope.VarRemaining('gate_dungeon_delve_cooldown'))]#! before another attempt."
+ decision_gate_start_dungeon_exploration: "Empezar a explorar una [concept_gate_dungeon|l]" #loc:ffa46b07:2e05ed86
+ decision_gate_start_dungeon_exploration_desc: "Abre el selector de [concept_gate_dungeon|l] e inicia una nueva incursión." #loc:26bcee1a:ef0229db
+ decision_gate_start_dungeon_exploration_selector_tooltip: "Abre el selector de [concept_gate_dungeon|l]" #loc:f6c3f4bb:f4918610
+ decision_gate_start_dungeon_exploration_is_selector_open_tooltip: "#bold No#! está planeando ya una incursión en una [concept_gate_dungeon|l]" #loc:d5703998:a613cd9a
+ decision_gate_start_dungeon_exploration_cooldown_tooltip: "Se ha intentado una incursión en una [concept_gate_dungeon|l] hace muy poco. Espera otros #v [LabelingHelper.GetDaysLocWithoutTooltip(TopScope.GetRootScope.VarRemaining('gate_dungeon_delve_cooldown'))]#! antes de volver a intentarlo." #loc:cf0fc9ea:7a78d299
 # Selector Window
- gate_project_select_dungeon_window: "Select a [concept_gate_dungeon]"
- gate_project_select_dungeon_window_sub_title: "Unexplored [Concept('concept_gate_dungeon','$concept_gate_dungeons|q$')] in [GetPlayer.GetAdjectiveNoFlag] [Concept('concept_state','$concept_states|q$')]"
- gate_project_select_dungeon_window_select: "#header [Scope.Var('dungeon').Var('name').GetFlagName] in [Scope.Var('building').GetBuilding.GetState.GetName]#!\nStart the exploration of this [concept_gate_dungeon]."
+ gate_project_select_dungeon_window: "Selecciona una [concept_gate_dungeon|l]" #loc:9e6c7114:cf146de4
+ gate_project_select_dungeon_window_sub_title: "[Concept('concept_gate_dungeon','$concept_gate_dungeons|q$')] sin explorar en [Concept('concept_state','$concept_states|q$')] de [GetPlayer.GetAdjectiveNoFlag]" #loc:eb033ec5:206327d6
+ gate_project_select_dungeon_window_select: "#header [Scope.Var('dungeon').Var('name').GetFlagName] en [Scope.Var('building').GetBuilding.GetState.GetName]#!\nInicia la exploración de esta [concept_gate_dungeon|l]." #loc:ace686e9:29506012
 # Generic Dungeon Layer types
- gate_dungeon_layer_generic_entrance: "Entrance"
- gate_dungeon_layer_generic_entrance_desc: "The entrance of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_one: "Layer 1"
- gate_dungeon_layer_generic_one_desc: "The first [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_two: "Layer 2"
- gate_dungeon_layer_generic_two_desc: "The second [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_three: "Layer 3"
- gate_dungeon_layer_generic_three_desc: "The third [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_four: "Layer 4"
- gate_dungeon_layer_generic_four_desc: "The fourth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_five: "Layer 5"
- gate_dungeon_layer_generic_five_desc: "The fifth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_six: "Layer 6"
- gate_dungeon_layer_generic_six_desc: "The sixth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_seven: "Layer 7"
- gate_dungeon_layer_generic_seven_desc: "The seventh [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_eight: "Layer 8"
- gate_dungeon_layer_generic_eight_desc: "The eighth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_nine: "Layer 9"
- gate_dungeon_layer_generic_nine_desc: "The ninth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_ten: "Layer 10"
- gate_dungeon_layer_generic_ten_desc: "The tenth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_eleven: "Layer 11"
- gate_dungeon_layer_generic_eleven_desc: "The eleventh [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_twelve: "Layer 12"
- gate_dungeon_layer_generic_twelve_desc: "The twelfth [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] of this [concept_gate_dungeon]."
- gate_dungeon_layer_generic_boss: "Boss"
- gate_dungeon_layer_generic_boss_desc: "The boss monster of this [concept_gate_dungeon] resides on this [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')]."
+ gate_dungeon_layer_generic_entrance: "Entrada" #loc:7eac03df:06f49be8
+ gate_dungeon_layer_generic_entrance_desc: "La entrada de esta [concept_gate_dungeon|l]." #loc:4cf1776e:ea29a1bf
+ gate_dungeon_layer_generic_one: "Nivel 1" #loc:b67a01a5:595e8b4a
+ gate_dungeon_layer_generic_one_desc: "El primer [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:4114f2ff:dd7c67cc
+ gate_dungeon_layer_generic_two: "Nivel 2" #loc:2f73501f:c057daf0
+ gate_dungeon_layer_generic_two_desc: "El segundo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:4a2325f6:5405c90f
+ gate_dungeon_layer_generic_three: "Nivel 3" #loc:58746089:b750ea66
+ gate_dungeon_layer_generic_three_desc: "El tercer [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:c3ec065e:99288a9d
+ gate_dungeon_layer_generic_four: "Nivel 4" #loc:c610f52a:29347fc5
+ gate_dungeon_layer_generic_four_desc: "El cuarto [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:b090e1df:9346ecac
+ gate_dungeon_layer_generic_five: "Nivel 5" #loc:b117c5bc:5e334f53
+ gate_dungeon_layer_generic_five_desc: "El quinto [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:a4e5d9fe:77128818
+ gate_dungeon_layer_generic_six: "Nivel 6" #loc:281e9406:c73a1ee9
+ gate_dungeon_layer_generic_six_desc: "El sexto [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:ded45789:89dd0538
+ gate_dungeon_layer_generic_seven: "Nivel 7" #loc:5f19a490:b03d2e7f
+ gate_dungeon_layer_generic_seven_desc: "El séptimo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:eb45428b:ed5f173c
+ gate_dungeon_layer_generic_eight: "Nivel 8" #loc:cfa6b901:208233ee
+ gate_dungeon_layer_generic_eight_desc: "El octavo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:df25e02c:aef2d878
+ gate_dungeon_layer_generic_nine: "Nivel 9" #loc:b8a18997:57850378
+ gate_dungeon_layer_generic_nine_desc: "El noveno [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:e0e20877:bf562dc8
+ gate_dungeon_layer_generic_ten: "Nivel 10" #loc:52d1f247:628b2924
+ gate_dungeon_layer_generic_ten_desc: "El décimo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:fd421bda:dc86b19a
+ gate_dungeon_layer_generic_eleven: "Nivel 11" #loc:25d6c2d1:158c19b2
+ gate_dungeon_layer_generic_eleven_desc: "El undécimo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:0293f27a:21d14d2b
+ gate_dungeon_layer_generic_twelve: "Nivel 12" #loc:bcdf936b:8c854808
+ gate_dungeon_layer_generic_twelve_desc: "El duodécimo [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')] de esta [concept_gate_dungeon|l]." #loc:72ca5f1d:8992d3f1
+ gate_dungeon_layer_generic_boss: "Jefe" #loc:9eccc904:958e3778
+ gate_dungeon_layer_generic_boss_desc: "El monstruo jefe de esta [concept_gate_dungeon|l] habita en este [Concept('concept_gate_dungeon_layer', '$concept_gate_dungeon_layer_simple|q$')]." #loc:fdbdd84d:218ea1c4

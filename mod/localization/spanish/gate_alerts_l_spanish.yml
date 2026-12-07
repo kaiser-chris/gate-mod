@@ -1,34 +1,50 @@
 ﻿l_spanish:
- ag_gate_alerts_name: "Manaflow Alerts"
- ag_gate_alerts_desc: "These are alerts from the mod #header $dlc_magic_gate$#!"
- ag_gate_alerts_tooltip: "These are alerts from the mod #header Manaflow#!"
- alert_has_maximum_magic_innovation_alert_name: "Maximum Magical Innovation"
- alert_has_maximum_magic_innovation_alert_desc: "We have reached our maximum of [concept_gate_magic_innovation]. As such, any [concept_gate_magic_innovation] we are generating will be #v lost#!."
- alert_has_maximum_magic_innovation_alert_hint: "You use [concept_gate_magic_innovation] to unlock [concept_gate_magic_technology] in the Magic Technology Panel."
- alert_has_maximum_magic_innovation_alert_action: "$gg_panel_base_action$"
- has_maximum_magic_innovation_alert_setting_name: "Maximum [concept_gate_magic_innovation]"
- alert_can_unlock_magic_technology_alert_name: "Can unlock Magic Technology"
- alert_can_unlock_magic_technology_alert_desc: "We have banked enough [concept_gate_magic_innovation] to unlock a new [concept_gate_magic_technology]."
- alert_can_unlock_magic_technology_alert_hint: "You use [concept_gate_magic_innovation] to unlock [concept_gate_magic_technology] in the Magic Technology Panel."
- alert_can_unlock_magic_technology_alert_action: "$gg_panel_base_action$"
- can_unlock_magic_technology_alert_setting_name: "Can unlock a new [concept_gate_magic_technology]"
- alert_has_not_started_research_of_magic_alert_name: "Not Researching Magic"
- alert_has_not_started_research_of_magic_alert_desc: "We are currently not actively researching [concept_gate_magic_knowledge]."
- alert_has_not_started_research_of_magic_alert_hint: "You start researching [concept_gate_magic_knowledge] by taking the decision: #header $research_magic_decision$#!"
- alert_has_not_started_research_of_magic_alert_action: "Journal Panel"
- has_not_started_research_of_magic_alert_setting_name: "Can start researching Magic"
- alert_has_no_magic_researcher_alert_name: "We have no [concept_gate_magic_researcher]"
- alert_has_no_magic_researcher_alert_desc: "We need an active [concept_gate_magic_researcher] so we can progress our understanding of magic."
- alert_has_no_magic_researcher_alert_hint: "You can hire a [concept_gate_magic_researcher] by choosing one from the #bold $NATIONAL_CAST$#! with the character interaction: #header $gate_promote_arcanist$#!"
- alert_has_no_magic_researcher_alert_action: "$NATIONAL_CAST$ panel"
- has_no_magic_researcher_alert_setting_name: "Has no [concept_gate_magic_researcher]"
- alert_alert_gate_expedition_no_activity_name: "$gate_planet$ Expedition Is Idle"
- alert_alert_gate_expedition_no_activity_desc: "Our [concept_gate_expedition] is idle."
- alert_alert_gate_expedition_no_activity_hint: "You can start a new [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] on the [concept_gate_expedition_map] by clicking on a location and selecting an interaction."
+ ag_gate_alerts_name: "Alertas de Manaflow" #loc:6f4aa15b:c9e32264
+ ag_gate_alerts_desc: "Estas son alertas del mod #header $dlc_magic_gate$#!" #loc:335a7714:3d169318
+ ag_gate_alerts_tooltip: "Estas son alertas del mod #header Manaflow#!" #loc:1b2ff3d7:62350edc
+ alert_alert_gate_has_maximum_magic_innovation_name: "Innovación mágica máxima" #loc:07b3d03d:577e5f1f
+ alert_alert_gate_has_maximum_magic_innovation_desc: "Hemos alcanzado nuestro máximo de [concept_gate_magic_innovation|l]. Por tanto, toda la [concept_gate_magic_innovation|l] que generemos se #v perderá#!." #loc:e2e6d66c:da05c54e
+ alert_alert_gate_has_maximum_magic_innovation_hint: "La [concept_gate_magic_innovation|l] se usa para desbloquear [concept_gate_magic_technology|l] en el panel de tecnología mágica." #loc:ce67bde6:129180e9
+ alert_alert_gate_has_maximum_magic_innovation_action: "$gg_panel_base_action$" #loc:c75b7782:c75b7782
+ alert_gate_has_maximum_magic_innovation_setting_name: "[concept_gate_magic_innovation] máxima" #loc:3ec00070:3d5810bb
+ alert_alert_gate_can_unlock_magic_technology_name: "Se puede desbloquear tecnología mágica" #loc:c7f4c3b3:76b091ee
+ alert_alert_gate_can_unlock_magic_technology_desc: "Hemos acumulado suficiente [concept_gate_magic_innovation|l] para desbloquear una nueva [concept_gate_magic_technology|l]." #loc:20a6b5cd:d58ceeed
+ alert_alert_gate_can_unlock_magic_technology_hint: "La [concept_gate_magic_innovation|l] se usa para desbloquear [concept_gate_magic_technology|l] en el panel de tecnología mágica." #loc:ce67bde6:129180e9
+ alert_alert_gate_can_unlock_magic_technology_action: "$gg_panel_base_action$" #loc:c75b7782:c75b7782
+ alert_gate_can_unlock_magic_technology_setting_name: "Se puede desbloquear una nueva [concept_gate_magic_technology|l]" #loc:c3f7da7d:d3292085
+ alert_alert_gate_has_not_started_research_of_magic_name: "No se investiga la magia" #loc:59d6164d:af83c2d7
+ alert_alert_gate_has_not_started_research_of_magic_desc: "Ahora mismo no estamos investigando activamente el [concept_gate_magic_knowledge|l]." #loc:de87f032:994cf2f6
+ alert_alert_gate_has_not_started_research_of_magic_hint: "Para empezar a investigar el [concept_gate_magic_knowledge|l], toma la decisión #header $research_magic_decision$#!" #loc:dd79f156:fc9e05bf
+ alert_alert_gate_has_not_started_research_of_magic_action: "Panel del diario" #loc:c9bd3bc0:1ce23406
+ alert_gate_has_not_started_research_of_magic_setting_name: "Se puede empezar a investigar la magia" #loc:695e55f0:d05f8149
+ alert_alert_gate_has_no_magic_researcher_name: "No tenemos [concept_gate_magic_researcher|l]" #loc:592a1d6a:8efa0b6b
+ alert_alert_gate_has_no_magic_researcher_desc: "Necesitamos un [concept_gate_magic_researcher|l] activo para avanzar en nuestra comprensión de la magia." #loc:5c0973a2:8428098c
+ alert_alert_gate_has_no_magic_researcher_hint: "Puedes contratar a un [concept_gate_magic_researcher|l] eligiéndolo en #bold $NATIONAL_CAST$#! con la interacción de personaje #header $gate_promote_arcanist$#!" #loc:f3ab9ea7:e2c67a79
+ alert_alert_gate_has_no_magic_researcher_action: "Panel de $NATIONAL_CAST$" #loc:1f6bdf88:8f6a13e1
+ alert_gate_has_no_magic_researcher_setting_name: "No tiene [concept_gate_magic_researcher|l]" #loc:26404b25:08157eb2
+ alert_alert_gate_expedition_no_activity_name: "La expedición a $gate_planet$ está inactiva" #loc:569c19a8:56129497
+ alert_alert_gate_expedition_no_activity_desc: "Nuestra [concept_gate_expedition|l] está inactiva." #loc:c7ba7817:4b2df0fc
+ alert_alert_gate_expedition_no_activity_hint: "Puedes iniciar una nueva [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')] en el [concept_gate_expedition_map|l] haciendo clic en una ubicación y seleccionando una interacción." #loc:6749c4fd:c40ed156
  alert_alert_gate_expedition_no_activity_action: "$gg_panel_expedition_action$"
- alert_gate_expedition_no_activity_setting_name: "No [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]"
- alert_alert_gate_project_no_activity_name: "Our [concept_gate_magic_researcher] is idle"
- alert_alert_gate_project_no_activity_desc: "You can start a new [concept_gate_project] in the Manaflow panel."
- alert_alert_gate_project_no_activity_hint: "These focused research efforts unlock magical enhancements that uplift industry, society, and infrastructure, forging a path toward a more enchanted future."
+ alert_gate_expedition_no_activity_setting_name: "Sin [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')]" #loc:3023a570:0612f2ca
+ alert_alert_gate_project_no_activity_name: "Nuestro [concept_gate_magic_researcher|l] está inactivo" #loc:ed312a71:16fb844b
+ alert_alert_gate_project_no_activity_desc: "Puedes iniciar un nuevo [concept_gate_project|l] en el panel de Manaflow." #loc:b909264d:398bb320
+ alert_alert_gate_project_no_activity_hint: "Estos esfuerzos de investigación específicos desbloquean mejoras mágicas que impulsan la industria, la sociedad y las infraestructuras, y abren el camino hacia un futuro más encantado." #loc:77eb3851:f537006a
  alert_alert_gate_project_no_activity_action: "$gg_panel_base_action$"
- alert_gate_project_no_activity_setting_name: "No [concept_gate_project]"
+ alert_gate_project_no_activity_setting_name: "Sin [concept_gate_project|l]" #loc:22064def:129ac594
+ gate_open_fortress_journal_action: "Anotación en el diario $je_gate_flying_fortress$" #loc:4893a6ed:240c4805
+ alert_alert_gate_flying_fortress_unused_slots_name: "[Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')] sin usar" #loc:bd222cd4:6164e12c
+ alert_alert_gate_flying_fortress_unused_slots_desc: "Podemos modificar nuestra [concept_gate_flying_fortress|l] y tenemos [Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')] sin usar." #loc:286eed12:947eb3e3
+ alert_alert_gate_flying_fortress_unused_slots_hint: "Como [concept_power_bloc_leader|l], puedes modificar la [concept_gate_flying_fortress|l] en la [concept_journal_entry|l] #yellow;tooltip:[GetPlayerJournalEntry('je_gate_flying_fortress').GetTooltipTag],blank_tt,JournalEntryTooltip [GetPlayerJournalEntry('je_gate_flying_fortress').GetName]#!." #loc:3f6648b9:69d9c369
+ alert_alert_gate_flying_fortress_unused_slots_action: "$gate_open_fortress_journal_action$" #loc:d681ba36:d681ba36
+ alert_gate_flying_fortress_unused_slots_setting_name: "[Concept('concept_gate_flying_fortress_module_slot', '$concept_gate_flying_fortress_module_slots|q$')] sin usar" #loc:bd222cd4:6164e12c
+ alert_alert_gate_flying_fortress_can_construct_name: "Se puede construir una [concept_gate_flying_fortress|l]" #loc:7ae6ffa3:2fee3873
+ alert_alert_gate_flying_fortress_can_construct_desc: "Ya podemos construir una [concept_gate_flying_fortress|l]." #loc:4a1eb0e6:974231f2
+ alert_alert_gate_flying_fortress_can_construct_hint: "Puedes empezar a construir tu [concept_gate_flying_fortress|l] con la [concept_decision|l] #yellow;tooltip:[GetRawTextTooltipTag('decision_gate_create_flying_fortress_desc')] $decision_gate_create_flying_fortress$#!." #loc:28554c06:937be477
+ alert_alert_gate_flying_fortress_can_construct_action: "$gate_open_fortress_journal_action$" #loc:d681ba36:d681ba36
+ alert_gate_flying_fortress_can_construct_setting_name: "Construir [concept_gate_flying_fortress|l]" #loc:7d5411d3:316492d0
+ alert_alert_gate_flying_fortress_no_location_name: "[concept_gate_flying_fortress] sin destino" #loc:1a43291d:1ff935b8
+ alert_alert_gate_flying_fortress_no_location_desc: "Nuestra [concept_gate_flying_fortress|l] no está estacionada en ningún lugar." #loc:7a6cad3c:e7fb0e19
+ alert_alert_gate_flying_fortress_no_location_hint: "Como [concept_power_bloc_leader|l], puedes estacionar la [concept_gate_flying_fortress|l] en la [concept_journal_entry|l] #yellow;tooltip:[GetPlayerJournalEntry('je_gate_flying_fortress').GetTooltipTag],blank_tt,JournalEntryTooltip [GetPlayerJournalEntry('je_gate_flying_fortress').GetName]#!." #loc:de92bc8e:43d33b37
+ alert_alert_gate_flying_fortress_no_location_action: "$gate_open_fortress_journal_action$" #loc:d681ba36:d681ba36
+ alert_gate_flying_fortress_no_location_setting_name: "[concept_gate_flying_fortress] sin destino" #loc:1a43291d:1ff935b8

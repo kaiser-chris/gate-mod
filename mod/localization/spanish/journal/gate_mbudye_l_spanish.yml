@@ -1,166 +1,166 @@
 ﻿l_spanish:
 # Conversion Journal Entry
- je_gate_mbudye: "Converting the [GetCulture('lunda').GetNameNoFormatting]"
+ je_gate_mbudye: "La conversión del pueblo [GetCulture('lunda').GetNameNoFormatting]" #loc:1281d4f7:264d4de8
  je_gate_mbudye_lobby: "$je_gate_mbudye_reason$"
- je_gate_mbudye_reason: "The elves of the Arcturian Dominion view the conversion of the Lunda as both a spiritual mission and a means of consolidating their theocratic rule. Their emissaries engage with the Mbudye, the venerated council of interpreters and historians, weaving the Dominion’s faith into the fabric of Lunda tradition. While the elves claim to offer divine enlightenment, the Mbudye remain cautious, recognizing the subtle erosion of their sovereignty hidden within the elven scriptures. The struggle is one of persuasion and resistance, as ancient Lunda principles clash with the Dominion's celestial decrees."
- je_gate_mbudye_complete: "The [GetCulture('lunda').GetName] nations are all converted to the [GetReligion('gate_golden_religion').GetName]."
- je_gate_mbudye_fail_support: "We loose all support with the [GetCulture('lunda').GetName] nations."
- je_gate_mbudye_fail_annex: "We try to annex one of the [GetCulture('lunda').GetName] nations."
- je_gate_mbudye_active_resistance: "The natives offer active resistance against our preaching."
- je_gate_mbudye_passive_resistance: "The natives offer passive resistance against our preaching."
- je_gate_mbudye_ambivalent: "The natives are ambivalent about our preaching."
- je_gate_mbudye_engaging: "The natives are engaging with our preaching."
- je_gate_mbudye_accepting: "The natives are accepting our preaching."
- je_gate_mbudye_active_investigation: "We are currently investigating [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]."
- je_gate_mbudye_change_fear: "The [GetCulture('lunda').GetName] will convert through fear."
- je_gate_mbudye_change_support: "Support for conversion will change by [SCOPE.GetValue('support_change')|v+=]%."
- je_gate_mbudye_change_conversion: "Conversion in [SCOPE.sCountry('affected_country').GetName] will change by [SCOPE.GetValue('conversion_progress')|v+=]%."
- je_gate_mbudye_button_aggressive: "Aggressive Conversion"
- je_gate_mbudye_button_aggressive_desc: "We will take an aggressive approach to converting the [GetCulture('lunda').GetName]."
- je_gate_mbudye_button_aggressive_block: "We are not already taking an aggressive approach to the conversion."
- je_gate_mbudye_button_aggressive_effect_support: "#n -1#! to the yearly support of [GetCulture('lunda').GetName] states."
- je_gate_mbudye_button_aggressive_effect_conversion: "#p +3#! to the yearly conversion of [GetCulture('lunda').GetName] states."
- je_gate_mbudye_button_balanced: "Balanced Conversion"
- je_gate_mbudye_button_balanced_desc: "We will take a balanced approach to converting the [GetCulture('lunda').GetName]."
- je_gate_mbudye_button_balanced_block: "We are not already taking an aggressive approach to the conversion."
- je_gate_mbudye_button_balanced_effect_support: "#z No#! change to the yearly support of [GetCulture('lunda').GetName] states."
- je_gate_mbudye_button_balanced_effect_conversion: "#p +2#! to the yearly conversion of [GetCulture('lunda').GetName] states."
- je_gate_mbudye_button_passive: "Passive Conversion"
- je_gate_mbudye_button_passive_desc: "We will take a passive approach to converting the [GetCulture('lunda').GetName]."
- je_gate_mbudye_button_passive_block: "We are not already taking an aggressive approach to the conversion."
- je_gate_mbudye_button_passive_effect_support: "#p +1#! to the yearly support of [GetCulture('lunda').GetName] states."
- je_gate_mbudye_button_passive_effect_conversion: "#p +1#! to the yearly conversion of [GetCulture('lunda').GetName] states."
- pb_gate_mbudye_name: "Support for Conversion"
- pb_gate_mbudye_pro: "Support"
- pb_gate_mbudye_anti: "Resistance"
- pb_gate_mbudye_passive_conversion_tooltip_aggressive: "conversion through our #v aggressive#! approach"
- pb_gate_mbudye_passive_conversion_tooltip_balanced: "conversion through our #v balanced#! approach"
- pb_gate_mbudye_passive_conversion_tooltip_passive: "conversion through our #v passive#! approach"
- pb_gate_mbudye_passive_support_tooltip_aggressive: "support from our #v aggressive#! approach"
- pb_gate_mbudye_passive_support_tooltip_balanced: "support from our #v balanced#! approach"
- pb_gate_mbudye_passive_support_tooltip_passive: "support from our #v passive#! approach"
- pb_gate_mbudye_lunda_name: "[SCOPE.sCountry('gate_mbudye_lunda').GetName] conversion"
- pb_gate_mbudye_lunda_desc: "Converted population of [SCOPE.sCountry('gate_mbudye_lunda').GetNameNoFlag]"
- pb_gate_mbudye_chokwe_name: "[SCOPE.sCountry('gate_mbudye_chokwe').GetName] conversion"
- pb_gate_mbudye_chokwe_desc: "Converted population of [SCOPE.sCountry('gate_mbudye_chokwe').GetNameNoFlag]"
- pb_gate_mbudye_kazembe_name: "[SCOPE.sCountry('gate_mbudye_kazembe').GetName] conversion"
- pb_gate_mbudye_kazembe_desc: "Converted population of [SCOPE.sCountry('gate_mbudye_kazembe').GetNameNoFlag]"
- pb_gate_mbudye_kasanje_name: "[SCOPE.sCountry('gate_mbudye_kasanje').GetName] conversion"
- pb_gate_mbudye_kasanje_desc: "Converted population of [SCOPE.sCountry('gate_mbudye_kasanje').GetNameNoFlag]"
+ je_gate_mbudye_reason: "Los elfos del Dominio Arcturiano ven la conversión de los lunda como una misión espiritual y, a la vez, como un medio para consolidar su gobierno teocrático. Sus emisarios tratan con los mbudye, el venerado consejo de intérpretes e historiadores, y entretejen la fe del Dominio en la tradición lunda. Aunque los elfos afirman ofrecer una iluminación divina, los mbudye se mantienen cautos, pues reconocen la sutil erosión de su soberanía que se oculta en las escrituras élficas. Es una pugna de persuasión y resistencia, en la que los antiguos principios lunda chocan con los decretos celestiales del Dominio." #loc:10657f85:0a7de97f
+ je_gate_mbudye_complete: "Todas las naciones [GetCulture('lunda').GetName] se han convertido a la religión [GetReligion('gate_golden_religion').GetName]." #loc:7c834168:ec6fd202
+ je_gate_mbudye_fail_support: "Perdemos todo el apoyo de las naciones [GetCulture('lunda').GetName]." #loc:34f60514:fa2559bb
+ je_gate_mbudye_fail_annex: "Intentamos anexionar una de las naciones [GetCulture('lunda').GetName]." #loc:af2ca2f2:08ed5ffd
+ je_gate_mbudye_active_resistance: "Los nativos ofrecen una resistencia activa a nuestra predicación." #loc:c7adc206:e87c1da7
+ je_gate_mbudye_passive_resistance: "Los nativos ofrecen una resistencia pasiva a nuestra predicación." #loc:e433fdfc:66f683b6
+ je_gate_mbudye_ambivalent: "Los nativos se muestran ambivalentes ante nuestra predicación." #loc:e74b6dc2:c7a500a6
+ je_gate_mbudye_engaging: "Los nativos se interesan por nuestra predicación." #loc:5d6bbadc:40d2d6a7
+ je_gate_mbudye_accepting: "Los nativos aceptan nuestra predicación." #loc:9a959c79:d3f26738
+ je_gate_mbudye_active_investigation: "Estamos investigando [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]." #loc:e8a91798:fd660ffe
+ je_gate_mbudye_change_fear: "El pueblo [GetCulture('lunda').GetName] se convertirá por miedo." #loc:23944926:b678943c
+ je_gate_mbudye_change_support: "El apoyo a la conversión cambiará un [SCOPE.GetValue('support_change')|v+=] %." #loc:866674bc:4d9f9d81
+ je_gate_mbudye_change_conversion: "La conversión en [SCOPE.sCountry('affected_country').GetName] cambiará un [SCOPE.GetValue('conversion_progress')|v+=] %." #loc:d38ac72d:cc61a5fd
+ je_gate_mbudye_button_aggressive: "Conversión agresiva" #loc:7004b477:e6e3f65d
+ je_gate_mbudye_button_aggressive_desc: "Adoptaremos un enfoque agresivo para convertir al pueblo [GetCulture('lunda').GetName]." #loc:7d724b06:ebcf1380
+ je_gate_mbudye_button_aggressive_block: "No estamos aplicando ya un enfoque agresivo a la conversión." #loc:65c0a36d:72d1fcec
+ je_gate_mbudye_button_aggressive_effect_support: "#n -1#! al apoyo anual de los estados [GetCulture('lunda').GetName]." #loc:5d761724:99bb1068
+ je_gate_mbudye_button_aggressive_effect_conversion: "#p +3#! a la conversión anual de los estados [GetCulture('lunda').GetName]." #loc:560fa256:24a2967d
+ je_gate_mbudye_button_balanced: "Conversión equilibrada" #loc:6a5a7425:7d0c102b
+ je_gate_mbudye_button_balanced_desc: "Adoptaremos un enfoque equilibrado para convertir al pueblo [GetCulture('lunda').GetName]." #loc:5000936b:44f94857
+ je_gate_mbudye_button_balanced_block: "No estamos aplicando ya un enfoque equilibrado a la conversión." #loc:65c0a36d:952589dd
+ je_gate_mbudye_button_balanced_effect_support: "#z Sin#! cambios en el apoyo anual de los estados [GetCulture('lunda').GetName]." #loc:825fb8ad:8374a91b
+ je_gate_mbudye_button_balanced_effect_conversion: "#p +2#! a la conversión anual de los estados [GetCulture('lunda').GetName]." #loc:830ade2a:8aa9c5e9
+ je_gate_mbudye_button_passive: "Conversión pasiva" #loc:f948c35b:2f184164
+ je_gate_mbudye_button_passive_desc: "Adoptaremos un enfoque pasivo para convertir al pueblo [GetCulture('lunda').GetName]." #loc:c47240e7:4a188ad0
+ je_gate_mbudye_button_passive_block: "No estamos aplicando ya un enfoque pasivo a la conversión." #loc:65c0a36d:4ed63c2d
+ je_gate_mbudye_button_passive_effect_support: "#p +1#! al apoyo anual de los estados [GetCulture('lunda').GetName]." #loc:743f4452:bc48f867
+ je_gate_mbudye_button_passive_effect_conversion: "#p +1#! a la conversión anual de los estados [GetCulture('lunda').GetName]." #loc:27745cef:a3c53714
+ pb_gate_mbudye_name: "Apoyo a la conversión" #loc:c09396ee:6364935e
+ pb_gate_mbudye_pro: "Apoyo" #loc:4fb9d239:a8f51413
+ pb_gate_mbudye_anti: "Resistencia" #loc:47518732:79125788
+ pb_gate_mbudye_passive_conversion_tooltip_aggressive: "conversión por nuestro enfoque #v agresivo#!" #loc:573844a2:ad23d55e
+ pb_gate_mbudye_passive_conversion_tooltip_balanced: "conversión por nuestro enfoque #v equilibrado#!" #loc:a815ea68:b7c22196
+ pb_gate_mbudye_passive_conversion_tooltip_passive: "conversión por nuestro enfoque #v pasivo#!" #loc:a14e6532:8440290d
+ pb_gate_mbudye_passive_support_tooltip_aggressive: "apoyo por nuestro enfoque #v agresivo#!" #loc:bf142efc:bbabd1d0
+ pb_gate_mbudye_passive_support_tooltip_balanced: "apoyo por nuestro enfoque #v equilibrado#!" #loc:724329e1:db66d91c
+ pb_gate_mbudye_passive_support_tooltip_passive: "apoyo por nuestro enfoque #v pasivo#!" #loc:97353c59:4144fd81
+ pb_gate_mbudye_lunda_name: "Conversión de [SCOPE.sCountry('gate_mbudye_lunda').GetName]" #loc:d2a7350e:00628b97
+ pb_gate_mbudye_lunda_desc: "Población convertida de [SCOPE.sCountry('gate_mbudye_lunda').GetNameNoFlag]" #loc:ea25c113:abd00352
+ pb_gate_mbudye_chokwe_name: "Conversión de [SCOPE.sCountry('gate_mbudye_chokwe').GetName]" #loc:78a3cbf7:2833edf8
+ pb_gate_mbudye_chokwe_desc: "Población convertida de [SCOPE.sCountry('gate_mbudye_chokwe').GetNameNoFlag]" #loc:8eed1d55:8f779991
+ pb_gate_mbudye_kazembe_name: "Conversión de [SCOPE.sCountry('gate_mbudye_kazembe').GetName]" #loc:a00f29cc:e968a8df
+ pb_gate_mbudye_kazembe_desc: "Población convertida de [SCOPE.sCountry('gate_mbudye_kazembe').GetNameNoFlag]" #loc:d44b16ae:48438a83
+ pb_gate_mbudye_kasanje_name: "Conversión de [SCOPE.sCountry('gate_mbudye_kasanje').GetName]" #loc:c175f834:980d35d4
+ pb_gate_mbudye_kasanje_desc: "Población convertida de [SCOPE.sCountry('gate_mbudye_kasanje').GetNameNoFlag]" #loc:ced1009a:52d99cb7
 # Integration Journal Entry
- je_gate_mbudye_integration: "Integrating the [GetCulture('lunda').GetNameNoFormatting] countries"
- je_gate_mbudye_integration_reason: "With the faith of the Golden Blessing firmly rooted in their lands, the Lunda states are drawn into the embrace of the Arcturian Dominion. Though the scars of the conversion still linger, shared devotion and careful diplomacy pave the way for a new era—one where unity is forged beneath the watchful gaze of the divine."
- je_gate_mbudye_integration_complete: "The [GetCulture('lunda').GetName] nations are all integrated into the [SCOPE.sCountry('gate_mbudye_dominion').GetName]."
- je_gate_mbudye_integration_not_started: "The integration process hasn't started."
- je_gate_mbudye_integration_in_progess: "The integration process is in progress."
- je_gate_mbudye_button_integration_start: "Start Integration"
- je_gate_mbudye_button_integration_start_desc: "Starts the integration process"
- je_gate_mbudye_button_integration_start_block: "Integration already in progress."
- pb_gate_mbudye_integration_name: "Integration Progress"
- pb_gate_mbudye_integration_desc: "Progress: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)12')|0]#! of 12 months"
- pb_gate_mbudye_integration_block: "the integration process has not Started"
- pb_gate_mbudye_integration_progress: "the integration process is in Progress"
+ je_gate_mbudye_integration: "La integración de los países [GetCulture('lunda').GetNameNoFormatting]" #loc:1babeec5:892bb8d9
+ je_gate_mbudye_integration_reason: "Con la fe de la Bendición dorada firmemente arraigada en sus tierras, los estados lunda se ven atraídos al abrazo del Dominio Arcturiano. Aunque las cicatrices de la conversión aún perduran, la devoción compartida y una diplomacia cuidadosa allanan el camino hacia una nueva era, en la que la unidad se forja bajo la atenta mirada de lo divino." #loc:9d38a134:1a31c58a
+ je_gate_mbudye_integration_complete: "Todas las naciones [GetCulture('lunda').GetName] están integradas en [SCOPE.sCountry('gate_mbudye_dominion').GetName]." #loc:af332b43:13460e97
+ je_gate_mbudye_integration_not_started: "El proceso de integración no ha comenzado." #loc:9eea48ee:e427dc8d
+ je_gate_mbudye_integration_in_progess: "El proceso de integración está en curso." #loc:851ad9c0:b60843a5
+ je_gate_mbudye_button_integration_start: "Iniciar la integración" #loc:597fde87:d12001f8
+ je_gate_mbudye_button_integration_start_desc: "Inicia el proceso de integración" #loc:84e63785:6eaf8bc8
+ je_gate_mbudye_button_integration_start_block: "La integración ya está en curso." #loc:445f689b:b57c183b
+ pb_gate_mbudye_integration_name: "Progreso de la integración" #loc:fc4b09f5:5d1690ef
+ pb_gate_mbudye_integration_desc: "Progreso: #v [Multiply_float(JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self), '(float)12')|0]#! de 12 meses" #loc:eb08a0e5:db92382b
+ pb_gate_mbudye_integration_block: "el proceso de integración no ha comenzado" #loc:6f55bd3a:00152458
+ pb_gate_mbudye_integration_progress: "el proceso de integración está en curso" #loc:39e1ea97:d4e69807
 # Flags
- mbudye_assassination_official_flag: "the #v Assassination#! of our #v Official#!"
- mbudye_assassination_general_flag: "the #v Assassination#! of our #v General#!"
- mbudye_assassination_admiral_flag: "the #v Assassination#! of our #v Admiral#!"
- mbudye_assassination_politician_flag: "the #v Assassination#! of our #v Politician#!"
- mbudye_defaced_temple_flag: "the #v Defacing#! of our #v Temple#!"
+ mbudye_assassination_official_flag: "el #v asesinato#! de nuestro #v funcionario#!" #loc:2844ae7c:6877b20f
+ mbudye_assassination_general_flag: "el #v asesinato#! de nuestro #v general#!" #loc:31058eb0:d7e49119
+ mbudye_assassination_admiral_flag: "el #v asesinato#! de nuestro #v almirante#!" #loc:c89f2d42:8e1a218a
+ mbudye_assassination_politician_flag: "el #v asesinato#! de nuestro #v político#!" #loc:aa937552:5a4ab8e1
+ mbudye_defaced_temple_flag: "la #v profanación#! de nuestro #v templo#!" #loc:c1b7ed24:916e7057
 # Modifiers
- modifier_gate_lunda_uprising: "Spirit of Revolution"
- modifier_gate_lunda_bambudye_liberty: "The [concept_gate_bambudye] Conspiracy"
- modifier_gate_lunda_conversion: "Enthusiastic Conversion"
- dp_lunda_uprising: "Lunda Uprising"
+ modifier_gate_lunda_uprising: "Espíritu de revolución" #loc:76269519:5964181e
+ modifier_gate_lunda_bambudye_liberty: "La conspiración de los [concept_gate_bambudye]" #loc:b1436552:08bd98e1
+ modifier_gate_lunda_conversion: "Conversión entusiasta" #loc:a88f68f5:bd61f640
+ dp_lunda_uprising: "Levantamiento lunda" #loc:b5d4bebd:bab7be45
 # Events
- gate_mbudye.1.t: "The Golden Conversion"
- gate_mbudye.1.desc: "The [GetCulture('lunda').GetName] nations under our control convert to the [GetReligion('gate_golden_religion').GetName]."
- gate_mbudye.1.f: "After years of tireless preaching, political maneuvering, and bitter conflict, the Lunda have finally embraced the faith of the Golden Blessing. The Mbudye council, once staunch guardians of their ancestral traditions, now kneel in solemn prayer alongside elven priests. Yet the path to this moment was stained with blood and marred by strife—villages burned, families divided, and histories rewritten. As golden banners rise over Lunda lands, the question lingers: will this new faith bring unity, or will old wounds fester beneath the surface?"
- gate_mbudye.1.a: "Finally."
- gate_mbudye.2.t: "The Drums of Unity"
- gate_mbudye.2.desc: "The [GetCulture('lunda').GetName] nations unify and start an uprising against us."
- gate_mbudye.2.f: "In an unprecedented act of defiance, the Lunda nations set aside their differences, forging an alliance to confront the dominion of the Arcturian elves. Across the land, the drums of unity echoed, rallying warriors and leaders alike. For the first time, the fragmented states presented a unified front, their resolve sharpened by shared grievances and a collective yearning for freedom from their otherworldly occupiers."
- gate_mbudye.2.a: "We will crush them."
- gate_mbudye.3.t: "Priest Turned Away"
- gate_mbudye.3.desc: "A priest of the [GetReligion('gate_golden_religion').GetName] has been turned away from a village in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.3.f: "An elven priest, adorned in the shimmering vestments of the Arcturian Dominion, approached a Lunda village, intent on spreading the celestial faith. However, the villagers, united in their resolve, stood firm at the entrance, barring the priest’s path. “We honor our ancestors and their wisdom,” the village elder declared. The priest, though outwardly composed, returned with a heavy heart—and a report to the Dominion leaders, who now must decide how to handle this act of defiance."
- gate_mbudye.3.a: "Burn down that Village"
- gate_mbudye.3.b: "Send a stern missive to the [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag] [concept_gate_mbudye_council]."
- gate_mbudye.3.c: "It is just one village."
- gate_mbudye.4.t: "Elven Official Assassinated"
- gate_mbudye.4.desc: "An elven official has been assassinated when visiting the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.4.f: "Tensions in the Lunda lands erupted as news spread of the assassination of a prominent elven official by a shadowy [concept_gate_bambudye] operative. The strike was precise and deliberate, a clear message from the secret society determined to free their people from Arcturian dominion. While the Dominion's priests condemned the act as barbaric, whispers among the Lunda spoke of defiance and hope. The balance between rebellion and retaliation now hangs perilously, threatening to plunge the region into chaos."
- gate_mbudye.4.a: "Make an Example in [SCOPE.sState('mbudye_event_state').GetName]."
- gate_mbudye.4.b: "Send in our secret police."
- gate_mbudye.4.c: "Start an official investigation."
- gate_mbudye.4.d: "Censor the whole thing."
- gate_mbudye.5.t: "Culprits Unveiled"
- gate_mbudye.5.desc: "We have found the people responsible for [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]."
- gate_mbudye.5.f: "After weeks of meticulous inquiry, the elven authorities have identified the individuals responsible for the heinous act. The investigation, conducted with the precision and zeal characteristic of the Dominion, has traced the threads of conspiracy back to a hidden cell of Bambudye operatives. This revelation sends ripples through the region, promising both retribution and escalating tensions. Will the Dominion's response restore order—or ignite further rebellion?"
- gate_mbudye.5.a: "Execute them publicly."
- gate_mbudye.5.b: "Give them a fair trial."
- gate_mbudye.6.t: "Shadows Without Faces"
- gate_mbudye.6.desc: "We could not find the people responsible for [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]."
- gate_mbudye.6.f: "Despite the efforts of the Dominion's most skilled investigators, the trail has gone cold. Evidence points to the Bambudye, yet no culprits have been apprehended. The elusive nature of the resistance casts doubt on the Dominion's control, leaving frustration among officials and unease among the populace. Whispers of defiance grow louder, as the unanswered crime becomes a symbol of rebellion."
- gate_mbudye.6.a: "Randomly arrest people."
- gate_mbudye.6.b: "Nothing we can do."
- gate_mbudye.7.t: "A Blade in the Shadows"
- gate_mbudye.7.desc: "Our general [SCOPE.sCharacter('mbudye_event_character').GetFullName] has been assassinated when visiting the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.7.f: "Tragedy struck as one of our esteemed generals was ambushed and assassinated during a diplomatic visit to a Lunda subject state. The assailants melted into the crowd, leaving behind shock and outrage. Tensions with the local populace simmer as accusations fly, and the Dominion vows swift retribution. The loss of such a prominent figure shakes our forces and casts a shadow over the fragile peace."
- gate_mbudye.7.a: "Make an Example in [SCOPE.sState('mbudye_event_state').GetName]."
- gate_mbudye.7.b: "Send in our secret police."
- gate_mbudye.7.c: "Start an official investigation."
- gate_mbudye.7.d: "Censor the whole thing."
- gate_mbudye.8.t: "Tides of Treachery"
- gate_mbudye.8.desc: "Our admiral [SCOPE.sCharacter('mbudye_event_character').GetFullName] has been assassinated when visiting the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.8.f: "Our nation mourns as word spreads of the assassination of a respected admiral during a visit to a Lunda subject state. Struck down far from the safety of our shores, the act has sent shockwaves through the Dominion’s naval ranks. Suspicion and anger swell, threatening to spill into harsh reprisals. The tragic loss of this figurehead of our maritime strength is a stark reminder of the volatility within our rule."
- gate_mbudye.8.a: "Make an Example in [SCOPE.sState('mbudye_event_state').GetName]."
- gate_mbudye.8.b: "Send in our secret police."
- gate_mbudye.8.c: "Start an official investigation."
- gate_mbudye.8.d: "Censor the whole thing."
- gate_mbudye.9.t: "Shadows in the Heartland"
- gate_mbudye.9.desc: "Our politician [SCOPE.sCharacter('mbudye_event_character').GetFullName] has been assassinated when visiting the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.9.f: "Tragedy strikes as one of our prominent politicians is assassinated while visiting a Lunda subject state. The shocking act has sent ripples through the Dominion, igniting debates about security and the precarious nature of our governance in the region. Tensions rise as the political fallout threatens to disrupt the fragile order we’ve established."
- gate_mbudye.9.a: "Make an Example in [SCOPE.sState('mbudye_event_state').GetName]."
- gate_mbudye.9.b: "Send in our secret police."
- gate_mbudye.9.c: "Start an official investigation."
- gate_mbudye.9.d: "Censor the whole thing."
- gate_mbudye.10.t: "Temple Vandalism"
- gate_mbudye.10.desc: "A newly built [GetReligion('gate_golden_religion').GetName] temple was defaced with Lunda symbols overnight in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.10.f: "Under the shroud of night, the pristine walls of a newly erected Golden Blessing temple were desecrated with bold, defiant Lunda symbols. The act has left the elven clergy outraged and local villagers uneasy, each accusing the other of sabotage. The temple now stands as a stark symbol of the tension simmering between tradition and conversion."
- gate_mbudye.10.a: "Burn down that Village"
- gate_mbudye.10.b: "Start an official investigation."
- gate_mbudye.10.c: "Just some kids."
- gate_mbudye.11.t: "Rumors of Abolition"
- gate_mbudye.11.desc: "A malicious rumor is going around in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]."
- gate_mbudye.11.f: "Whispers spread like wildfire: the Dominion allegedly plans to dissolve the cherished Lunda village councils. Though unfounded, the rumor sows widespread unease among the Lunda populace, prompting protests and urgent pleas for clarification. The Arcturian administration scrambles to contain the fallout, but suspicion lingers in the air."
- gate_mbudye.11.a: "Quash those rumors by force."
- gate_mbudye.11.b: "Censor the rumors."
- gate_mbudye.11.c: "Let these barbarian think what they want."
- gate_mbudye.12.t: "Cultural Misstep"
- gate_mbudye.12.desc: "A public in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag] goes awry."
- gate_mbudye.12.f: "A public ceremony meant to honor shared harmony descends into chaos as elven clergy misinterpret a Lunda ritual as heretical. The misunderstanding sparks a heated dispute, with voices raised on both sides. What began as an opportunity for unity now threatens to deepen the divide, forcing Dominion officials to act swiftly to prevent further escalation."
- gate_mbudye.12.a: "Punish those heretics."
- gate_mbudye.12.b: "Scold the clergy."
- gate_mbudye.13.t: "Harmony in Healing"
- gate_mbudye.13.desc: "A public healing ceremony in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag] impresses the public."
- gate_mbudye.13.f: "In a rare display of unity, an elven priest and a renowned Lunda healer joined forces for a public healing ritual in the heart of a Lunda village. Combining the priest's arcane chants with the healer's traditional methods, the ceremony drew a crowd that watched in awe as the sick and injured found relief. The event became a symbol of what collaboration could achieve, fostering mutual respect and hope for a more harmonious future."
- gate_mbudye.13.a: "Good."
- gate_mbudye.14.t: "Bridging the Past"
- gate_mbudye.14.desc: "Elven translation of Lunda histories in the state of [SCOPE.sState('mbudye_event_state').GetName] in [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag] impresses the public."
- gate_mbudye.14.f: "Elven scholars, after months of meticulous work, unveiled a translated version of a revered Lunda historical text. The project preserved the rich heritage of the Lunda people while making it accessible to the Dominion's wider audience. This gesture of respect and preservation earned gratitude from Lunda leaders and admiration from both cultures, becoming a rare example of shared intellectual and cultural pride."
- gate_mbudye.14.a: "Good."
- gate_mbudye.15.t: "Sabotage in the Shadows"
- gate_mbudye.15.desc: "[concept_gate_bambudye] operatives sabotaged our armies supplies reducing our [concept_organization] and [concept_morale]."
- gate_mbudye.15.f: "As the uprising erupted, the Bambudye struck swiftly and decisively. Under the cover of darkness, their operatives infiltrated Arcturian supply depots, setting stores of food, weapons, and mana crystals ablaze. The Dominion’s forces awoke to chaos, their supply lines severed and their morale shaken by the shadowy hand of rebellion."
- gate_mbudye.15.a: "These barbarians will pay for this."
- gate_mbudye.16.t: "A Grievous Misstep"
- gate_mbudye.16.desc: "A priest of the [GetReligion('gate_golden_religion').GetName] killed a local for defying him."
- gate_mbudye.16.f: "Tensions reached a breaking point when an elven priest, frustrated by a villager's open defiance, resorted to lethal force. The act sent shock waves through the region, fueling outrage among the Lunda and deepening the divide between the Dominion and its subjects. What was meant to be a mission of faith now teetered on the edge of violent backlash."
- gate_mbudye.16.a: "Publicly punish the priest."
- gate_mbudye.16.b: "Privately punish the priest."
- gate_mbudye.16.c: "Censor the whole thing."
- gate_mbudye.17.t: "Integrating the [GetCulture('lunda').GetNameNoFormatting]"
- gate_mbudye.17.desc: "We need to decide how we want to integrate the [GetCulture('lunda').GetName] [Concept('concept_country','$concept_countries|q$')]."
- gate_mbudye.17.f: "The scrolls are signed, binding the [GetCulture('lunda').GetNameNoFormatting] countries to the [SCOPE.sCountry('gate_mbudye_dominion').GetNameNoFormatting] in both faith and law. What began with missionaries and steel now culminates in solemn ceremony, as ancient kingdoms yield to a new order beneath the [GetReligion('gate_golden_religion').GetNameNoFormatting]."
- gate_mbudye.17.a: "Fully integrate the [GetCulture('lunda').GetName] into our Country."
- gate_mbudye.17.b: "Only integrate the [GetCulture('lunda').GetName] states into our Country."
+ gate_mbudye.1.t: "La conversión dorada" #loc:4bc71d6d:1260b603
+ gate_mbudye.1.desc: "Las naciones [GetCulture('lunda').GetName] bajo nuestro control se convierten a la religión [GetReligion('gate_golden_religion').GetName]." #loc:49ec95f4:7937b2a0
+ gate_mbudye.1.f: "Tras años de predicación incansable, maniobras políticas y amargos conflictos, los lunda han abrazado por fin la fe de la Bendición dorada. El consejo mbudye, antaño firme guardián de sus tradiciones ancestrales, se arrodilla ahora en solemne oración junto a los sacerdotes élficos. Pero el camino hasta este momento quedó manchado de sangre y marcado por la discordia: aldeas quemadas, familias divididas e historias reescritas. Mientras los estandartes dorados se alzan sobre las tierras lunda, la pregunta sigue en el aire: ¿traerá unidad esta nueva fe, o se enconarán las viejas heridas bajo la superficie?" #loc:9b28eabe:60861642
+ gate_mbudye.1.a: "Por fin." #loc:1044986d:b43280fb
+ gate_mbudye.2.t: "Los tambores de la unidad" #loc:74a9e9da:5fee4729
+ gate_mbudye.2.desc: "Las naciones [GetCulture('lunda').GetName] se unen e inician un levantamiento contra nosotros." #loc:d5a1b012:4cb8008d
+ gate_mbudye.2.f: "En un acto de desafío sin precedentes, las naciones lunda dejaron a un lado sus diferencias y forjaron una alianza para enfrentarse al dominio de los elfos arcturianos. Por toda la tierra resonaron los tambores de la unidad, llamando a guerreros y líderes por igual. Por primera vez, los estados fragmentados presentaron un frente unido, con una determinación afilada por los agravios compartidos y un anhelo colectivo de liberarse de sus ocupantes de otro mundo." #loc:d09a1a5c:1519ba60
+ gate_mbudye.2.a: "Los aplastaremos." #loc:73a08b3e:7655c0d3
+ gate_mbudye.3.t: "Un sacerdote rechazado" #loc:4d7cf49d:ec210aff
+ gate_mbudye.3.desc: "Un sacerdote de la religión [GetReligion('gate_golden_religion').GetName] ha sido rechazado en una aldea del estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:c8d25ccb:775a8ec5
+ gate_mbudye.3.f: "Un sacerdote élfico, ataviado con las relucientes vestiduras del Dominio Arcturiano, se acercó a una aldea lunda con la intención de difundir la fe celestial. Sin embargo, los aldeanos, unidos en su determinación, se mantuvieron firmes en la entrada y le cerraron el paso. «Honramos a nuestros antepasados y su sabiduría», declaró el anciano de la aldea. El sacerdote, aunque sereno en apariencia, regresó con el corazón apesadumbrado… y con un informe para los dirigentes del Dominio, que ahora deben decidir cómo responder a este acto de desafío." #loc:f4b964f6:6da40b47
+ gate_mbudye.3.a: "Quemad esa aldea." #loc:2bbbaa80:7d4ca681
+ gate_mbudye.3.b: "Enviar una severa misiva al [concept_gate_mbudye_council] de [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:7996bbc6:6b07269a
+ gate_mbudye.3.c: "Es solo una aldea." #loc:9e036209:0e395117
+ gate_mbudye.4.t: "Funcionario élfico asesinado" #loc:d7ef5db0:f626126f
+ gate_mbudye.4.desc: "Un funcionario élfico ha sido asesinado mientras visitaba el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:10ff8669:40268e2e
+ gate_mbudye.4.f: "Las tensiones en las tierras lunda estallaron al difundirse la noticia del asesinato de un destacado funcionario élfico a manos de un sigiloso agente [concept_gate_bambudye]. El golpe fue preciso y deliberado, un mensaje claro de la sociedad secreta decidida a liberar a su pueblo del dominio arcturiano. Mientras los sacerdotes del Dominio condenaban el acto como una barbarie, entre los lunda se susurraban palabras de desafío y esperanza. El equilibrio entre rebelión y represalia pende ahora de un hilo y amenaza con sumir la región en el caos." #loc:7f000222:868a2a39
+ gate_mbudye.4.a: "Dar un escarmiento en [SCOPE.sState('mbudye_event_state').GetName]." #loc:d8c6805a:e828a6ce
+ gate_mbudye.4.b: "Enviar a nuestra policía secreta." #loc:5548d883:faa209b3
+ gate_mbudye.4.c: "Abrir una investigación oficial." #loc:72489d5d:20bdc80c
+ gate_mbudye.4.d: "Censurarlo todo." #loc:93825531:c37795d2
+ gate_mbudye.5.t: "Culpables descubiertos" #loc:2edf900a:52b71a66
+ gate_mbudye.5.desc: "Hemos encontrado a los responsables de [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]." #loc:01a48964:dc5be12d
+ gate_mbudye.5.f: "Tras semanas de meticulosas pesquisas, las autoridades élficas han identificado a los responsables del atroz acto. La investigación, llevada a cabo con la precisión y el celo característicos del Dominio, ha seguido los hilos de la conspiración hasta una célula oculta de agentes bambudye. La revelación sacude la región y promete tanto castigo como una escalada de las tensiones. ¿Restaurará el orden la respuesta del Dominio, o avivará aún más la rebelión?" #loc:3d9de854:3d6ef3cb
+ gate_mbudye.5.a: "Ejecutarlos en público." #loc:73f2d06c:a078557b
+ gate_mbudye.5.b: "Darles un juicio justo." #loc:e3f68469:ae8fcf86
+ gate_mbudye.6.t: "Sombras sin rostro" #loc:d066090a:2bd7afa4
+ gate_mbudye.6.desc: "No hemos podido encontrar a los responsables de [SCOPE.sCountry('gate_mbudye_dominion').MakeScope.Var('mbudye_investigation').GetFlagName]." #loc:ed2cefc3:da3b8a44
+ gate_mbudye.6.f: "Pese a los esfuerzos de los investigadores más hábiles del Dominio, el rastro se ha enfriado. Las pruebas apuntan a los bambudye, pero no se ha detenido a ningún culpable. La naturaleza esquiva de la resistencia pone en duda el control del Dominio y deja frustración entre los funcionarios e inquietud entre la población. Los susurros de desafío se hacen más fuertes, y el crimen sin resolver se convierte en un símbolo de rebelión." #loc:98da518a:acdc6015
+ gate_mbudye.6.a: "Arrestar a gente al azar." #loc:657c97b9:474bbca9
+ gate_mbudye.6.b: "No podemos hacer nada." #loc:8e48dec0:d216d151
+ gate_mbudye.7.t: "Un puñal en las sombras" #loc:f4ce52a8:9ebc2eb6
+ gate_mbudye.7.desc: "Nuestro general [SCOPE.sCharacter('mbudye_event_character').GetFullName] ha sido asesinado mientras visitaba el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:64f4f26d:de791a6e
+ gate_mbudye.7.f: "La tragedia nos golpeó cuando uno de nuestros estimados generales cayó en una emboscada y fue asesinado durante una visita diplomática a un estado súbdito lunda. Los agresores se perdieron entre la multitud y dejaron tras de sí conmoción e indignación. Las tensiones con la población local van en aumento mientras se cruzan acusaciones, y el Dominio jura un castigo rápido. La pérdida de una figura tan destacada sacude a nuestras fuerzas y ensombrece la frágil paz." #loc:815014d3:551dbe66
+ gate_mbudye.7.a: "Dar un escarmiento en [SCOPE.sState('mbudye_event_state').GetName]." #loc:d8c6805a:e828a6ce
+ gate_mbudye.7.b: "Enviar a nuestra policía secreta." #loc:5548d883:faa209b3
+ gate_mbudye.7.c: "Abrir una investigación oficial." #loc:72489d5d:20bdc80c
+ gate_mbudye.7.d: "Censurarlo todo." #loc:93825531:c37795d2
+ gate_mbudye.8.t: "Mareas de traición" #loc:7fac9c4d:efaad98f
+ gate_mbudye.8.desc: "Nuestro almirante [SCOPE.sCharacter('mbudye_event_character').GetFullName] ha sido asesinado mientras visitaba el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:0d812b2a:2160348e
+ gate_mbudye.8.f: "Nuestra nación está de luto al conocerse el asesinato de un respetado almirante durante una visita a un estado súbdito lunda. Abatido lejos de la seguridad de nuestras costas, el suceso ha conmocionado a las filas navales del Dominio. La sospecha y la ira crecen y amenazan con desembocar en duras represalias. La trágica pérdida de este símbolo de nuestro poderío marítimo es un crudo recordatorio de lo inestable que es nuestro dominio." #loc:1b56be7b:3f81d23c
+ gate_mbudye.8.a: "Dar un escarmiento en [SCOPE.sState('mbudye_event_state').GetName]." #loc:d8c6805a:e828a6ce
+ gate_mbudye.8.b: "Enviar a nuestra policía secreta." #loc:5548d883:faa209b3
+ gate_mbudye.8.c: "Abrir una investigación oficial." #loc:72489d5d:20bdc80c
+ gate_mbudye.8.d: "Censurarlo todo." #loc:93825531:c37795d2
+ gate_mbudye.9.t: "Sombras en el corazón del país" #loc:4253e300:574e1e2b
+ gate_mbudye.9.desc: "Nuestro político [SCOPE.sCharacter('mbudye_event_character').GetFullName] ha sido asesinado mientras visitaba el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:01fcb378:5af979ac
+ gate_mbudye.9.f: "La tragedia nos golpea: uno de nuestros políticos más destacados ha sido asesinado mientras visitaba un estado súbdito lunda. El impactante suceso ha sacudido el Dominio y ha encendido el debate sobre la seguridad y lo precario de nuestro gobierno en la región. Las tensiones aumentan mientras las consecuencias políticas amenazan con alterar el frágil orden que hemos establecido." #loc:c3765805:6555b533
+ gate_mbudye.9.a: "Dar un escarmiento en [SCOPE.sState('mbudye_event_state').GetName]." #loc:d8c6805a:e828a6ce
+ gate_mbudye.9.b: "Enviar a nuestra policía secreta." #loc:5548d883:faa209b3
+ gate_mbudye.9.c: "Abrir una investigación oficial." #loc:72489d5d:20bdc80c
+ gate_mbudye.9.d: "Censurarlo todo." #loc:93825531:c37795d2
+ gate_mbudye.10.t: "Vandalismo en el templo" #loc:b36f9c1f:80181eeb
+ gate_mbudye.10.desc: "Un templo de la religión [GetReligion('gate_golden_religion').GetName] recién construido amaneció profanado con símbolos lunda en el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:89ec5119:b846dfcf
+ gate_mbudye.10.f: "Al amparo de la noche, los muros inmaculados de un templo de la Bendición dorada recién erigido fueron profanados con atrevidos y desafiantes símbolos lunda. El acto ha indignado al clero élfico e inquietado a los aldeanos, y unos y otros se acusan de sabotaje. El templo se alza ahora como un crudo símbolo de la tensión latente entre tradición y conversión." #loc:45afc49f:b5f6652e
+ gate_mbudye.10.a: "Quemad esa aldea." #loc:2bbbaa80:7d4ca681
+ gate_mbudye.10.b: "Abrir una investigación oficial." #loc:72489d5d:20bdc80c
+ gate_mbudye.10.c: "Cosas de críos." #loc:86bbe491:2c59c684
+ gate_mbudye.11.t: "Rumores de abolición" #loc:0b3d43f6:2a4db489
+ gate_mbudye.11.desc: "Un rumor malicioso circula por el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag]." #loc:637559c0:cc5f92e7
+ gate_mbudye.11.f: "Los susurros se propagan como la pólvora: al parecer, el Dominio planea disolver los queridos consejos de aldea lunda. Aunque infundado, el rumor siembra una inquietud generalizada entre la población lunda y provoca protestas y urgentes peticiones de aclaración. La administración arcturiana se apresura a contener las consecuencias, pero la sospecha sigue flotando en el aire." #loc:34a2948a:2fc63bac
+ gate_mbudye.11.a: "Acallar esos rumores por la fuerza." #loc:3584bd1a:4bb808b2
+ gate_mbudye.11.b: "Censurar los rumores." #loc:686e6a89:4434d598
+ gate_mbudye.11.c: "Que esos bárbaros piensen lo que quieran." #loc:f4610d32:c4e314b0
+ gate_mbudye.12.t: "Tropiezo cultural" #loc:b3b8f606:73cedfc2
+ gate_mbudye.12.desc: "Una ceremonia pública en el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag], sale mal." #loc:e0e46392:4269443c
+ gate_mbudye.12.f: "Una ceremonia pública destinada a honrar la armonía compartida degenera en caos cuando el clero élfico toma por herético un ritual lunda. El malentendido desata una acalorada disputa, con voces alzadas en ambos bandos. Lo que empezó como una oportunidad para la unidad amenaza ahora con ahondar la división y obliga a los funcionarios del Dominio a actuar con rapidez para evitar que la situación se agrave." #loc:defe127e:6dbca9f0
+ gate_mbudye.12.a: "Castigar a esos herejes." #loc:ef138642:d5e0aeed
+ gate_mbudye.12.b: "Reprender al clero." #loc:ff784461:da9fb46e
+ gate_mbudye.13.t: "Armonía en la curación" #loc:1ca5136c:f0f5ff69
+ gate_mbudye.13.desc: "Una ceremonia pública de curación en el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag], impresiona a la población." #loc:1cb6074a:940973cc
+ gate_mbudye.13.f: "En una rara muestra de unidad, un sacerdote élfico y un renombrado curandero lunda unieron fuerzas en un ritual público de curación en el corazón de una aldea lunda. La ceremonia, que combinaba los cánticos arcanos del sacerdote con los métodos tradicionales del curandero, atrajo a una multitud que contempló con asombro cómo enfermos y heridos hallaban alivio. El acontecimiento se convirtió en un símbolo de lo que la colaboración puede lograr y fomentó el respeto mutuo y la esperanza de un futuro más armonioso." #loc:219f9f8c:27b1c157
+ gate_mbudye.13.a: "Bien." #loc:d178bb60:cb8b0690
+ gate_mbudye.14.t: "Un puente hacia el pasado" #loc:14a477e1:52c10d42
+ gate_mbudye.14.desc: "La traducción élfica de las historias lunda en el estado de [SCOPE.sState('mbudye_event_state').GetName], en [SCOPE.sCountry('mbudye_event_country').GetNameNoFlag], impresiona a la población." #loc:a79fa9d6:7a293f55
+ gate_mbudye.14.f: "Tras meses de trabajo meticuloso, los eruditos élficos presentaron la traducción de un venerado texto histórico lunda. El proyecto preservó el rico patrimonio del pueblo lunda y lo hizo accesible al resto del Dominio. Este gesto de respeto y conservación se ganó la gratitud de los líderes lunda y la admiración de ambas culturas, y se convirtió en un raro ejemplo de orgullo intelectual y cultural compartido." #loc:7adeaf37:f96fdba5
+ gate_mbudye.14.a: "Bien." #loc:d178bb60:cb8b0690
+ gate_mbudye.15.t: "Sabotaje en las sombras" #loc:217494af:1480ad22
+ gate_mbudye.15.desc: "Agentes [concept_gate_bambudye] han saboteado los suministros de nuestros ejércitos, lo que reduce nuestra [concept_organization|l] y nuestra [concept_morale|l]." #loc:50b729c1:9f614192
+ gate_mbudye.15.f: "Cuando estalló el levantamiento, los bambudye golpearon con rapidez y decisión. Al amparo de la oscuridad, sus agentes se infiltraron en los depósitos de suministros arcturianos y prendieron fuego a las reservas de alimentos, armas y cristales de maná. Las fuerzas del Dominio despertaron en medio del caos, con las líneas de suministro cortadas y la moral sacudida por la mano oculta de la rebelión." #loc:fbbd85a1:d000cb60
+ gate_mbudye.15.a: "Esos bárbaros lo pagarán." #loc:91efd4d0:dcd7db9f
+ gate_mbudye.16.t: "Un grave tropiezo" #loc:aea623c4:96c5e2b3
+ gate_mbudye.16.desc: "Un sacerdote de la religión [GetReligion('gate_golden_religion').GetName] ha matado a un lugareño por desafiarlo." #loc:e8004dfc:6447909c
+ gate_mbudye.16.f: "Las tensiones llegaron al límite cuando un sacerdote élfico, frustrado por el desafío abierto de un aldeano, recurrió a la fuerza letal. El acto conmocionó la región, avivó la indignación entre los lunda y ahondó la división entre el Dominio y sus súbditos. Lo que debía ser una misión de fe se tambaleaba ahora al borde de una violenta reacción." #loc:0335220b:c6559393
+ gate_mbudye.16.a: "Castigar al sacerdote en público." #loc:ae98aff6:ba6dcc12
+ gate_mbudye.16.b: "Castigar al sacerdote en privado." #loc:873de2f0:628409af
+ gate_mbudye.16.c: "Censurarlo todo." #loc:93825531:c37795d2
+ gate_mbudye.17.t: "La integración del pueblo [GetCulture('lunda').GetNameNoFormatting]" #loc:b3738807:78265c65
+ gate_mbudye.17.desc: "Tenemos que decidir cómo queremos integrar los [Concept('concept_country','$concept_countries|q$')] [GetCulture('lunda').GetName]." #loc:0a5f1f40:138327ac
+ gate_mbudye.17.f: "Los pergaminos están firmados y vinculan los países [GetCulture('lunda').GetNameNoFormatting] a [SCOPE.sCountry('gate_mbudye_dominion').GetNameNoFormatting] en la fe y en la ley. Lo que empezó con misioneros y acero culmina ahora en una ceremonia solemne, mientras antiguos reinos se someten a un nuevo orden bajo la religión [GetReligion('gate_golden_religion').GetNameNoFormatting]." #loc:ef8da06b:1256d993
+ gate_mbudye.17.a: "Integrar por completo al pueblo [GetCulture('lunda').GetName] en nuestro país." #loc:372ff6a7:364df62e
+ gate_mbudye.17.b: "Integrar solo los estados [GetCulture('lunda').GetName] en nuestro país." #loc:7907377b:a342e2dc

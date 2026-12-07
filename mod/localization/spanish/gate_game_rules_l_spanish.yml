@@ -1,17 +1,17 @@
 ﻿l_spanish:
  gate_rule_mod_tooltip: "#header $dlc_magic_gate$#!\n$dlc_magic_gate_desc$"
- gate_rule_mod_prefix: "#tooltip:[GetRawTextTooltipTag('gate_rule_mod_tooltip')] @gate_mod_logo! #yellow Manaflow#!:#!"
+ gate_rule_mod_prefix: "#tooltip:[GetRawTextTooltipTag('gate_rule_mod_tooltip')] @gate_mod_logo! #yellow Manaflow#!:#!" #loc:a902c8b2:a902c8b2
 # Magic Starting Countries
- rule_gate_magic_start: "$gate_rule_mod_prefix$ $concept_gate_magic_knowledge$ at Game Start"
- setting_gate_deactivate_magic_start: "Historical"
- setting_gate_deactivate_magic_start_desc: "Only [Concept('concept_country', '$concept_countries|q$')] with relevant history will start with [concept_gate_magic_knowledge]."
- setting_gate_activate_magic_start_player: "Player Country + Historical"
- setting_gate_activate_magic_start_player_desc: "All player [Concept('concept_country', '$concept_countries|q$')], as well as [Concept('concept_country', '$concept_countries|q$')] with relevant history will start with [concept_gate_magic_knowledge]."
- setting_gate_activate_magic_start_all: "All Countries"
- setting_gate_activate_magic_start_all_desc: "All [Concept('concept_country', '$concept_countries|q$')] will start with [concept_gate_magic_knowledge]."
+ rule_gate_magic_start: "$gate_rule_mod_prefix$ $concept_gate_magic_knowledge$ al inicio de la partida" #loc:527b7166:c548060e
+ setting_gate_deactivate_magic_start: "Histórico" #loc:ea32ced3:7129b85d
+ setting_gate_deactivate_magic_start_desc: "Solo los [Concept('concept_country', '$concept_countries|q$')] con una historia que lo justifique empezarán con [concept_gate_magic_knowledge|l]." #loc:a0572ac5:cbc2a866
+ setting_gate_activate_magic_start_player: "País del jugador + histórico" #loc:5f3c6e7f:f2e8d1ec
+ setting_gate_activate_magic_start_player_desc: "Todos los [Concept('concept_country', '$concept_countries|q$')] de jugadores, así como los [Concept('concept_country', '$concept_countries|q$')] con una historia que lo justifique, empezarán con [concept_gate_magic_knowledge|l]." #loc:d403a1b9:40b6b4c3
+ setting_gate_activate_magic_start_all: "Todos los países" #loc:6e3a55aa:b960e085
+ setting_gate_activate_magic_start_all_desc: "Todos los [Concept('concept_country', '$concept_countries|q$')] empezarán con [concept_gate_magic_knowledge|l]." #loc:bc214300:023b6fa0
 # Tutorials
- rule_gate_tutorials: "$gate_rule_mod_prefix$ Tutorials"
- setting_gate_tutorials_on: "On"
- setting_gate_tutorials_on_desc: "Tutorials are activated."
- setting_gate_tutorials_off: "Off"
- setting_gate_tutorials_off_desc: "Tutorials are deactivated."
+ rule_gate_tutorials: "$gate_rule_mod_prefix$ Tutoriales" #loc:fa76395f:fcb84080
+ setting_gate_tutorials_on: "Activados" #loc:9c320d6a:d7e7bf03
+ setting_gate_tutorials_on_desc: "Los tutoriales están activados." #loc:28b28eb9:098976d0
+ setting_gate_tutorials_off: "Desactivados" #loc:13f11ba3:c752670f
+ setting_gate_tutorials_off_desc: "Los tutoriales están desactivados." #loc:627224f9:b5f397e5

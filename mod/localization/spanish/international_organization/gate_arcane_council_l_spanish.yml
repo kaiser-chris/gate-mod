@@ -1,48 +1,48 @@
 ﻿l_spanish:
- io_gate_arcane_council: "Arcane Council"
- io_gate_arcane_council_reason: "In a world where [concept_gate_magic] is common and powerful [concept_gate_magic_users] can move freely between states, nations have found it necessary to cooperate. The [concept_gate_arcane_council] was created to coordinate international rules and limitations on arcane practice."
- io_gate_arcane_council_election: "A [concept_gate_arcane_council_high_mage] is elected for his whole career. When the existing [concept_gate_arcane_council_high_mage] retires or dies new elections will be held. The [concept_gate_magic_researcher] of all member [Concept('concept_country','$concept_countries|q$')] are eligible for election.[AddLocalizationIf(GetPlayer.MakeScope.Var('gate_joined_mage_council').IsSet, 'io_gate_arcane_council_election_involved')]"
- io_gate_arcane_council_election_involved: "\n\nOur [concept_gate_magic_researcher] has an election score of #tooltippable #tooltip:[GetRawTextTooltipTag('io_gate_arcane_council_election_score_tooltip')] [GetPlayer.MakeScope.ScriptValue('gate_arcane_council_election_score')|v]#!#! and we will probably [GetPlayer.GetCustom('gate_arcane_council_election_indicator')] the next election."
- io_gate_arcane_council_election_indicator_loss: "#r lose#!"
- io_gate_arcane_council_election_indicator_win: "#g win#!"
- io_gate_arcane_council_election_score_tooltip: "The total [concept_gate_arcane_council_high_mage] election score of our [concept_gate_magic_researcher] is [GetPlayer.MakeScope.ScriptValue('gate_arcane_council_election_score')|v] due to:#indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('gate_arcane_council_election_score')]#!"
- io_gate_arcane_council_status_election: "The organization is currently electing its new [concept_gate_arcane_council_high_mage]."
- io_gate_arcane_council_leader_title: "High Mage"
- io_gate_arcane_council_leader_tooltip: "#header [concept_gate_arcane_council_high_mage] [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetFullName]#!\n[JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetFullName] of [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.GetName] is the current [concept_gate_arcane_council_high_mage] of the [concept_gate_arcane_council].\n\nThey have an election score of [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.MakeScope.ScriptValue('gate_arcane_council_election_score')|v] and will probably [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.GetCustom('gate_arcane_council_election_indicator')] the next election."
- sb_gate_arcane_council_research_cooperation: "Start Research Cooperation"
- sb_gate_arcane_council_research_cooperation_desc: "Use our [concept_influence] to promote a joint research initiative among all members."
- sb_gate_arcane_council_forbid_no_regulations: "Curtail Battlefield Magic"
- sb_gate_arcane_council_forbid_no_regulations_desc: "Forbid members from using the [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] [concept_mobilization_option]."
- sb_gate_arcane_council_forbid_basic_regulations: "Further Curtail Battlefield Magic"
- sb_gate_arcane_council_forbid_basic_regulations_desc: "Forbid members from using the [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] and the [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName] [concept_mobilization_option]."
- sb_gate_arcane_council_cancel_regulations: "Cancel Battlefield Regulations"
- sb_gate_arcane_council_cancel_regulations_desc: "Allow members to use the [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] and the [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName] [concept_mobilization_option] again."
- modifier_gate_arcane_council_base: "Basic Arcane Regulations"
- modifier_gate_arcane_council_research_cooperation: "Research Cooperation"
- modifier_gate_arcane_council_forbid_no_regulations: "Forbid $mobilization_option_gate_no_regulations$ $concept_mobilization_option$"
- modifier_gate_arcane_council_forbid_basic_regulations: "Forbid $mobilization_option_gate_basic_regulations$ $concept_mobilization_option$"
- modifier_gate_arcane_council_action_cost: "[concept_gate_arcane_council] Action Cost"
- modifier_gate_arcane_council_incident_cost: "Spellcaster Incident Cost"
- decision_gate_found_arcane_council: "Found the $io_gate_arcane_council$"
- decision_gate_found_arcane_council_desc: "Found the [concept_gate_arcane_council]."
- decision_gate_join_arcane_council: "Join the $io_gate_arcane_council$"
- decision_gate_join_arcane_council_desc: "Join the [concept_gate_arcane_council]."
- decision_gate_leave_arcane_council: "Leave the $io_gate_arcane_council$"
- decision_gate_leave_arcane_council_desc: "Leave the [concept_gate_arcane_council]."
- gate_arcane_council_event_hint: "Regulating [concept_gate_magic] internationally through an [concept_gate_arcane_council] could prevent future incidents like this."
- gate_arcane_council.1.t: "Foreign Magic, Domestic Consequences"
- gate_arcane_council.1.d: "A visiting [Concept('concept_gate_magic_users','$concept_gate_magic_user|q$')] from [TopScope.sC('source_country').GetName] has lost control in [TopScope.sS('target_state').GetName] and caused [concept_devastation].\n\n$gate_arcane_council_event_hint$"
- gate_arcane_council.1.f: "A visiting Spellcaster from [TopScope.sC('source_country').GetNameNoFormatting] has lost control in a confrontation with [GetPlayer.GetAdjectiveNoFormatting] locals. The resulting magical blast devastated nearby streets and has already sparked unrest among citizens, merchants, and administrators alike. If handled poorly, this incident could damage public order at home and relations with [TopScope.sC('source_country').GetNameNoFormatting] in equal measure."
- gate_arcane_council.1.a: "Demand answers from [TopScope.sC('source_country').GetNameNoFlag]."
- gate_arcane_council.1.b: "Ignore the incident."
- gate_arcane_council.1.c: "Focus on rebuilding."
- gate_arcane_council.2.t: "Blight of the Outsider"
- gate_arcane_council.2.d: "A druid [Concept('concept_gate_magic_users','$concept_gate_magic_user|q$')] from [TopScope.sC('source_country').GetName] has caused the [GetHarvestConditionType('drought').GetName] [concept_harvest_condition] in [TopScope.sS('target_state').GetName].\n\n$gate_arcane_council_event_hint$"
- gate_arcane_council.2.f: "A druid from [TopScope.sC('source_country').GetNameNoFormatting] is believed to have brought ruin to the fields of [TopScope.sS('target_state').GetNameNoFormatting]. Fields that promised abundance only weeks ago now stand barren and gray, yet early reports suggest this may have been the work of a lone zealot rather than an official act of state. That distinction may matter in diplomacy, but it offers little comfort to farmers watching their livelihood die in the soil."
- gate_arcane_council.2.a: "Demand answers from [TopScope.sC('source_country').GetNameNoFlag]."
- gate_arcane_council.2.b: "Ignore the incident."
- gate_arcane_council.2.c: "Focus on helping our farmers."
- gate_arcane_council_election_score_no_researcher: "No [concept_gate_magic_researcher]"
+ io_gate_arcane_council: "Consejo arcano" #loc:e5bf76f1:5df9ccad
+ io_gate_arcane_council_reason: "En un mundo en el que la [concept_gate_magic|l] es corriente y poderosos [concept_gate_magic_users|l] pueden moverse libremente entre estados, las naciones se han visto obligadas a cooperar. El [concept_gate_arcane_council] se creó para coordinar las normas y limitaciones internacionales a la práctica arcana." #loc:964d4838:8609cfc6
+ io_gate_arcane_council_election: "Un [concept_gate_arcane_council_high_mage|l] es elegido para toda su carrera. Cuando el [concept_gate_arcane_council_high_mage|l] actual se retire o muera, se celebrarán nuevas elecciones. Pueden ser elegidos los [concept_gate_magic_researcher|l] de todos los [Concept('concept_country','$concept_countries|q$')] miembros.[AddLocalizationIf(GetPlayer.MakeScope.Var('gate_joined_mage_council').IsSet, 'io_gate_arcane_council_election_involved')]" #loc:26539560:cf7c00a4
+ io_gate_arcane_council_election_involved: "\n\nNuestro [concept_gate_magic_researcher|l] tiene una puntuación electoral de #tooltippable #tooltip:[GetRawTextTooltipTag('io_gate_arcane_council_election_score_tooltip')] [GetPlayer.MakeScope.ScriptValue('gate_arcane_council_election_score')|v]#!#! y probablemente [GetPlayer.GetCustom('gate_arcane_council_election_indicator')] las próximas elecciones." #loc:b562e6a4:8d1815a5
+ io_gate_arcane_council_election_indicator_loss: "#r perderá#!" #loc:ddbf4b82:abb572ab
+ io_gate_arcane_council_election_indicator_win: "#g ganará#!" #loc:e633c8c2:d33a4a2c
+ io_gate_arcane_council_election_score_tooltip: "La puntuación total de nuestro [concept_gate_magic_researcher|l] en las elecciones a [concept_gate_arcane_council_high_mage|l] es de [GetPlayer.MakeScope.ScriptValue('gate_arcane_council_election_score')|v] debido a:#indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('gate_arcane_council_election_score')]#!" #loc:e76ffedb:70c63876
+ io_gate_arcane_council_status_election: "La organización está eligiendo a su nuevo [concept_gate_arcane_council_high_mage|l]." #loc:d4965861:272b998e
+ io_gate_arcane_council_leader_title: "Alto mago" #loc:109f9739:ff08dfcd
+ io_gate_arcane_council_leader_tooltip: "#header [concept_gate_arcane_council_high_mage] [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetFullName]#!\n[JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetFullName], de [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.GetName], es el actual [concept_gate_arcane_council_high_mage|l] del [concept_gate_arcane_council].\n\nTiene una puntuación electoral de [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.MakeScope.ScriptValue('gate_arcane_council_election_score')|v] y probablemente [JournalEntry.MakeScope.Var('com_interorg_chair_var').GetCharacter.GetCountry.GetCustom('gate_arcane_council_election_indicator')] las próximas elecciones." #loc:0c482904:6fb8430e
+ sb_gate_arcane_council_research_cooperation: "Iniciar cooperación en investigación" #loc:f222be0a:7863e5af
+ sb_gate_arcane_council_research_cooperation_desc: "Usamos nuestra [concept_influence|l] para promover una iniciativa de investigación conjunta entre todos los miembros." #loc:c5a68f9e:a626fc6b
+ sb_gate_arcane_council_forbid_no_regulations: "Restringir la magia de campo de batalla" #loc:bed203f2:ed32dbed
+ sb_gate_arcane_council_forbid_no_regulations_desc: "Prohíbe a los miembros usar la [concept_mobilization_option|l] [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName]." #loc:80ea42ab:91927e93
+ sb_gate_arcane_council_forbid_basic_regulations: "Restringir aún más la magia de campo de batalla" #loc:5bd1dc9f:2c53eabc
+ sb_gate_arcane_council_forbid_basic_regulations_desc: "Prohíbe a los miembros usar las [concept_mobilization_option|l] [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] y [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName]." #loc:189726c3:4e0520e5
+ sb_gate_arcane_council_cancel_regulations: "Anular la normativa de campo de batalla" #loc:0584f851:c5bb5947
+ sb_gate_arcane_council_cancel_regulations_desc: "Permite a los miembros volver a usar las [concept_mobilization_option|l] [GetMobilizationOption('mobilization_option_gate_no_regulations').GetName] y [GetMobilizationOption('mobilization_option_gate_basic_regulations').GetName]." #loc:9999058c:4f51428d
+ modifier_gate_arcane_council_base: "Normativa arcana básica" #loc:50291da4:74ba2a40
+ modifier_gate_arcane_council_research_cooperation: "Cooperación en investigación" #loc:f4c69ede:a45964f7
+ modifier_gate_arcane_council_forbid_no_regulations: "Prohibir la $concept_mobilization_option$ $mobilization_option_gate_no_regulations$" #loc:56e6dd97:da38e08b
+ modifier_gate_arcane_council_forbid_basic_regulations: "Prohibir la $concept_mobilization_option$ $mobilization_option_gate_basic_regulations$" #loc:3ad05338:058c9cac
+ modifier_gate_arcane_council_action_cost: "Coste de las acciones del [concept_gate_arcane_council]" #loc:c8d1dbd3:e14375fc
+ modifier_gate_arcane_council_incident_cost: "Coste de incidentes con lanzadores de conjuros" #loc:4acf32f3:798f5a2d
+ decision_gate_found_arcane_council: "Fundar el $io_gate_arcane_council$" #loc:1a9e5d04:6bee1a52
+ decision_gate_found_arcane_council_desc: "Funda el [concept_gate_arcane_council]." #loc:e1560ee3:1102ff5c
+ decision_gate_join_arcane_council: "Unirse al $io_gate_arcane_council$" #loc:47114c0f:a09e3b59
+ decision_gate_join_arcane_council_desc: "Únete al [concept_gate_arcane_council]." #loc:074f5b9c:c5e978aa
+ decision_gate_leave_arcane_council: "Abandonar el $io_gate_arcane_council$" #loc:640b8cf5:7254b793
+ decision_gate_leave_arcane_council_desc: "Abandona el [concept_gate_arcane_council]." #loc:5ffcc67a:29bf2d31
+ gate_arcane_council_event_hint: "Regular la [concept_gate_magic|l] a escala internacional mediante un [concept_gate_arcane_council] podría evitar futuros incidentes como este." #loc:874421ef:9efc4c6e
+ gate_arcane_council.1.t: "Magia extranjera, consecuencias nacionales" #loc:93554dd1:9956ff2d
+ gate_arcane_council.1.d: "Un [Concept('concept_gate_magic_users','$concept_gate_magic_user|q$')] de visita procedente de [TopScope.sC('source_country').GetName] ha perdido el control en [TopScope.sS('target_state').GetName] y ha causado [concept_devastation|l].\n\n$gate_arcane_council_event_hint$" #loc:bc35424a:03fede0d
+ gate_arcane_council.1.f: "Un lanzador de conjuros de visita procedente de [TopScope.sC('source_country').GetNameNoFormatting] ha perdido el control en un enfrentamiento con vecinos de nuestro país ([GetPlayer.GetAdjectiveNoFormatting]). La explosión mágica resultante devastó las calles cercanas y ya ha provocado malestar entre ciudadanos, comerciantes y administradores por igual. Si se gestiona mal, este incidente podría dañar tanto el orden público en casa como las relaciones con [TopScope.sC('source_country').GetNameNoFormatting]." #loc:3daae743:aa3ead82
+ gate_arcane_council.1.a: "Exigir respuestas a [TopScope.sC('source_country').GetNameNoFlag]." #loc:a69ab02f:6f8eb1bd
+ gate_arcane_council.1.b: "Ignorar el incidente." #loc:63f655a9:a43c9ed8
+ gate_arcane_council.1.c: "Centrarse en la reconstrucción." #loc:bb4e398b:8b9b1569
+ gate_arcane_council.2.t: "La plaga del forastero" #loc:78e8e1b7:c5debb02
+ gate_arcane_council.2.d: "Un [Concept('concept_gate_magic_users','$concept_gate_magic_user|q$')] druida de [TopScope.sC('source_country').GetName] ha causado la [concept_harvest_condition|l] de [GetHarvestConditionType('drought').GetName] en [TopScope.sS('target_state').GetName].\n\n$gate_arcane_council_event_hint$" #loc:28a9500e:a9528890
+ gate_arcane_council.2.f: "Se cree que un druida de [TopScope.sC('source_country').GetNameNoFormatting] ha llevado la ruina a los campos de [TopScope.sS('target_state').GetNameNoFormatting]. Campos que hace solo unas semanas prometían abundancia están hoy yermos y grises, aunque los primeros informes apuntan a que pudo ser obra de un fanático solitario y no un acto oficial de Estado. Esa distinción puede importar en diplomacia, pero es escaso consuelo para los agricultores que ven morir su sustento en la tierra." #loc:a73af759:ed992f1f
+ gate_arcane_council.2.a: "Exigir respuestas a [TopScope.sC('source_country').GetNameNoFlag]." #loc:a69ab02f:6f8eb1bd
+ gate_arcane_council.2.b: "Ignorar el incidente." #loc:63f655a9:a43c9ed8
+ gate_arcane_council.2.c: "Centrarse en ayudar a nuestros agricultores." #loc:9bbf6d41:8f49ce33
+ gate_arcane_council_election_score_no_researcher: "Sin [concept_gate_magic_researcher|l]" #loc:9fd4bef4:57aa3ead
  gate_arcane_council_election_score_experience: "[concept_gate_character_experience]"
  gate_arcane_council_election_score_trait_bound_name: "[GetCharacterTrait('gate_arcanist_bound_name').GetName] [concept_character_trait]"
  gate_arcane_council_election_score_trait_magic_sight: "[GetCharacterTrait('gate_arcanist_magic_sight').GetName] [concept_character_trait]"

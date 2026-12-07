@@ -2,27 +2,27 @@
  je_gate_harmony_pledge: "$gate_harmony_pledge$"
  je_gate_harmony_pledge_reason: "$concept_gate_harmony_pledge_desc$"
  je_gate_harmony_pledge_lobby: "$concept_gate_harmony_pledge_desc$"
- je_gate_harmony_pledge_fail: "Any facet of the [concept_gate_harmony_pledge] reaches #v 0#! or #v 100#!."
- je_gate_harmony_pledge_status_hamony: "Our country is $je_gate_harmony_pledge_harmonious$."
- je_gate_harmony_pledge_status_tilting: "Our country is $je_gate_harmony_pledge_tilting$."
- je_gate_harmony_pledge_status_dishamony: "Our country is $je_gate_harmony_pledge_disharmonious$."
- je_gate_harmony_pledge_harmonious: "#g Harmonious#!"
- je_gate_harmony_pledge_tilting: "#o;bold Tilting#!"
- je_gate_harmony_pledge_disharmonious: "#r Disharmonious#!"
- je_gate_harmony_pledge_abandon_warning: "After abandoning the [concept_gate_harmony_pledge] we will receive the #tooltippable #tooltip:[GetRawTextTooltipTag('je_gate_harmony_pledge_abandon_warning_modifier_tooltip')] [GetStaticModifier('modifier_gate_harmony_pledge_abandoned').GetName]#!#! modifier for #v 10#! years"
+ je_gate_harmony_pledge_fail: "Cualquier faceta del [concept_gate_harmony_pledge] llega a #v 0#! o a #v 100#!." #loc:e225ae6e:1b588200
+ je_gate_harmony_pledge_status_hamony: "Nuestro país está $je_gate_harmony_pledge_harmonious$." #loc:fd32293a:6fa1921d
+ je_gate_harmony_pledge_status_tilting: "Nuestro país está $je_gate_harmony_pledge_tilting$." #loc:ed5bb127:4579f589
+ je_gate_harmony_pledge_status_dishamony: "Nuestro país está $je_gate_harmony_pledge_disharmonious$." #loc:d48f47bb:87baa2c1
+ je_gate_harmony_pledge_harmonious: "#g en armonía#!" #loc:f2ed5885:dccb19dd
+ je_gate_harmony_pledge_tilting: "#o;bold en desequilibrio#!" #loc:1b2a1b67:71349b62
+ je_gate_harmony_pledge_disharmonious: "#r en desarmonía#!" #loc:ec874b8a:cb70e8b4
+ je_gate_harmony_pledge_abandon_warning: "Tras abandonar el [concept_gate_harmony_pledge], recibiremos el modificador #tooltippable #tooltip:[GetRawTextTooltipTag('je_gate_harmony_pledge_abandon_warning_modifier_tooltip')] [GetStaticModifier('modifier_gate_harmony_pledge_abandoned').GetName]#!#! durante #v 10#! años" #loc:2a34846b:1eccd1e0
  je_gate_harmony_pledge_abandon_warning_modifier_tooltip: "#v [GetStaticModifier('modifier_gate_harmony_pledge_abandoned').GetName]\n[GetStaticModifier('modifier_gate_harmony_pledge_abandoned').GetDesc]"
- pb_gate_harmony_pledge_society: "Societal Harmony"
- pb_gate_harmony_pledge_society_desc_left: "#v Society ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!"
+ pb_gate_harmony_pledge_society: "Armonía social" #loc:8e76f604:2b552979
+ pb_gate_harmony_pledge_society_desc_left: "#v Sociedad ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!" #loc:a0342ea8:fb5ee41e
  pb_gate_harmony_pledge_society_desc_right: "[JournalEntry.GetCustom('gate_harmony_pledge_indicator_society')]"
- pb_gate_harmony_pledge_society_center_drift_modifier: "#tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_society_drift_center_desc')] #yellow $country_gate_harmony_pledge_society_drift_center$#!#! modifier"
- pb_gate_harmony_pledge_economy: "Economic Harmony"
- pb_gate_harmony_pledge_economy_desc_left: "#v Economy ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!"
+ pb_gate_harmony_pledge_society_center_drift_modifier: "Modificador #tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_society_drift_center_desc')] #yellow $country_gate_harmony_pledge_society_drift_center$#!#!" #loc:d6c5c84d:d87adcb4
+ pb_gate_harmony_pledge_economy: "Armonía económica" #loc:da5102e5:904ddaf8
+ pb_gate_harmony_pledge_economy_desc_left: "#v Economía ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!" #loc:d405635d:e1c09503
  pb_gate_harmony_pledge_economy_desc_right: "[JournalEntry.GetCustom('gate_harmony_pledge_indicator_economy')]"
- pb_gate_harmony_pledge_economy_center_drift_modifier: "#tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_economy_drift_center_desc')] #yellow $country_gate_harmony_pledge_economy_drift_center$#!#! modifier"
- pb_gate_harmony_pledge_legislative: "Legislative Harmony"
- pb_gate_harmony_pledge_legislative_desc_left: "#v Legislative ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!"
+ pb_gate_harmony_pledge_economy_center_drift_modifier: "Modificador #tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_economy_drift_center_desc')] #yellow $country_gate_harmony_pledge_economy_drift_center$#!#!" #loc:4267149b:3aa43fb7
+ pb_gate_harmony_pledge_legislative: "Armonía legislativa" #loc:d6e7a0e9:3085ee2d
+ pb_gate_harmony_pledge_legislative_desc_left: "#v Legislativo ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/100)#!" #loc:6ea7ba31:66dee9a5
  pb_gate_harmony_pledge_legislative_desc_right: "[JournalEntry.GetCustom('gate_harmony_pledge_indicator_legislative')]"
- pb_gate_harmony_pledge_legislative_center_drift_modifier: "#tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_legislative_drift_center_desc')] #yellow $country_gate_harmony_pledge_legislative_drift_center$#!#! modifier"
+ pb_gate_harmony_pledge_legislative_center_drift_modifier: "Modificador #tooltip:[GetRawTextTooltipTag('country_gate_harmony_pledge_legislative_drift_center_desc')] #yellow $country_gate_harmony_pledge_legislative_drift_center$#!#!" #loc:71f1cc66:854e66b4
  pb_gate_harmony_pledge_order: "[AddLocalizationIf(EqualTo_string(ScriptedProgressBar.GetName,Localize('pb_gate_harmony_pledge_society')),'pb_gate_harmony_pledge_order_society')][AddLocalizationIf(EqualTo_string(ScriptedProgressBar.GetName,Localize('pb_gate_harmony_pledge_economy')),'pb_gate_harmony_pledge_order_economy')][AddLocalizationIf(EqualTo_string(ScriptedProgressBar.GetName,Localize('pb_gate_harmony_pledge_legislative')),'pb_gate_harmony_pledge_order_legislative')]"
  pb_gate_harmony_pledge_order_society: "[concept_gate_harmony_pledge_stratified]"
  pb_gate_harmony_pledge_order_economy: "[concept_gate_harmony_pledge_cartelised]"
@@ -35,83 +35,83 @@
  GATE_HP_TOP_VALUE_FORMAT: "#indent_newline:6 $VALUE|=2+$ $KEY$#!"
  GATE_HP_SCRIPT_VALUE_FORMAT: "#indent_newline:6 $VALUE|=2+$ $KEY$#!"
  GATE_HP_SCRIPT_VALUE_FORMAT_MULT: "#indent_newline:6 $VALUE|%v0$ $KEY$#!"
- GATE_HP_BASE_LAW: "from [concept_law] Baseline"
- GATE_HP_INSTITUTION_LEVEL: "from [concept_institution] Level"
+ GATE_HP_BASE_LAW: "de la base de la [concept_law|l]" #loc:ee167ce2:03bd6c35
+ GATE_HP_INSTITUTION_LEVEL: "del nivel de la [concept_institution|l]" #loc:79425669:2a190ead
 ## Society
- GATE_HP_SOC_TREND_FROM_LAWS: "#b #blue Established Laws:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_laws')]"
- GATE_HP_SOC_DIST_OF_POWER: "from [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]"
- GATE_HP_SOC_CHURCH_AND_STATE: "from [GetLawGroup('lawgroup_church_and_state').GetCurrentlyActive.GetName]"
- GATE_HP_SOC_BUREAUCRACY: "from [GetLawGroup('lawgroup_bureaucracy').GetCurrentlyActive.GetName]"
- GATE_HP_SOC_INTERNAL_SECURITY: "from [GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][ROOT.GetScriptValueDesc('gate_hp_society_internal_security')]"
- GATE_HP_SOC_FREE_SPEECH: "from [GetLawGroup('lawgroup_free_speech').GetCurrentlyActive.GetName]"
- GATE_HP_SOC_EDUCATION: "from [GetLawGroup('lawgroup_education_system').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_education_system').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_education')]"
- GATE_HP_SOC_HEALTHCARE: "from [GetLawGroup('lawgroup_health_system').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_health_system').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_healthcare')]"
- GATE_HP_SOC_WELFARE: "from [GetLawGroup('lawgroup_welfare').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_welfare').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_welfare')]"
- GATE_HP_SOC_SLAVERY: "from [GetLawGroup('lawgroup_slavery').GetCurrentlyActive.GetName]"
- GATE_HP_SOC_MAGIC_USERS: "from [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_gate_magic_users')]"
- GATE_HP_SOC_TREND_FROM_DEMOGRAPHICS: "#b #blue Demographics:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_demographics')]"
- GATE_HP_SOC_TREND_FROM_OTHER_SPHERES: "#b #blue Other National Spheres:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_other_spheres')]"
- GATE_HP_SOC_TREND_FROM_ECONOMY: "from Economic Influences"
- GATE_HP_SOC_TREND_FROM_STATE: "from Legislative Influences \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_legislative')]"
- GATE_HP_SOC_TREND_MOD_FROM_STATE: "Legislative Constraint of Economic Influences"
- GATE_HP_SOC_TREND_FROM_STATE_BASE: "Weaknesses in Legislative Capacity"
- GATE_HP_SOC_TREND_FROM_MODIFIERS: "#b #blue Temporary Modifiers:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_society_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_modifiers')]"
+ GATE_HP_SOC_TREND_FROM_LAWS: "#b #blue Leyes establecidas:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_laws')]" #loc:eecfbfce:e86937db
+ GATE_HP_SOC_DIST_OF_POWER: "de [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]" #loc:51bbd936:bbc624d8
+ GATE_HP_SOC_CHURCH_AND_STATE: "de [GetLawGroup('lawgroup_church_and_state').GetCurrentlyActive.GetName]" #loc:ee593c37:baadbd5d
+ GATE_HP_SOC_BUREAUCRACY: "de [GetLawGroup('lawgroup_bureaucracy').GetCurrentlyActive.GetName]" #loc:8816cc51:2fb62f44
+ GATE_HP_SOC_INTERNAL_SECURITY: "de [GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][ROOT.GetScriptValueDesc('gate_hp_society_internal_security')]" #loc:9a70ac64:c05a9776
+ GATE_HP_SOC_FREE_SPEECH: "de [GetLawGroup('lawgroup_free_speech').GetCurrentlyActive.GetName]" #loc:474cd9f3:e0ec3ae6
+ GATE_HP_SOC_EDUCATION: "de [GetLawGroup('lawgroup_education_system').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_education_system').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_education')]" #loc:57b2c9f6:4a653836
+ GATE_HP_SOC_HEALTHCARE: "de [GetLawGroup('lawgroup_health_system').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_health_system').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_healthcare')]" #loc:90b39dd0:81d8d70b
+ GATE_HP_SOC_WELFARE: "de [GetLawGroup('lawgroup_welfare').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_welfare').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_welfare')]" #loc:1d15e6d1:0e930c14
+ GATE_HP_SOC_SLAVERY: "de [GetLawGroup('lawgroup_slavery').GetCurrentlyActive.GetName]" #loc:a93817b1:7b42bae1
+ GATE_HP_SOC_MAGIC_USERS: "de [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_society_gate_magic_users')]" #loc:230ebd64:a87bc458
+ GATE_HP_SOC_TREND_FROM_DEMOGRAPHICS: "#b #blue Demografía:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_demographics')]" #loc:e56454a9:850243b3
+ GATE_HP_SOC_TREND_FROM_OTHER_SPHERES: "#b #blue Otras esferas nacionales:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_other_spheres')]" #loc:b1614867:c1c7008d
+ GATE_HP_SOC_TREND_FROM_ECONOMY: "de influencias económicas" #loc:26f1e7d6:a02ca2f0
+ GATE_HP_SOC_TREND_FROM_STATE: "de influencias legislativas \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_legislative')]" #loc:6b5da85d:64bee369
+ GATE_HP_SOC_TREND_MOD_FROM_STATE: "Contención legislativa de las influencias económicas" #loc:8173e30e:effa5afc
+ GATE_HP_SOC_TREND_FROM_STATE_BASE: "Debilidades de la capacidad legislativa" #loc:787dc80f:0a766be1
+ GATE_HP_SOC_TREND_FROM_MODIFIERS: "#b #blue Modificadores temporales:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_society_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_from_modifiers')]" #loc:93e60b4a:dcc4d80c
  # GATE_HP_SOC_TREND_FROM_MODIFIERS_NEGATIVE: "#indent_newline:3 Order Modifiers:\n[ROOT.GetCountry.GetModifier.GetDescFor('country_gate_harmony_pledge_society_drift_negative')]#!"
  # GATE_HP_SOC_TREND_FROM_MODIFIERS_POSITIVE: "#indent_newline:3 Chaos Modifiers:\n[ROOT.GetCountry.GetModifier.GetDescFor('country_gate_harmony_pledge_society_drift_positive')]#!"
- GATE_HP_SOC_STATUS_QUO_HARMONY: "#b #blue Cultural Resistance to Disharmony:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_society_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_scaling')]"
+ GATE_HP_SOC_STATUS_QUO_HARMONY: "#b #blue Resistencia cultural a la desarmonía:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_society_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_society_trend_scaling')]" #loc:3e380a1d:fd95ba37
 ## Economy
- GATE_HP_ECO_TREND_FROM_LAWS: "#b #blue Established Laws:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_laws')]"
- GATE_HP_ECO_DIST_OF_POWER: "from [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_ECONOMIC_SYSTEM: "from [GetLawGroup('lawgroup_economic_system').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_TRADE_POLICY: "from [GetLawGroup('lawgroup_trade_policy').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_LAND_REFORM: "from [GetLawGroup('lawgroup_land_reform').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_POLICING: "from [GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_policing')]"
- GATE_HP_ECO_LABOR_RIGHTS: "from [GetLawGroup('lawgroup_labor_rights').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_labor_rights').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_labor_rights')]"
- GATE_HP_ECO_LABOR_ASSOCIATIONS: "from [GetLawGroup('lawgroup_labour_associations').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_MAGIC_USERS: "from [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_gate_magic_users')]"
- GATE_HP_ECO_TREND_FROM_CITIZENSHIP: "#b #blue Citizenship:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_citizenship')]"
- GATE_HP_ECO_TREND_FROM_TAXATION: "#b #blue Taxation:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_taxation')]"
- GATE_HP_ECO_TAXATION: "from [GetLawGroup('lawgroup_taxation').GetCurrentlyActive.GetName]"
- GATE_HP_ECO_TAXATION_LEVEL: "from [Concept('concept_taxes','$concept_tax_level|q$')]"
- GATE_HP_ECO_TREND_FROM_OTHER_SPHERES: "#b #blue Other National Spheres:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_other_spheres')]"
- GATE_HP_ECO_TREND_FROM_LEGISLATIVE: "from Legislative Influences"
- GATE_HP_ECO_TREND_FROM_MODIFIERS: "#b #blue Temporary Modifiers:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_economy_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_modifiers')]"
+ GATE_HP_ECO_TREND_FROM_LAWS: "#b #blue Leyes establecidas:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_laws')]" #loc:0798ad80:013e2595
+ GATE_HP_ECO_DIST_OF_POWER: "de [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]" #loc:51bbd936:bbc624d8
+ GATE_HP_ECO_ECONOMIC_SYSTEM: "de [GetLawGroup('lawgroup_economic_system').GetCurrentlyActive.GetName]" #loc:e0b04146:ca6602b0
+ GATE_HP_ECO_TRADE_POLICY: "de [GetLawGroup('lawgroup_trade_policy').GetCurrentlyActive.GetName]" #loc:82557b41:ef2f3f49
+ GATE_HP_ECO_LAND_REFORM: "de [GetLawGroup('lawgroup_land_reform').GetCurrentlyActive.GetName]" #loc:d00ac01f:77aa230a
+ GATE_HP_ECO_POLICING: "de [GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_policing')]" #loc:43a1a2f1:748fcb3a
+ GATE_HP_ECO_LABOR_RIGHTS: "de [GetLawGroup('lawgroup_labor_rights').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_labor_rights').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_labor_rights')]" #loc:5baa231e:4ac169c5
+ GATE_HP_ECO_LABOR_ASSOCIATIONS: "de [GetLawGroup('lawgroup_labour_associations').GetCurrentlyActive.GetName]" #loc:52817fa7:8f89ae0a
+ GATE_HP_ECO_MAGIC_USERS: "de [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName][AddTextIf(Not(StringIsEmpty(GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetInstitution.GetDesc)),'\n')][SCOPE.GetScriptValueDesc('gate_hp_economy_gate_magic_users')]" #loc:b28386e1:39f6ffdd
+ GATE_HP_ECO_TREND_FROM_CITIZENSHIP: "#b #blue Ciudadanía:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_citizenship')]" #loc:ac5b89b2:11f72139
+ GATE_HP_ECO_TREND_FROM_TAXATION: "#b #blue Tributación:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_taxation')]" #loc:a2c217b4:c48a5176
+ GATE_HP_ECO_TAXATION: "de [GetLawGroup('lawgroup_taxation').GetCurrentlyActive.GetName]" #loc:6530b7d0:0e899c89
+ GATE_HP_ECO_TAXATION_LEVEL: "del [Concept('concept_taxes','$concept_tax_level|q$')]" #loc:684adf79:3d8738bf
+ GATE_HP_ECO_TREND_FROM_OTHER_SPHERES: "#b #blue Otras esferas nacionales:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_other_spheres')]" #loc:4e963bd7:3e30733d
+ GATE_HP_ECO_TREND_FROM_LEGISLATIVE: "de influencias legislativas" #loc:c96c2d81:ce56df5b
+ GATE_HP_ECO_TREND_FROM_MODIFIERS: "#b #blue Modificadores temporales:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_economy_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_from_modifiers')]" #loc:a8bcb213:e79e6155
  # GATE_HP_ECO_TREND_FROM_MODIFIERS_NEGATIVE: "#indent_newline:3 Order Modifiers:\n[ROOT.GetCountry.GetModifier.GetDescFor('country_gate_harmony_pledge_economy_drift_negative')]#!"
  # GATE_HP_ECO_TREND_FROM_MODIFIERS_POSITIVE: "#indent_newline:3 Chaos Modifiers:\n[ROOT.GetCountry.GetModifier.GetDescFor('country_gate_harmony_pledge_economy_drift_positive')]#!"
- GATE_HP_ECO_STATUS_QUO_HARMONY: "#b #blue Cultural Resistance to Disharmony:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_economy_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_scaling')]"
+ GATE_HP_ECO_STATUS_QUO_HARMONY: "#b #blue Resistencia cultural a la desarmonía:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_economy_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_economy_trend_scaling')]" #loc:3ec86992:fd65d9b8
 ## Legislative
- GATE_HP_LEG_TREND_FROM_LAWS: "#b #blue Established Laws:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_from_laws')]"
- GATE_HP_LEG_DIST_OF_POWER: "from [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_BUREAUCRACY: "from [GetLawGroup('lawgroup_bureaucracy').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_INTERNAL_SECURITY: "from [GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_ECONOMIC_SYSTEM: "from [GetLawGroup('lawgroup_economic_system').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_POLICING: "from [GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_LABOR_ASSOCIATIONS: "from [GetLawGroup('lawgroup_labour_associations').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_MAGIC_USERS: "from [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName]"
- GATE_HP_LEG_TREND_FROM_AUTHORITY: "from unused [concept_authority]"
- GATE_HP_LEG_TREND_FROM_INFLUENCE: "from unused [concept_influence]"
- GATE_HP_LEG_TREND_FROM_BUREACRACY: "from [concept_bureaucracy]"
- GATE_HP_LEG_STATUS_QUO_HARMONY: "#b #blue Cultural Resistance to Disharmony:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_legislative_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_scaling')]"
- GATE_HP_LEG_TREND_FROM_MODIFIERS: "#b #blue Temporary Modifiers:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_legislative_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_from_modifiers')]"
+ GATE_HP_LEG_TREND_FROM_LAWS: "#b #blue Leyes establecidas:#!#! \n[SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_from_laws')]" #loc:a777959c:3ea8c653
+ GATE_HP_LEG_DIST_OF_POWER: "de [GetLawGroup('lawgroup_distribution_of_power').GetCurrentlyActive.GetName]" #loc:51bbd936:bbc624d8
+ GATE_HP_LEG_BUREAUCRACY: "de [GetLawGroup('lawgroup_bureaucracy').GetCurrentlyActive.GetName]" #loc:8816cc51:2fb62f44
+ GATE_HP_LEG_INTERNAL_SECURITY: "de [GetLawGroup('lawgroup_internal_security').GetCurrentlyActive.GetName]" #loc:b2b08fd8:1f83f31f
+ GATE_HP_LEG_ECONOMIC_SYSTEM: "de [GetLawGroup('lawgroup_economic_system').GetCurrentlyActive.GetName]" #loc:e0b04146:ca6602b0
+ GATE_HP_LEG_POLICING: "de [GetLawGroup('lawgroup_policing').GetCurrentlyActive.GetName]" #loc:178b0739:7c322c60
+ GATE_HP_LEG_LABOR_ASSOCIATIONS: "de [GetLawGroup('lawgroup_labour_associations').GetCurrentlyActive.GetName]" #loc:52817fa7:8f89ae0a
+ GATE_HP_LEG_MAGIC_USERS: "de [GetLawGroup('lawgroup_gate_magic_users').GetCurrentlyActive.GetName]" #loc:0ed6cee0:5a224f8a
+ GATE_HP_LEG_TREND_FROM_AUTHORITY: "de [concept_authority|l] sin usar" #loc:72fb7f6c:ddc636a7
+ GATE_HP_LEG_TREND_FROM_INFLUENCE: "de [concept_influence|l] sin usar" #loc:972c4b0f:cebee329
+ GATE_HP_LEG_TREND_FROM_BUREACRACY: "de [concept_bureaucracy|l]" #loc:1ade01a1:036c80c4
+ GATE_HP_LEG_STATUS_QUO_HARMONY: "#b #blue Resistencia cultural a la desarmonía:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_legislative_trend_scaling'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_scaling')]" #loc:26526882:65a6c987
+ GATE_HP_LEG_TREND_FROM_MODIFIERS: "#b #blue Modificadores temporales:#!#! [AddTextIf(NotEqualTo_CFixedPoint(SCOPE.ScriptValue('gate_harmony_pledge_legislative_trend_from_modifiers'),'(CFixedPoint)0'),'\n')][SCOPE.GetScriptValueDesc('gate_harmony_pledge_legislative_trend_from_modifiers')]" #loc:c9cda65e:2cd31f49
 ## Shared
- GATE_HP_NATURAL_CHANGE_RESISTANCE: "from Non-[GetCulture('gnomish').GetName] Resistance to Change"
- GATE_HP_GNOMISH_POP_PERCENT: "from [ROOT.GetCountry.MakeScope.Var('gate_hp_gnomish_percent').GetValue|%1] [GetCulture('gnomish').GetName] Population"
- GATE_HP_NON_GNOME_POP_PERCENT: "from [ROOT.GetCountry.MakeScope.Var('gate_hp_non_gnomish_percent').GetValue|%1] Non-[GetCulture('gnomish').GetName] Population"
- GATE_HP_CITIZEN_POP_PERCENT: "from [ROOT.GetCountry.MakeScope.Var('gate_hp_citizenship_percent').GetValue|%1] [concept_gate_harmony_pledge_citizens]"
- GATE_HP_NON_CITIZEN_POP_PERCENT: "from [ROOT.GetCountry.MakeScope.Var('gate_hp_non_citizen_percent').GetValue|%1] Non-[concept_gate_harmony_pledge_citizens]"
- GATE_HP_PLEDGE_PERCENT: "modification from [ROOT.GetCountry.MakeScope.Var('gate_hp_pledge_percent').GetValue|%1] [GetReligion('gate_harmony_pledge').GetName] Adherents"
- GATE_HP_PLEDGE_PERCENT_SCALING: "enhancement from [ROOT.GetCountry.MakeScope.Var('gate_hp_pledge_percent').GetValue|%1] [GetReligion('gate_harmony_pledge').GetName] Adherents"
+ GATE_HP_NATURAL_CHANGE_RESISTANCE: "de la resistencia al cambio de la población no [GetCulture('gnomish').GetName]" #loc:252c9c36:9b7d6986
+ GATE_HP_GNOMISH_POP_PERCENT: "de un [ROOT.GetCountry.MakeScope.Var('gate_hp_gnomish_percent').GetValue|%1] de población [GetCulture('gnomish').GetName]" #loc:50f4064a:fe4e89ef
+ GATE_HP_NON_GNOME_POP_PERCENT: "de un [ROOT.GetCountry.MakeScope.Var('gate_hp_non_gnomish_percent').GetValue|%1] de población no [GetCulture('gnomish').GetName]" #loc:85339624:fc92d4cf
+ GATE_HP_CITIZEN_POP_PERCENT: "de un [ROOT.GetCountry.MakeScope.Var('gate_hp_citizenship_percent').GetValue|%1] de [concept_gate_harmony_pledge_citizens|l]" #loc:cc3a32e8:cfbf9926
+ GATE_HP_NON_CITIZEN_POP_PERCENT: "de un [ROOT.GetCountry.MakeScope.Var('gate_hp_non_citizen_percent').GetValue|%1] de no [concept_gate_harmony_pledge_citizens|l]" #loc:2a50ea10:a9a81c95
+ GATE_HP_PLEDGE_PERCENT: "modificación por un [ROOT.GetCountry.MakeScope.Var('gate_hp_pledge_percent').GetValue|%1] de fieles del [GetReligion('gate_harmony_pledge').GetName]" #loc:d96a4fd2:3f512a58
+ GATE_HP_PLEDGE_PERCENT_SCALING: "refuerzo por un [ROOT.GetCountry.MakeScope.Var('gate_hp_pledge_percent').GetValue|%1] de fieles del [GetReligion('gate_harmony_pledge').GetName]" #loc:b384b86f:20ad6045
 # Modifiers
- modifier_gate_harmony_pledge_abandoned: "Abandoned Pledge"
- modifier_gate_harmony_pledge_society_harmonious: "Our [concept_gate_harmony_pledge_society] is $je_gate_harmony_pledge_harmonious$"
- modifier_gate_harmony_pledge_society_tilting: "Our [concept_gate_harmony_pledge_society] is $je_gate_harmony_pledge_tilting$"
- modifier_gate_harmony_pledge_society_disharmonious: "Our [concept_gate_harmony_pledge_society] is $je_gate_harmony_pledge_disharmonious$"
- modifier_gate_harmony_pledge_economy_harmonious: "Our [concept_gate_harmony_pledge_economy] is $je_gate_harmony_pledge_harmonious$"
- modifier_gate_harmony_pledge_economy_tilting: "Our [concept_gate_harmony_pledge_economy] is $je_gate_harmony_pledge_tilting$"
- modifier_gate_harmony_pledge_economy_disharmonious: "Our [concept_gate_harmony_pledge_economy] is $je_gate_harmony_pledge_disharmonious$"
- modifier_gate_harmony_pledge_legislative_harmonious: "Our [concept_gate_harmony_pledge_legislative] is $je_gate_harmony_pledge_harmonious$"
- modifier_gate_harmony_pledge_legislative_tilting: "Our [concept_gate_harmony_pledge_legislative] is $je_gate_harmony_pledge_tilting$"
- modifier_gate_harmony_pledge_legislative_disharmonious: "Our [concept_gate_harmony_pledge_legislative] is $je_gate_harmony_pledge_disharmonious$"
+ modifier_gate_harmony_pledge_abandoned: "Juramento abandonado" #loc:cd62ac40:fe6f5f60
+ modifier_gate_harmony_pledge_society_harmonious: "Nuestra [concept_gate_harmony_pledge_society|l] está $je_gate_harmony_pledge_harmonious$" #loc:f7c352d2:d1992606
+ modifier_gate_harmony_pledge_society_tilting: "Nuestra [concept_gate_harmony_pledge_society|l] está $je_gate_harmony_pledge_tilting$" #loc:ed1eff39:c2306032
+ modifier_gate_harmony_pledge_society_disharmonious: "Nuestra [concept_gate_harmony_pledge_society|l] está $je_gate_harmony_pledge_disharmonious$" #loc:d4a07f3e:9ecde6ec
+ modifier_gate_harmony_pledge_economy_harmonious: "Nuestra [concept_gate_harmony_pledge_economy|l] está $je_gate_harmony_pledge_harmonious$" #loc:5f32a46f:481b8cde
+ modifier_gate_harmony_pledge_economy_tilting: "Nuestra [concept_gate_harmony_pledge_economy|l] está $je_gate_harmony_pledge_tilting$" #loc:c2b8064c:c7854f1f
+ modifier_gate_harmony_pledge_economy_disharmonious: "Nuestra [concept_gate_harmony_pledge_economy|l] está $je_gate_harmony_pledge_disharmonious$" #loc:917a9664:4a093492
+ modifier_gate_harmony_pledge_legislative_harmonious: "Nuestra [concept_gate_harmony_pledge_legislative|l] está $je_gate_harmony_pledge_harmonious$" #loc:a6ec7ee6:602b8a89
+ modifier_gate_harmony_pledge_legislative_tilting: "Nuestra [concept_gate_harmony_pledge_legislative|l] está $je_gate_harmony_pledge_tilting$" #loc:63c347e4:6465a9c5
+ modifier_gate_harmony_pledge_legislative_disharmonious: "Nuestra [concept_gate_harmony_pledge_legislative|l] está $je_gate_harmony_pledge_disharmonious$" #loc:652264d4:53799ba5
  modifier_gate_harmony_pledge_enthusiasm_without_boundaries: "$gate_harmony_pledge.1.t$"
  modifier_gate_harmony_pledge_rewritten_ledger: "$gate_harmony_pledge.2.t$"
  modifier_gate_harmony_pledge_refinement_without_end: "$gate_harmony_pledge.3.t$"
@@ -126,90 +126,90 @@
  modifier_gate_harmony_pledge_land_rush: "$gate_harmony_pledge.14.t$"
  modifier_gate_harmony_pledge_animistic_engineering: "$gate_harmony_pledge.15.t$"
 # Events
- gate_harmony_pledge.1.t: "Enthusiasm Without Boundaries"
- gate_harmony_pledge.1.d: "A [GetCulture('gnomish').GetName] person in [TopScope.sS('event_state').GetName] caused public outrage. This public outrage will decrease [concept_assimilation] if not handled correctly."
- gate_harmony_pledge.1.f: "In a crowded square, a gnome, utterly captivated, subjects an unfortunate guest to a torrent of questions. Personal, technical, philosophical, and increasingly invasive, the inquiry unfolds with cheerful intensity and no regard for propriety. What is, to one, genuine fascination becomes, to others, a public breach of comfort."
- gate_harmony_pledge.1.a: "They were just curious."
- gate_harmony_pledge.1.b: "Condemn this behavior."
- gate_harmony_pledge.2.t: "The Ledger Rewritten"
- gate_harmony_pledge.2.d: "A new management style improves [concept_bureaucracy] output, but also stifles [concept_innovation]."
- gate_harmony_pledge.2.f: "Our civil service has successfully implemented new, highly sophisticated systems of oversight and allocation. Administrative efficiency has peaked, and bureaucratic waste is virtually nonexistent. However, academic and cultural advisors report that this relentless structural optimization is stifling initiative, causing independent research and creative pursuits to stall across the country."
- gate_harmony_pledge.2.a: "Forbid this new management style."
- gate_harmony_pledge.2.b: "Damper the worst effects."
- gate_harmony_pledge.2.c: "Embrace the potential."
- gate_harmony_pledge.3.t: "Refinement Without End"
- gate_harmony_pledge.3.d: "This refinement reduces [GetBuildingType('building_trade_center').GetName] [concept_throughput] while also raising [GetBuildingGroup('bg_light_industry').GetName] [concept_throughput]."
- gate_harmony_pledge.3.f: "Dispatches from our manufacturing sectors indicate an unprecedented surge in artisan activity. Workshops are operating at maximum capacity, driving domestic production output to new heights. However, trade ministers warn that commercial distribution is being neglected in this fervor; finished goods are stockpiling in warehouses rather than reaching local or foreign markets."
- gate_harmony_pledge.3.a: "Order a minimum allocation of sales staff."
- gate_harmony_pledge.3.b: "Damper the worst effects."
- gate_harmony_pledge.3.c: "Embrace the potential."
- gate_harmony_pledge.4.t: "Construction Drive"
- gate_harmony_pledge.4.d: "A surge in architectural fascination leads to [concept_construction] output increases, while [GetBuildingGroup('bg_agriculture').GetName] output declines around the country."
- gate_harmony_pledge.4.f: "Reports from across the country indicate a coordinated surge in architectural and civic works. Planners and builders are pursuing sweeping redesigns with unusual intensity, and construction output has risen sharply as a result. However, accompanying assessments note a decline in agricultural attention, with fewer laborers assigned to the fields and early signs of strain on food reserves."
- gate_harmony_pledge.4.a: "Get them into the fields."
- gate_harmony_pledge.4.b: "Damper the worst effects."
- gate_harmony_pledge.4.c: "Embrace the potential."
- gate_harmony_pledge.5.t: "An Excess of Theory"
- gate_harmony_pledge.5.d: "The focus on theoretical knowledge boosts [concept_innovation] but stifles [concept_construction]."
- gate_harmony_pledge.5.f: "Reports from our academic institutions indicate a massive surge in theoretical research and discovery. Scholars are producing new theories at an unprecedented rate, rapidly accelerating our national knowledge base. However, provincial governors warn that practical implementation is being neglected; key infrastructure and public works projects are experiencing severe delays as intellectual focus shifts entirely toward abstraction."
- gate_harmony_pledge.5.a: "Reorient research funding to practical applications."
- gate_harmony_pledge.5.b: "Damper the worst effects."
- gate_harmony_pledge.5.c: "Embrace the potential."
- gate_harmony_pledge.6.t: "Abstract Wealth"
- gate_harmony_pledge.6.d: "New financial instruments increase [concept_investment_pool] contribution, but decreases maximum [concept_cash_reserves] of our industry."
- gate_harmony_pledge.6.f: "Reports from the financial districts show a sudden, intense obsession with complex economic instruments. Bankers and guild leaders are trading speculative contracts and investments at a dizzying pace, drastically increasing state revenue and capital flow. However, physical industries warn of a severe capital drain; funds are being diverted entirely into paper wealth, causing tangible manufacturing and heavy industry to stall."
- gate_harmony_pledge.6.a: "Increase the mandated minimum reserve contributions."
- gate_harmony_pledge.6.b: "Damper the worst effects."
- gate_harmony_pledge.6.c: "Embrace the potential."
- gate_harmony_pledge.7.t: "Subterranean Fixation"
- gate_harmony_pledge.7.d: "A fixation with the [GetBuildingGroup('bg_extraction').GetName] industry increases [concept_throughput], but also leads to a decline in [concept_throughput] of the [GetBuildingGroup('bg_plantations').GetName] industry."
- gate_harmony_pledge.7.f: "Dispatches from the frontier indicate a massive, coordinated acceleration in resource extraction. Miners and engineers have implemented aggressive new excavation techniques, flooding our stockpiles with raw ores and minerals. However, provincial magistrates warn that this unchecked digging is disrupting local ecosystems; arable land is being torn up and water sources diverted, leading to a sharp decline in agricultural yields from our plantations."
- gate_harmony_pledge.7.a: "Force our extraction industries to preserve surrounding arable land."
- gate_harmony_pledge.7.b: "Damper the worst effects."
- gate_harmony_pledge.7.c: "Embrace the potential."
- gate_harmony_pledge.8.t: "Cash Crop Fever"
- gate_harmony_pledge.8.d: "A fixation with the [GetBuildingGroup('bg_plantations').GetName] industry increases [concept_throughput], but also leads to a decline in [concept_throughput] of the [GetBuildingGroup('bg_agriculture').GetName] industry."
- gate_harmony_pledge.8.f: "Reports from the agricultural provinces indicate a sweeping obsession with lucrative export crops. Drawn by the sudden, fervent belief that plantation farming guarantees immense wealth, landowners and rural communities are eagerly tearing up staple food crops to plant spices, coffee, and rubber. While trade ministers report that our export revenues are soaring, local magistrates warn that village markets are beginning to empty, raising severe concerns about impending food shortages."
- gate_harmony_pledge.8.a: "Set a minimum level of food production per farm."
- gate_harmony_pledge.8.b: "Damper the worst effects."
- gate_harmony_pledge.8.c: "Embrace the potential."
- gate_harmony_pledge.9.t: "Agrarian Security"
- gate_harmony_pledge.9.d: "A fixation with the [GetBuildingGroup('bg_agriculture').GetName] industry increases [concept_throughput], but also leads to a decline in [concept_throughput] of the [GetBuildingGroup('bg_plantations').GetName] industry."
- gate_harmony_pledge.9.f: "A reactionary movement has taken hold across the rural territories, driven by an intense, collective fixation on food security and self-reliance. Farmers and local leaders are systematically reducing output of commercial plantations to maximize the yields of root vegetables and grain. While our national granaries are overflowing and domestic sustenance is improving, plantation output has cratered."
- gate_harmony_pledge.9.a: "Increase plantation output by disincentivising food production."
- gate_harmony_pledge.9.b: "Damper the worst effects."
- gate_harmony_pledge.9.c: "Embrace the potential."
- gate_harmony_pledge.10.t: "Woven Monument"
- gate_harmony_pledge.10.d: "A cultural monument will increase our [concept_gate_harmony_pledge_society]."
- gate_harmony_pledge.10.f: "A beautiful, spontaneous collaboration has emerged among our artisans. Human carvers and gnomish engineers have obsessively devoted themselves to constructing a grand new public pavilion. The structure perfectly marries the deeply spiritual, flowing woodwork of native human traditions with the intricate, mathematical clockwork of gnomish design. This architectural marvel stands as a physical manifestation of the Harmony Pledge, inspiring a wave of civic pride and cultural prestige across the nation."
- gate_harmony_pledge.10.a: "Wonderful."
- gate_harmony_pledge.11.t: "Unwanted Inquiry"
- gate_harmony_pledge.11.d: "This cultural incident will reduce [concept_conversion] to the [GetReligion('gate_harmony_pledge').GetNameNoIcon] if not handled with care."
- gate_harmony_pledge.11.f: "We have received furious complaints from human spiritual leaders regarding a recent ancestral rite. A group of gnomish scholars, driven by their intense and unregulated curiosity, attended the solemn ceremony but treated it as an interactive puzzle. They interrupted prayers with rapid-fire questions, attempted to take measurements of sacred relics, and loudly debated the properties of the ceremonial fires. Though meant without malice, this aggressive secular fascination has deeply offended traditionalists and strained societal harmony."
- gate_harmony_pledge.11.a: "This is bad."
- gate_harmony_pledge.11.b: "Condemn this behavior."
- gate_harmony_pledge.12.t: "Abandoning the Pledge"
- gate_harmony_pledge.12.d: "Enacting [TopScope.sL('atheism_law').GetName] will lead to us abandoning the [concept_gate_harmony_pledge]. This will have catastrophic ramifications."
- gate_harmony_pledge.12.f: "Reports from the assembly reveal a growing coalition of radical magistrates demanding a complete abandonment of the Harmony Pledge. Arguing that our meticulous societal tuning is a cage that stifles true potential, they demand we allow our natural extremes to flourish unchecked. Advisors warn that even entertaining this motion will have catastrophic short-term ramifications."
- gate_harmony_pledge.12.a: "Abandoning it is for the best."
- gate_harmony_pledge.12.b: "Let us think about this."
- gate_harmony_pledge.13.t: "Reclaiming the Pledge"
- gate_harmony_pledge.13.d: "We have readopted the teachings of the [concept_gate_harmony_pledge]."
- gate_harmony_pledge.13.f: "The exhaustion of unchecked extremes has finally broken the nation's fever. Across the provinces, citizens and magistrates alike are demanding a return to the deliberate design of the Harmony Pledge."
- gate_harmony_pledge.13.a: "We pledge ourself to harmony."
- gate_harmony_pledge.14.t: "Land Rush"
- gate_harmony_pledge.14.d: "The land rush will lead to higher [concept_pop_growth], but will also increase [concept_generated_pollution] massively."
- gate_harmony_pledge.14.f: "Empowered by high-yield gnomish agricultural tools, human agrarian families are rapidly expanding their homesteads deeper into the jungle. Driven by a uniquely human desire to secure vast landholdings and leave substantial inheritances for their large families, they are clearing lush territory at a staggering rate. While this ambition is creating a massive boom in population growth and raw resource extraction, it is wildly throwing off our territorial planning and threatening the ecological balance the Pledge seeks to maintain."
- gate_harmony_pledge.14.a: "Establish protected nature zones."
- gate_harmony_pledge.14.b: "Damper the worst effects."
- gate_harmony_pledge.14.c: "Embrace the potential."
- gate_harmony_pledge.15.t: "Animistic Engineering"
- gate_harmony_pledge.15.d: "Animistic believes reduce [concept_conversion] to the [GetReligion('gate_harmony_pledge').GetNameNoIcon] and also increases [Concept('concept_radical', '$concept_radicalism|q$')] for our [GetCulture('gnomish').GetName] workers."
- gate_harmony_pledge.15.f: "Human laborers have begun integrating gnomish industrial machinery directly into their animistic belief systems, viewing massive steam engines and clockwork looms as vessels for powerful local spirits. Factory floors are now adorned with lush floral offerings, and machines are meticulously painted with sacred geometries. This beautiful cultural synthesis has created fierce loyalty and unity among the workforce. However, gnomish engineers are tearing their hair out, as human operators absolutely refuse to run the machines on "inauspicious" days or at optimal, spirit-angering speeds."
- gate_harmony_pledge.15.a: "Forbid the practice."
- gate_harmony_pledge.15.b: "Damper the worst effects."
- gate_harmony_pledge.15.c: "Embrace the potential."
- gate_harmony_pledge.16.t: "Mandated Chaos"
- gate_harmony_pledge.16.d: "[TopScope.sCha('event_character').GetFullName] has founded the [TopScope.sPM('event_movement').GetNameNoIcon]."
- gate_harmony_pledge.16.f: "Reports have reached the capital of a newly formed political movement led by a gnomish ideologue openly advocating a fusion of absolute anarchy and uncompromising authoritarian control. In public declarations, the faction calls for the complete dissolution of the state and all formal institutions, while simultaneously outlining the need for a permanent, militarized enforcement apparatus to preserve this “pure” lawlessness."
- gate_harmony_pledge.16.a: "What?"
+ gate_harmony_pledge.1.t: "Entusiasmo sin límites" #loc:89992953:e5b36e39
+ gate_harmony_pledge.1.d: "Una persona de cultura [GetCulture('gnomish').GetName] ha causado indignación pública en [TopScope.sS('event_state').GetName]. Esta indignación reducirá la [concept_assimilation|l] si no se gestiona bien." #loc:6bf49daa:5bea34a7
+ gate_harmony_pledge.1.f: "En una plaza abarrotada, un gnomo, absolutamente cautivado, somete a un desafortunado invitado a un torrente de preguntas. Personales, técnicas, filosóficas y cada vez más invasivas, las pesquisas se suceden con alegre intensidad y sin el menor reparo por el decoro. Lo que para uno es genuina fascinación se convierte, para los demás, en una violación pública de la comodidad ajena." #loc:ce750331:b64f1688
+ gate_harmony_pledge.1.a: "Solo sentía curiosidad." #loc:70a1c006:8be8412d
+ gate_harmony_pledge.1.b: "Condenar este comportamiento." #loc:2a8556cb:6135ca63
+ gate_harmony_pledge.2.t: "El libro mayor, reescrito" #loc:a6c22201:b4e163cb
+ gate_harmony_pledge.2.d: "Un nuevo estilo de gestión mejora la producción de [concept_bureaucracy|l], pero también ahoga la [concept_innovation|l]." #loc:3c3bde21:3d8a5c64
+ gate_harmony_pledge.2.f: "Nuestra administración ha implantado con éxito nuevos y sofisticados sistemas de supervisión y asignación. La eficiencia administrativa ha tocado techo y el despilfarro burocrático es prácticamente inexistente. Sin embargo, los asesores académicos y culturales informan de que esta implacable optimización estructural está ahogando la iniciativa y paralizando la investigación independiente y las actividades creativas en todo el país." #loc:faa8a5a2:d94a8bd1
+ gate_harmony_pledge.2.a: "Prohibir este nuevo estilo de gestión." #loc:fd0e3f07:4d998148
+ gate_harmony_pledge.2.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.2.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.3.t: "Refinamiento sin fin" #loc:97b0fdab:fff9eaa3
+ gate_harmony_pledge.3.d: "Este refinamiento reduce el [concept_throughput|l] de [GetBuildingType('building_trade_center').GetName] y a la vez aumenta el [concept_throughput|l] de [GetBuildingGroup('bg_light_industry').GetName]." #loc:56a09e53:f06d4798
+ gate_harmony_pledge.3.f: "Los despachos de nuestros sectores manufactureros indican un auge sin precedentes de la actividad artesanal. Los talleres funcionan a pleno rendimiento y llevan la producción nacional a nuevas cotas. Sin embargo, los ministros de comercio advierten de que, con tanto fervor, se está descuidando la distribución comercial: los productos acabados se acumulan en los almacenes en lugar de llegar a los mercados locales o extranjeros." #loc:e1d485a5:0dd11ef3
+ gate_harmony_pledge.3.a: "Ordenar una dotación mínima de personal de ventas." #loc:48c4adb0:83187bb6
+ gate_harmony_pledge.3.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.3.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.4.t: "Fiebre constructora" #loc:65538133:f57e053d
+ gate_harmony_pledge.4.d: "Una oleada de fascinación por la arquitectura aumenta la producción de [concept_construction|l], mientras que la producción de [GetBuildingGroup('bg_agriculture').GetName] cae en todo el país." #loc:d9a324e9:4e017448
+ gate_harmony_pledge.4.f: "Los informes de todo el país indican un auge coordinado de las obras arquitectónicas y cívicas. Urbanistas y constructores acometen rediseños de gran alcance con una intensidad inusual, y la producción de construcción ha aumentado con fuerza. Sin embargo, las evaluaciones que los acompañan señalan una menor atención a la agricultura, con menos jornaleros destinados a los campos y los primeros signos de tensión en las reservas de alimentos." #loc:2944f411:5a129ab7
+ gate_harmony_pledge.4.a: "Mandarlos a los campos." #loc:5fc16a4c:fac14b2b
+ gate_harmony_pledge.4.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.4.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.5.t: "Exceso de teoría" #loc:8a61261a:531aad37
+ gate_harmony_pledge.5.d: "La atención al conocimiento teórico impulsa la [concept_innovation|l], pero frena la [concept_construction|l]." #loc:3ddd3d0e:cb40892c
+ gate_harmony_pledge.5.f: "Los informes de nuestras instituciones académicas indican un enorme auge de la investigación y los descubrimientos teóricos. Los eruditos producen nuevas teorías a un ritmo sin precedentes y aceleran rápidamente nuestra base nacional de conocimiento. Sin embargo, los gobernadores provinciales advierten de que se está descuidando la aplicación práctica: proyectos clave de infraestructuras y obras públicas sufren graves retrasos porque la atención intelectual se ha volcado por completo en la abstracción." #loc:e04998c4:e0a7fecd
+ gate_harmony_pledge.5.a: "Reorientar los fondos de investigación a las aplicaciones prácticas." #loc:a524d2cb:b5579b94
+ gate_harmony_pledge.5.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.5.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.6.t: "Riqueza abstracta" #loc:7904ea14:ce2984fa
+ gate_harmony_pledge.6.d: "Nuevos instrumentos financieros aumentan la contribución al [concept_investment_pool|l], pero reducen las [concept_cash_reserves|l] máximas de nuestra industria." #loc:cec8e43c:aa841c22
+ gate_harmony_pledge.6.f: "Los informes de los distritos financieros muestran una repentina e intensa obsesión por los instrumentos económicos complejos. Banqueros y líderes gremiales negocian contratos especulativos e inversiones a un ritmo vertiginoso, lo que aumenta drásticamente los ingresos del Estado y el flujo de capital. Sin embargo, las industrias físicas advierten de una grave fuga de capitales: los fondos se desvían por completo a la riqueza sobre el papel, y la manufactura tangible y la industria pesada se paralizan." #loc:ee32d527:3b817d62
+ gate_harmony_pledge.6.a: "Aumentar las contribuciones mínimas obligatorias a las reservas." #loc:9c4fe676:c4734afd
+ gate_harmony_pledge.6.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.6.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.7.t: "Fijación subterránea" #loc:1d80b97b:14264f28
+ gate_harmony_pledge.7.d: "Una fijación con la industria de [GetBuildingGroup('bg_extraction').GetName] aumenta su [concept_throughput|l], pero también reduce el [concept_throughput|l] de la industria de [GetBuildingGroup('bg_plantations').GetName]." #loc:fd48153b:cd326d1b
+ gate_harmony_pledge.7.f: "Los despachos de la frontera indican una aceleración masiva y coordinada de la extracción de recursos. Mineros e ingenieros han implantado nuevas y agresivas técnicas de excavación que inundan nuestras reservas de menas y minerales en bruto. Sin embargo, los magistrados provinciales advierten de que esta excavación desenfrenada está alterando los ecosistemas locales: se destroza tierra cultivable y se desvían fuentes de agua, lo que provoca una fuerte caída del rendimiento agrícola de nuestras plantaciones." #loc:0915337f:e99a74fd
+ gate_harmony_pledge.7.a: "Obligar a nuestras industrias extractivas a preservar la tierra cultivable circundante." #loc:11269514:990c887f
+ gate_harmony_pledge.7.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.7.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.8.t: "Fiebre de plantación" #loc:d61af8e5:c80833b1
+ gate_harmony_pledge.8.d: "Una fijación con la industria de [GetBuildingGroup('bg_plantations').GetName] aumenta su [concept_throughput|l], pero también reduce el [concept_throughput|l] de la industria de [GetBuildingGroup('bg_agriculture').GetName]." #loc:b452106a:324291e4
+ gate_harmony_pledge.8.f: "Los informes de las provincias agrícolas indican una obsesión generalizada por los lucrativos cultivos de exportación. Llevados por la creencia repentina y ferviente de que la agricultura de plantación garantiza una riqueza inmensa, terratenientes y comunidades rurales arrancan con entusiasmo los cultivos básicos para plantar especias, café y caucho. Aunque los ministros de comercio informan de que nuestros ingresos por exportación se disparan, los magistrados locales advierten de que los mercados de las aldeas empiezan a vaciarse, lo que suscita una grave preocupación por una inminente escasez de alimentos." #loc:bc29f017:8cb96bc7
+ gate_harmony_pledge.8.a: "Fijar un nivel mínimo de producción de alimentos por granja." #loc:06a06cf2:8eb1df91
+ gate_harmony_pledge.8.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.8.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.9.t: "Seguridad agraria" #loc:82a627aa:8c4c50c8
+ gate_harmony_pledge.9.d: "Una fijación con la industria de [GetBuildingGroup('bg_agriculture').GetName] aumenta su [concept_throughput|l], pero también reduce el [concept_throughput|l] de la industria de [GetBuildingGroup('bg_plantations').GetName]." #loc:537c4f9d:2885799c
+ gate_harmony_pledge.9.f: "Un movimiento reaccionario ha arraigado en los territorios rurales, impulsado por una intensa fijación colectiva con la seguridad alimentaria y la autosuficiencia. Agricultores y líderes locales reducen sistemáticamente la producción de las plantaciones comerciales para maximizar las cosechas de tubérculos y cereales. Aunque nuestros graneros nacionales rebosan y el sustento interno mejora, la producción de las plantaciones se ha desplomado." #loc:e4fc17a8:307cc888
+ gate_harmony_pledge.9.a: "Aumentar la producción de las plantaciones desincentivando la producción de alimentos." #loc:a06df399:558c401d
+ gate_harmony_pledge.9.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.9.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.10.t: "Monumento entretejido" #loc:fa398043:a9ca0541
+ gate_harmony_pledge.10.d: "Un monumento cultural aumentará nuestra [concept_gate_harmony_pledge_society|l]." #loc:2f7197d9:b3e8ae57
+ gate_harmony_pledge.10.f: "Ha surgido una hermosa y espontánea colaboración entre nuestros artesanos. Tallistas humanos e ingenieros gnomos se han entregado con obsesión a la construcción de un gran pabellón público. La estructura une a la perfección la talla fluida y profundamente espiritual de las tradiciones humanas nativas con la intrincada relojería matemática del diseño gnomo. Esta maravilla arquitectónica es una manifestación física del Juramento de armonía e inspira una oleada de orgullo cívico y prestigio cultural en toda la nación." #loc:cfc02aa8:f071bbc2
+ gate_harmony_pledge.10.a: "Maravilloso." #loc:03c2670b:a143767c
+ gate_harmony_pledge.11.t: "Indagación no deseada" #loc:e5761f50:c67a048a
+ gate_harmony_pledge.11.d: "Este incidente cultural reducirá la [concept_conversion|l] al [GetReligion('gate_harmony_pledge').GetNameNoIcon] si no se trata con cuidado." #loc:0b97531f:8f264bb7
+ gate_harmony_pledge.11.f: "Hemos recibido airadas quejas de líderes espirituales humanos a propósito de un reciente rito ancestral. Un grupo de eruditos gnomos, llevados por su curiosidad intensa y sin freno, asistió a la solemne ceremonia, pero la trató como un rompecabezas interactivo. Interrumpieron las oraciones con ráfagas de preguntas, intentaron tomar medidas de las reliquias sagradas y debatieron a voces sobre las propiedades de los fuegos ceremoniales. Aunque sin malicia, esta agresiva fascinación profana ha ofendido profundamente a los tradicionalistas y ha tensado la armonía social." #loc:0777319c:aa776e90
+ gate_harmony_pledge.11.a: "Esto es grave." #loc:e4310633:c26dda54
+ gate_harmony_pledge.11.b: "Condenar este comportamiento." #loc:2a8556cb:6135ca63
+ gate_harmony_pledge.12.t: "Abandonar el Juramento" #loc:d21f2929:4f31ff8e
+ gate_harmony_pledge.12.d: "Promulgar [TopScope.sL('atheism_law').GetName] nos llevará a abandonar el [concept_gate_harmony_pledge]. Esto tendrá consecuencias catastróficas." #loc:ec71d8d2:d980a9bb
+ gate_harmony_pledge.12.f: "Los informes de la asamblea revelan una coalición creciente de magistrados radicales que exigen abandonar por completo el Juramento de armonía. Con el argumento de que nuestro meticuloso ajuste social es una jaula que ahoga el verdadero potencial, exigen que dejemos florecer sin freno nuestros extremos naturales. Los asesores advierten de que el mero hecho de considerar esta moción tendrá consecuencias catastróficas a corto plazo." #loc:e6779d4c:71bd3409
+ gate_harmony_pledge.12.a: "Abandonarlo es lo mejor." #loc:6b19a24e:a9c1c5a2
+ gate_harmony_pledge.12.b: "Pensémoslo bien." #loc:6e8bab56:ff2de9c3
+ gate_harmony_pledge.13.t: "Recuperar el Juramento" #loc:c4839dd6:9300f16c
+ gate_harmony_pledge.13.d: "Hemos vuelto a adoptar las enseñanzas del [concept_gate_harmony_pledge]." #loc:d10310a8:adb93cd3
+ gate_harmony_pledge.13.f: "El agotamiento de los extremos sin freno ha roto por fin la fiebre de la nación. En todas las provincias, ciudadanos y magistrados por igual exigen el regreso al diseño deliberado del Juramento de armonía." #loc:c86859c7:6dd660b8
+ gate_harmony_pledge.13.a: "Nos comprometemos con la armonía." #loc:f41b757a:68da389a
+ gate_harmony_pledge.14.t: "Fiebre de la tierra" #loc:3f86bfa5:6de50289
+ gate_harmony_pledge.14.d: "La fiebre de la tierra traerá un mayor [concept_pop_growth|l], pero también aumentará enormemente la [concept_generated_pollution|l]." #loc:7be3f020:eae3dcb5
+ gate_harmony_pledge.14.f: "Gracias a las herramientas agrícolas gnomas de alto rendimiento, las familias agrarias humanas amplían rápidamente sus haciendas selva adentro. Movidas por un deseo muy humano de asegurarse vastas propiedades y dejar herencias sustanciosas a sus numerosas familias, desbrozan territorio exuberante a un ritmo asombroso. Aunque esta ambición está generando un enorme auge del crecimiento demográfico y de la extracción de recursos, está desbaratando nuestra ordenación territorial y amenaza el equilibrio ecológico que el Juramento pretende mantener." #loc:455573c6:dc2ee69e
+ gate_harmony_pledge.14.a: "Establecer zonas naturales protegidas." #loc:83f09dc4:6e3345c8
+ gate_harmony_pledge.14.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.14.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.15.t: "Ingeniería animista" #loc:bf5f6ba7:0a7ecb55
+ gate_harmony_pledge.15.d: "Las creencias animistas reducen la [concept_conversion|l] al [GetReligion('gate_harmony_pledge').GetNameNoIcon] y además aumentan el [Concept('concept_radical', '$concept_radicalism|q$')] de nuestros trabajadores de cultura [GetCulture('gnomish').GetName]." #loc:979e183d:7cbf2618
+ gate_harmony_pledge.15.f: "Los obreros humanos han empezado a integrar la maquinaria industrial gnoma directamente en sus sistemas de creencias animistas y ven las enormes máquinas de vapor y los telares de relojería como recipientes de poderosos espíritus locales. Las naves de las fábricas se adornan ahora con exuberantes ofrendas florales, y las máquinas se pintan meticulosamente con geometrías sagradas. Esta hermosa síntesis cultural ha generado una lealtad y una unidad férreas entre la plantilla. Sin embargo, los ingenieros gnomos se tiran de los pelos, pues los operarios humanos se niegan en redondo a poner en marcha las máquinas en días «poco propicios» o a velocidades óptimas que enfurezcan a los espíritus." #loc:caa2a666:5ec93ce5
+ gate_harmony_pledge.15.a: "Prohibir la práctica." #loc:5f6f0abe:bbccb861
+ gate_harmony_pledge.15.b: "Amortiguar los peores efectos." #loc:fffb3f43:0dcf4cd3
+ gate_harmony_pledge.15.c: "Aprovechar el potencial." #loc:d9cd3047:50316335
+ gate_harmony_pledge.16.t: "Caos por decreto" #loc:257a921e:cc45b955
+ gate_harmony_pledge.16.d: "[TopScope.sCha('event_character').GetFullName] ha fundado el [TopScope.sPM('event_movement').GetNameNoIcon]." #loc:5cc3b22b:eb9085be
+ gate_harmony_pledge.16.f: "Han llegado a la capital informes sobre un movimiento político recién formado, dirigido por un ideólogo gnomo que defiende abiertamente una fusión de anarquía absoluta y control autoritario sin concesiones. En sus declaraciones públicas, la facción pide la disolución completa del Estado y de todas las instituciones formales, a la vez que expone la necesidad de un aparato de coerción permanente y militarizado para preservar esta anarquía «pura»." #loc:b5d7797b:f27afe30
+ gate_harmony_pledge.16.a: "¿Cómo?" #loc:06a30bf2:b72ea9f1

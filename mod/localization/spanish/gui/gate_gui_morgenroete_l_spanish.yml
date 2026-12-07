@@ -1,9 +1,9 @@
 ﻿l_spanish:
- gg_mr_magic_research: "Arcanist"
- gg_mr_magic_research_data_header: "Magical Innovation"
+ gg_mr_magic_research: "Arcanista" #loc:1e55109e:ff1e5510
+ gg_mr_magic_research_data_header: "Innovación mágica" #loc:7e1b7829:94ec44e3
  gg_mr_has_magic_researcher_gui_loc: "[GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetPrimaryRoleTitle] [GetPlayer.MakeScope.Var('gate_magic_researcher').GetCharacter.GetFullName]"
- gg_mr_has_no_magic_researcher_gui_loc: "No [concept_gate_magic_researcher]"
+ gg_mr_has_no_magic_researcher_gui_loc: "Sin [concept_gate_magic_researcher|l]" #loc:9fd4bef4:57aa3ead
  gg_mr_no_magic_researcher_experience: "0 / 100"
- gg_mr_visit_magic_technology: "Magic Technology"
- gg_mr_magic_innovation_total: "Banked [concept_gate_magic_innovation]\n#v @magic_innovation! [GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0]#!"
- gg_mr_monthly_magic_innovation: "We are generating\n#tooltippable #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation!$gg_monthly_magic_innovation_value$#!#! [concept_gate_magic_innovation]\neach month."
+ gg_mr_visit_magic_technology: "Tecnología mágica" #loc:d1d89c66:e13b422f
+ gg_mr_magic_innovation_total: "[concept_gate_magic_innovation] acumulada\n#v @magic_innovation! [GetPlayer.MakeScope.Var('magic_innovation').GetValue|0] / [GetGlobalVariable('magic_innovation_bank_max').GetValue|0]#!" #loc:ab28901b:3e74f777
+ gg_mr_monthly_magic_innovation: "Generamos\n#tooltippable #tooltip:gg_monthly_magic_innovation_tooltip @magic_innovation!$gg_monthly_magic_innovation_value$#!#! de [concept_gate_magic_innovation|l]\ncada mes." #loc:5dd8ca0c:c30e4fd1

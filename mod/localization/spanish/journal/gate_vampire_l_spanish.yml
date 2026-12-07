@@ -1,100 +1,100 @@
 ﻿l_spanish:
 # Conversion Journal Entry
  je_gate_vampire_emergence: "[GetReligion('gate_lunar_masquerade').GetNameNoFormatting]"
- je_gate_vampire_emergence_reason: "Whispers spread like silk across the salons and alleyways alike—the Lunar Masquerade grows. Each passing year, more souls are drawn to its mysterious allure. Beneath silver moonlight and candlelit gatherings, the enigmatic Constantin de Reuss-Mirza speaks of liberation from decay, of beauty unblemished by time, of strength awakened in the blood. What once seemed fringe now finds eager ears among the disillusioned and ambitious. Nobles mask their visits as curiosity, merchants call it opportunity, and commoners whisper prayers to the silver veil. The Masquerade is no longer a rumor—it is a movement. And its dance is just beginning."
- je_gate_vampire_emergence_activate: "[SCOPE.sCountry('gate_vampire_country').MakeScope.Var('gate_character_vampire').GetCharacter.GetFullName] has founded the [GetReligion('gate_lunar_masquerade').GetName]."
- je_gate_vampire_emergence_allure: "People yearn for immortality and flock to the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]."
- je_gate_vampire_emergence_truth_known: "People know the truth about Vampires, but some are still interested in the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]."
- je_gate_vampire_emergence_decapitated: "The [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] has lost their enigmatic leader."
- je_gate_vampire_emergence_button_purge: "Purge these Monsters"
- je_gate_vampire_emergence_button_purge_desc: "These [GetCulture('vampire').GetName] monsters need to be removed from our country!"
- je_gate_vampire_emergence_button_decapitate: "Remove the Leader"
- je_gate_vampire_emergence_button_decapitate_desc: "The leader of the cult must die!"
- je_gate_vampire_emergence_button_integrate: "Integrate [GetCulture('vampire').GetNameNoFormatting] populace"
- je_gate_vampire_emergence_button_integrate_desc: "With their leader dead maybe we can integrate our [GetCulture('vampire').GetName] populace, instead of killing them all."
- je_gate_vampire_emergence_trigger_truth_known: "The people know the truth about [concept_gate_vampirism]"
- je_gate_vampire_emergence_trigger_decapitated_true: "The leader of the [GetReligion('gate_lunar_masquerade').GetName] is dead"
- je_gate_vampire_emergence_trigger_decapitated_false: "The leader of the [GetReligion('gate_lunar_masquerade').GetName] is alive"
- je_gate_vampire_emergence_outcome_takeover: "#title [concept_gate_vampirism] will take over if:\n#!"
- je_gate_vampire_emergence_outcome_on_takeover: "#title If [concept_gate_vampirism] takes over:#!\n$EFFECT$"
- je_gate_vampire_emergence_outcome_takeover_conclusion_desc: "The $concept_journal_entry$ ended with a [concept_gate_vampirism] takeover"
- je_gate_vampire_emergence_outcome_purge: "#title [concept_gate_vampirism] will be purged if:\n#!"
- je_gate_vampire_emergence_outcome_on_purge: "#title If [concept_gate_vampirism] is purged:#!\n$EFFECT$"
- je_gate_vampire_emergence_outcome_purge_conclusion_desc: "The $concept_journal_entry$ ended with a purge of [concept_gate_vampirism]"
- je_gate_vampire_emergence_outcome_tolerated: "#title [concept_gate_vampirism] will be tolerated if:\n#!"
- je_gate_vampire_emergence_outcome_on_tolerated: "#title If [concept_gate_vampirism] is tolerated:#!\n$EFFECT$"
- je_gate_vampire_emergence_outcome_tolerated_tooltip: "We have decapitated the [concept_gate_vampirism] movement"
- je_gate_vampire_emergence_outcome_tolerated_conclusion_desc: "The $concept_journal_entry$ ended with a tolerance of [concept_gate_vampirism]"
+ je_gate_vampire_emergence_reason: "Los susurros se deslizan como seda por salones y callejones: la Mascarada lunar crece. Cada año que pasa, más almas se sienten atraídas por su misterioso encanto. Bajo la luz plateada de la luna y en reuniones a la luz de las velas, el enigmático Constantin de Reuss-Mirza habla de liberarse de la decadencia, de una belleza que el tiempo no marchita, de una fuerza que despierta en la sangre. Lo que antes parecía marginal encuentra ahora oídos ávidos entre los desencantados y los ambiciosos. Los nobles disfrazan sus visitas de curiosidad, los mercaderes lo llaman oportunidad y los plebeyos susurran plegarias al velo de plata. La Mascarada ya no es un rumor: es un movimiento. Y su baile no ha hecho más que empezar." #loc:dd8bcff4:9a8cc223
+ je_gate_vampire_emergence_activate: "[SCOPE.sCountry('gate_vampire_country').MakeScope.Var('gate_character_vampire').GetCharacter.GetFullName] ha fundado la [GetReligion('gate_lunar_masquerade').GetName]." #loc:2d62f846:8442aeeb
+ je_gate_vampire_emergence_allure: "La gente anhela la inmortalidad y acude en masa a la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]." #loc:1c12d7d6:e5c740d9
+ je_gate_vampire_emergence_truth_known: "La gente conoce la verdad sobre los vampiros, pero algunos siguen interesados en la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]." #loc:8ff4b6a9:3130e543
+ je_gate_vampire_emergence_decapitated: "La [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] ha perdido a su enigmático líder." #loc:1351513d:36d0cf3a
+ je_gate_vampire_emergence_button_purge: "Purgar a estos monstruos" #loc:302a4b54:f9d188e2
+ je_gate_vampire_emergence_button_purge_desc: "¡Hay que erradicar de nuestro país a esta monstruosa estirpe [GetCulture('vampire').GetName]!" #loc:ff0a0b8a:7fba403d
+ je_gate_vampire_emergence_button_decapitate: "Eliminar al líder" #loc:50fb299b:8ddd5252
+ je_gate_vampire_emergence_button_decapitate_desc: "¡El líder de la secta debe morir!" #loc:f4c250c8:f94103d1
+ je_gate_vampire_emergence_button_integrate: "Integrar a la población [GetCulture('vampire').GetNameNoFormatting]" #loc:a49d023a:b61a04cf
+ je_gate_vampire_emergence_button_integrate_desc: "Con su líder muerto, quizá podamos integrar a nuestra población [GetCulture('vampire').GetName] en lugar de matarlos a todos." #loc:658c6994:3882784a
+ je_gate_vampire_emergence_trigger_truth_known: "El pueblo conoce la verdad sobre el [concept_gate_vampirism|l]" #loc:fc5d6139:bbe12062
+ je_gate_vampire_emergence_trigger_decapitated_true: "El líder de la [GetReligion('gate_lunar_masquerade').GetName] ha muerto" #loc:f8232f7b:7892127f
+ je_gate_vampire_emergence_trigger_decapitated_false: "El líder de la [GetReligion('gate_lunar_masquerade').GetName] sigue con vida" #loc:ebfa1050:230e1d68
+ je_gate_vampire_emergence_outcome_takeover: "#title El [concept_gate_vampirism|l] se hará con el poder si:\n#!" #loc:df55be93:1c5fee16
+ je_gate_vampire_emergence_outcome_on_takeover: "#title Si el [concept_gate_vampirism|l] se hace con el poder:#!\n$EFFECT$" #loc:cc56f5c3:d4c8a28e
+ je_gate_vampire_emergence_outcome_takeover_conclusion_desc: "La $concept_journal_entry$ terminó con la toma del poder por el [concept_gate_vampirism|l]" #loc:d4bfe6a2:5c477b8a
+ je_gate_vampire_emergence_outcome_purge: "#title El [concept_gate_vampirism|l] será purgado si:\n#!" #loc:7baf1b63:831ad867
+ je_gate_vampire_emergence_outcome_on_purge: "#title Si el [concept_gate_vampirism|l] es purgado:#!\n$EFFECT$" #loc:dd767f86:62e16a86
+ je_gate_vampire_emergence_outcome_purge_conclusion_desc: "La $concept_journal_entry$ terminó con una purga del [concept_gate_vampirism|l]" #loc:4f413ed1:d0a1bd16
+ je_gate_vampire_emergence_outcome_tolerated: "#title El [concept_gate_vampirism|l] será tolerado si:\n#!" #loc:6149a1f9:103444cc
+ je_gate_vampire_emergence_outcome_on_tolerated: "#title Si el [concept_gate_vampirism|l] es tolerado:#!\n$EFFECT$" #loc:10ab5484:3a263c0f
+ je_gate_vampire_emergence_outcome_tolerated_tooltip: "Hemos descabezado el movimiento del [concept_gate_vampirism|l]" #loc:ab042e65:8a87d313
+ je_gate_vampire_emergence_outcome_tolerated_conclusion_desc: "La $concept_journal_entry$ terminó con la tolerancia del [concept_gate_vampirism|l]" #loc:f7eb9468:58cd4103
 # Flags
- gate_vampire_cult_flag: "Let the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] begin."
+ gate_vampire_cult_flag: "Que comience la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]." #loc:49f91582:da3965bf
 # Events
- gate_vampire.1.t: "The Eternal Reign of Blood and Glory"
- gate_vampire.1.d: "[SCOPE.sCharacter('gate_vampire_ruler').GetFullName] will bring eternal life and prosperity."
- gate_vampire.1.f: "In a grand ceremony beneath a sky bathed in crimson twilight, #v [SCOPE.sCharacter('gate_vampire_ruler').GetFullNameNoFormatting]#! ascends beyond mere mortality, crowned not just as ruler, but as the eternal sovereign of the nation. His words, steeped in both reverence and power, echo through the streets: #lore \"No more shall we be bound by frailty, no more shall time wither our strength. Under my rule, we shall endure—unyielding, eternal, triumphant!\"#!"
- gate_vampire.1.a: "May his reign never end!"
- gate_vampire.2.t: "The Silencing of the Masquerade"
- gate_vampire.2.d: "We purge the [GetCulture('vampire').GetName] plague from our lands."
- gate_vampire.2.f: "Under the cover of darkness, the faithful strike with calculated precision. The hunt for the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] and their [GetCulture('vampire').GetNameNoFormatting] kin unfolds as a quiet but ruthless inquisition. Armed with silvered blades and whispered blessings, zealots and holy enforcers move through the cities and countryside alike, rooting out those who claim the cursed gifts of the night."
- gate_vampire.2.a: "Good!"
- gate_vampire.3.t: "An Omen at Dusk"
- gate_vampire.3.d: "A local clergyman was attacked by a monstrous winged beast."
- gate_vampire.3.f: "The quiet countryside was shaken when a humble clergyman known for his unwavering faith, was set upon by a monstrous winged beast as he returned from evening prayers. The villagers found him at dawn, his robes torn and his body marked by deep wounds. Yet, to their astonishment, he did not succumb to fever or frailty—rather, he healed with unnatural speed.\n\nSome whisper that his gaze lingers too long in the dark and that his presence now carries a weight unseen before."
- gate_vampire.3.a: "Curious."
- gate_vampire.4.t: "The Lunar Masquerade"
- gate_vampire.4.d: "The local clergyman [SCOPE.sCharacter('gate_vampire_leader').GetFullName] has formed a sect called the [GetReligion('gate_lunar_masquerade').GetName]. People also claim that he is no longer human, but has ascended to be a [GetCulture('vampire').GetName]."
- gate_vampire.4.f: "What began as whispered rumors has now taken shape in candlelit halls and moonlit gatherings. The once-humble clergyman, miraculously healed from his savage wounds, now preaches of newfound strength and divine resilience granted by his ordeal. He speaks of a higher calling, a blessing hidden within the darkness, and offers his followers a path to share in his mysterious gifts.\n\nA sect calling itself The [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] has emerged, its members devoted to their enigmatic leader and his promises of transformation. Is this a revelation of faith—or the first steps toward something far more sinister?"
- gate_vampire.4.a: "Leave them be."
- gate_vampire.4.b: "We need to stop this cult!"
- gate_vampire.5.t: "The Crimson Reckoning"
- gate_vampire.5.d: "The people have learned the truth! A [GetCulture('vampire').GetName] needs blood to live. Now we need to make a decision."
- gate_vampire.5.f: "Whispers turn to outcries as the truth spreads like wildfire—the Eternal Gift demands blood. The populace, once enthralled by promises of immortality and strength, now recoils in horror as reports emerge of missing vagrants, secretive gatherings, and the quiet culling of the weak. The Lunar Masquerade, once a fringe cult, has woven itself into the highest echelons of power, its influence gripping the courts and councils with an iron hand wrapped in velvet.\n\nThe streets seethe with unrest. Priests decry the curse from their pulpits, while merchants and farmers alike demand to know what price they will be forced to pay. Yet, among the elite, the question is whispered in different tones: Is the horror worth the power? As dissent brews, the fate of the nation hangs in the balance—will the people rebel, or will the thirst of their rulers become law?"
- gate_vampire.5.a: "That is vile."
- gate_vampire.6.t: "The Patron of Immortality"
- gate_vampire.6.d: "[SCOPE.sCharacter('gate_vampire_leader').GetFullName] has become the leader of the [SCOPE.sCharacter('gate_vampire_leader').GetInterestGroup.GetNameWithCountryVariant]."
- gate_vampire.6.f: "The merchants, artisans, and small landowners of the #v [SCOPE.sCharacter('gate_vampire_leader').GetInterestGroup.GetNameNoFormatting]#! have found an unlikely champion in #v [SCOPE.sCharacter('gate_vampire_leader').GetFullNameNoFormatting]#!. Once seen as an enigmatic cult leader, he now speaks directly to their ambitions—offering stability, prosperity, and protection from the chaos of mortal frailty. His influence spreads not through force, but through favors: a loan repaid in whispers, a rival mysteriously ruined, a struggling workshop suddenly flourishing under unseen benefactors."
- gate_vampire.6.a: "Interesting."
- gate_vampire.7.t: "The Midnight Forge"
- gate_vampire.7.d: "The leader of the [SCOPE.sCharacter('gate_industrialist_leader').GetInterestGroup.GetNameWithCountryVariant], [SCOPE.sCharacter('gate_industrialist_leader').GetFullName] has converted and embraced [concept_gate_vampirism]."
- gate_vampire.7.f: "The clatter of machines never stops in the factories of #v [SCOPE.sCharacter('gate_industrialist_leader').GetCountry.GetNameNoFormatting]#!, but lately, the workers whisper of something even stranger than the night shifts. #v [SCOPE.sCharacter('gate_industrialist_leader').GetFullNameNoFormatting]#!, once known for relentless ambition and tireless work ethic, now never seems to leave the mills at all. His presence is unsettling—his eyes gleam in the dim glow of lamps, his voice carries an unnatural weight, and his rivals find themselves edged out of business in ways both mysterious and final."
- gate_vampire.7.a: "Concerning."
- gate_vampire.8.t: "The Blood Harvest"
- gate_vampire.8.d: "The leader of the [SCOPE.sCharacter('gate_landowner_leader').GetInterestGroup.GetNameWithCountryVariant], [SCOPE.sCharacter('gate_landowner_leader').GetFullName] has converted and embraced [concept_gate_vampirism]."
- gate_vampire.8.f: "The great #v [SCOPE.sCharacter('gate_landowner_leader').GetInterestGroup.GetNameWithCountryVariant]#! have always ruled over vast estates, but #v [SCOPE.sCharacter('gate_landowner_leader').GetFullNameNoFormatting]#! has taken their dominion to new, unsettling heights. Once merely a shrewd aristocrat, they have returned from their secluded manor with a strange new vitality—their once-weary posture now regal, their once-aging features now untouched by time."
- gate_vampire.8.a: "Concerning."
- gate_vampire.9.t: "The Fall of the Blood Monarch"
- gate_vampire.9.d: "A strike to kill [GetPlayer.MakeScope.Var('gate_character_vampire').GetCharacter.GetFullName] has been prepared."
- gate_vampire.9.f: "Under shuttered lamps and behind sealed doors, the government’s black battalions assembled in silence, priests and artillery officers standing shoulder to shoulder as final orders were read. Across the capital, loyal regiments closed the avenues, dragoon detachments ringed the noble quarter, and sanctified blades were issued to the hand-picked strike force chosen to storm the vampire’s lair before dawn."
- gate_vampire.9.a: "Kill him."
- gate_vampire.9.b: "Abort the operation."
- gate_vampire.9.b.delay: "It will be while before we can try again"
- gate_vampire.10.t: "The Crimson Settlement"
- gate_vampire.10.desc: "With the leader of the [GetReligion('gate_lunar_masquerade').GetName] gone, wow will we treat our [GetCulture('vampire').GetName] populace?"
- gate_vampire.10.f: "With the Blood Monarch gone, the nation turned from war to judgment. In parliament, barracks, and candlelit streets alike, one question now eclipsed all others: whether the vampires who remained would stand as citizens, exist on sufferance, or endure a lesser place beneath the law."
- gate_vampire.10.a: "Bring them into the fold."
- gate_vampire.10.b: "Simply leave them be."
- gate_vampire.10.c: "They are second class citizens."
- gate_vampire.10.d: "Those beasts have to be purged!"
- gate_vampire.11.t: "The Scarlet Communion"
- gate_vampire.11.d: "The [GetReligion('gate_lunar_masquerade').GetName] has held a mass conversion event where thousands embraced [concept_gate_vampirism]."
- gate_vampire.11.f: "Beneath lantern-lit arches and the cold gaze of the moon, the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] gathered the faithful in their thousands. By dawn, the squares stood silent, and those who had entered as mortals departed with pale faces, sharpened smiles, and eternal vows upon their lips."
- gate_vampire.11.a: "Concerning."
- gate_vampire.12.t: "The Night of Red Baptism"
- gate_vampire.12.d: "The [GetReligion('gate_lunar_masquerade').GetName] has held a mass conversion event where thousands embraced [concept_gate_vampirism]."
- gate_vampire.12.f: "What began as a festival of music, masks, and whispered promises ended in a sacrament of blood. Before the sun’s return, whole districts had offered themselves to the embrace of the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] and risen remade."
- gate_vampire.12.a: "Concerning."
- gate_vampire.13.t: "The Moonlit Turning"
- gate_vampire.13.d: "The [GetReligion('gate_lunar_masquerade').GetName] has held a mass conversion event where thousands embraced [concept_gate_vampirism]."
- gate_vampire.13.f: "Under silver banners and velvet canopies, the cult cast off all secrecy and called the people forward. One by one, then by the multitude, men and women surrendered their beating hearts for the still grace of undeath."
- gate_vampire.13.a: "Concerning."
- gate_vampire.14.t: "The Veiled Ascension"
- gate_vampire.14.d: "The [GetReligion('gate_lunar_masquerade').GetName] has held a mass conversion event where thousands embraced [concept_gate_vampirism]."
- gate_vampire.14.f: "In a single night of ceremony and rapture, the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] transformed conversion into spectacle. Nobles, workers, and wanderers alike stepped behind the veil, and emerged as children of the moon and blood."
- gate_vampire.14.a: "Concerning."
- gate_vampire.15.t: "The Shattered Veil"
- gate_vampire.15.d: "The [GetReligion('gate_lunar_masquerade').GetName] suffered a setback in their activities."
- gate_vampire.15.f: "A disastrous raid exposed hidden temples, seized blood ledgers, and dragged revered figures of the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] into public chains. For the first time, the cult’s aura of mystery gave way to panic, humiliation, and open flight."
- gate_vampire.15.a: "Good."
- gate_vampire.16.t: "The Night of Ashen Altars"
- gate_vampire.16.d: "The [GetReligion('gate_lunar_masquerade').GetName] suffered a setback in their activities."
- gate_vampire.16.f: "Whether by sabotage, betrayal, or divine wrath, several grand conversion rites ended in fire and slaughter. In a single evening, the [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] lost not only hundreds of followers, but the illusion that its rise was inevitable."
- gate_vampire.16.a: "Fascinating."
+ gate_vampire.1.t: "El reinado eterno de sangre y gloria" #loc:53dac03d:2b7af791
+ gate_vampire.1.d: "[SCOPE.sCharacter('gate_vampire_ruler').GetFullName] traerá vida eterna y prosperidad." #loc:fce7baee:a81871c8
+ gate_vampire.1.f: "En una gran ceremonia bajo un cielo bañado en un crepúsculo carmesí, #v [SCOPE.sCharacter('gate_vampire_ruler').GetFullNameNoFormatting]#! asciende más allá de la mera mortalidad y es coronado no solo como gobernante, sino como soberano eterno de la nación. Sus palabras, impregnadas de reverencia y de poder, resuenan por las calles: #lore «¡Ya no nos atará la fragilidad, ya no marchitará el tiempo nuestra fuerza! ¡Bajo mi gobierno perduraremos: inquebrantables, eternos, triunfantes!»#!" #loc:b21b92f5:fdc8da7c
+ gate_vampire.1.a: "¡Que su reinado no termine jamás!" #loc:2a35e805:3dc41cf2
+ gate_vampire.2.t: "El silenciamiento de la Mascarada" #loc:b8e787af:700f8daa
+ gate_vampire.2.d: "Purgamos de nuestras tierras la plaga [GetCulture('vampire').GetName]." #loc:186ad6b2:47161f77
+ gate_vampire.2.f: "Al amparo de la oscuridad, los fieles golpean con calculada precisión. La caza de la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] y de su estirpe [GetCulture('vampire').GetNameNoFormatting] se desarrolla como una inquisición silenciosa pero implacable. Armados con hojas plateadas y bendiciones susurradas, fanáticos y brazos ejecutores de la fe recorren ciudades y campos para arrancar de raíz a quienes reclaman los dones malditos de la noche." #loc:78320d99:6ea6189c
+ gate_vampire.2.a: "¡Bien!" #loc:41c7a6f1:89b87f8b
+ gate_vampire.3.t: "Un presagio al anochecer" #loc:37c8e672:d41640cb
+ gate_vampire.3.d: "Un clérigo local ha sido atacado por una monstruosa bestia alada." #loc:df97dfa0:b99bde9e
+ gate_vampire.3.f: "La tranquila campiña se estremeció cuando un humilde clérigo, conocido por su fe inquebrantable, fue atacado por una monstruosa bestia alada mientras volvía de las oraciones vespertinas. Los aldeanos lo encontraron al amanecer, con la sotana desgarrada y el cuerpo marcado por heridas profundas. Sin embargo, para su asombro, no sucumbió a la fiebre ni a la debilidad, sino que sanó con una rapidez antinatural.\n\nAlgunos susurran que su mirada se demora demasiado en la oscuridad y que su presencia tiene ahora un peso que antes no tenía." #loc:6fb7365d:b6fb413e
+ gate_vampire.3.a: "Curioso." #loc:47133609:a5e917e6
+ gate_vampire.4.t: "La Mascarada lunar" #loc:4b3bade8:8b73eb29
+ gate_vampire.4.d: "El clérigo local [SCOPE.sCharacter('gate_vampire_leader').GetFullName] ha formado una secta llamada la [GetReligion('gate_lunar_masquerade').GetName]. La gente afirma además que ya no es humano, sino que ha ascendido a criatura [GetCulture('vampire').GetName]." #loc:72156857:8adfe6b4
+ gate_vampire.4.f: "Lo que empezó como rumores susurrados ha cobrado forma en salones iluminados por velas y reuniones bajo la luna. El clérigo, antaño humilde y milagrosamente curado de sus salvajes heridas, predica ahora sobre la fuerza recién hallada y la resistencia divina que le otorgó su calvario. Habla de una vocación más elevada, de una bendición oculta en la oscuridad, y ofrece a sus seguidores un camino para compartir sus misteriosos dones.\n\nHa surgido una secta que se hace llamar la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting], cuyos miembros son devotos de su enigmático líder y de sus promesas de transformación. ¿Es una revelación de fe o el primer paso hacia algo mucho más siniestro?" #loc:f98861a5:38e60d92
+ gate_vampire.4.a: "Dejarlos en paz." #loc:3f9111b6:69543a52
+ gate_vampire.4.b: "¡Tenemos que detener a esta secta!" #loc:3e1d8837:0081438e
+ gate_vampire.5.t: "El ajuste de cuentas carmesí" #loc:ace60302:dbee5ef6
+ gate_vampire.5.d: "¡El pueblo ha descubierto la verdad! Una criatura [GetCulture('vampire').GetName] necesita sangre para vivir. Ahora tenemos que tomar una decisión." #loc:1d2cfeb9:2b394381
+ gate_vampire.5.f: "Los susurros se vuelven clamor a medida que la verdad se propaga como la pólvora: el Don Eterno exige sangre. La población, antes cautivada por promesas de inmortalidad y fuerza, retrocede ahora horrorizada ante las noticias de vagabundos desaparecidos, reuniones secretas y la discreta eliminación de los débiles. La Mascarada lunar, antes una secta marginal, se ha infiltrado en las más altas esferas del poder, y su influencia atenaza cortes y consejos con una mano de hierro envuelta en terciopelo.\n\nLas calles hierven de agitación. Los sacerdotes condenan la maldición desde sus púlpitos, mientras mercaderes y campesinos exigen saber qué precio se verán obligados a pagar. Pero entre la élite la pregunta se susurra en otro tono: ¿merece el horror la pena a cambio del poder? Mientras crece la disidencia, el destino de la nación pende de un hilo: ¿se rebelará el pueblo, o la sed de sus gobernantes se convertirá en ley?" #loc:925071af:817168e4
+ gate_vampire.5.a: "Es repugnante." #loc:a4b596b5:1addc3e3
+ gate_vampire.6.t: "El patrón de la inmortalidad" #loc:39326e32:699d9443
+ gate_vampire.6.d: "[SCOPE.sCharacter('gate_vampire_leader').GetFullName] se ha convertido en líder del grupo de [SCOPE.sCharacter('gate_vampire_leader').GetInterestGroup.GetNameWithCountryVariant]." #loc:2107649c:252c0abf
+ gate_vampire.6.f: "Los mercaderes, artesanos y pequeños propietarios del grupo de #v [SCOPE.sCharacter('gate_vampire_leader').GetInterestGroup.GetNameNoFormatting]#! han encontrado un paladín inesperado en #v [SCOPE.sCharacter('gate_vampire_leader').GetFullNameNoFormatting]#!. Antes visto como el enigmático líder de una secta, ahora habla directamente a sus ambiciones y les ofrece estabilidad, prosperidad y protección frente al caos de la fragilidad mortal. Su influencia no se extiende por la fuerza, sino por los favores: un préstamo devuelto en susurros, un rival misteriosamente arruinado, un taller en apuros que de pronto florece gracias a benefactores invisibles." #loc:33fca3b0:034fb025
+ gate_vampire.6.a: "Interesante." #loc:79f975fa:6fa91195
+ gate_vampire.7.t: "La forja de medianoche" #loc:0df4e81b:1172d59c
+ gate_vampire.7.d: "[SCOPE.sCharacter('gate_industrialist_leader').GetFullName], líder del grupo de [SCOPE.sCharacter('gate_industrialist_leader').GetInterestGroup.GetNameWithCountryVariant], se ha convertido y ha abrazado el [concept_gate_vampirism|l]." #loc:9c3bbe54:76ea5829
+ gate_vampire.7.f: "El estrépito de las máquinas nunca cesa en las fábricas de #v [SCOPE.sCharacter('gate_industrialist_leader').GetCountry.GetNameNoFormatting]#!, pero últimamente los obreros susurran sobre algo aún más extraño que los turnos de noche. #v [SCOPE.sCharacter('gate_industrialist_leader').GetFullNameNoFormatting]#!, cuya ambición implacable y cuya incansable ética de trabajo eran bien conocidas, parece ahora no abandonar nunca las fábricas. Su presencia inquieta: sus ojos brillan a la tenue luz de las lámparas, su voz tiene un peso antinatural y sus rivales se ven expulsados del negocio de formas tan misteriosas como definitivas." #loc:ffbcdb5d:14ca8ab6
+ gate_vampire.7.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.8.t: "La cosecha de sangre" #loc:89a30cc2:0ab54083
+ gate_vampire.8.d: "[SCOPE.sCharacter('gate_landowner_leader').GetFullName], líder del grupo de [SCOPE.sCharacter('gate_landowner_leader').GetInterestGroup.GetNameWithCountryVariant], se ha convertido y ha abrazado el [concept_gate_vampirism|l]." #loc:fa29f7c5:264c38ba
+ gate_vampire.8.f: "El gran grupo de #v [SCOPE.sCharacter('gate_landowner_leader').GetInterestGroup.GetNameWithCountryVariant]#! siempre ha gobernado vastas haciendas, pero #v [SCOPE.sCharacter('gate_landowner_leader').GetFullNameNoFormatting]#! ha llevado ese dominio a cotas nuevas e inquietantes. Quien antes no era más que una figura astuta de la aristocracia ha regresado de su apartada mansión con una extraña vitalidad: su porte, antes cansado, es ahora regio, y sus rasgos, antes envejecidos, ya no acusan el paso del tiempo." #loc:78daf268:aae451dc
+ gate_vampire.8.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.9.t: "La caída del Monarca de Sangre" #loc:0bb2a36e:ce7d6a58
+ gate_vampire.9.d: "Se ha preparado un golpe para matar a [GetPlayer.MakeScope.Var('gate_character_vampire').GetCharacter.GetFullName]." #loc:45fd097d:b6dc5610
+ gate_vampire.9.f: "Con las lámparas veladas y tras puertas selladas, los batallones negros del Gobierno se reunieron en silencio; sacerdotes y oficiales de artillería escucharon hombro con hombro la lectura de las últimas órdenes. Por toda la capital, los regimientos leales cerraron las avenidas, destacamentos de dragones rodearon el barrio noble y se repartieron hojas consagradas a la fuerza de asalto, escogida hombre a hombre para irrumpir en la guarida del vampiro antes del amanecer." #loc:4aa1067e:03466476
+ gate_vampire.9.a: "Matadlo." #loc:329ac336:05a07699
+ gate_vampire.9.b: "Abortar la operación." #loc:2dc6d849:5890d936
+ gate_vampire.9.b.delay: "Pasará un tiempo antes de que podamos intentarlo de nuevo" #loc:c6ee72b9:db29d300
+ gate_vampire.10.t: "El acuerdo carmesí" #loc:c053e2ec:0912fee4
+ gate_vampire.10.desc: "Desaparecido el líder de la [GetReligion('gate_lunar_masquerade').GetName], ¿cómo trataremos a nuestra población [GetCulture('vampire').GetName]?" #loc:b71eb78b:ec3f5e32
+ gate_vampire.10.f: "Desaparecido el Monarca de Sangre, la nación pasó de la guerra al juicio. En el parlamento, en los cuarteles y en las calles iluminadas por velas, una pregunta eclipsaba ya a todas las demás: si los vampiros que quedaban serían ciudadanos, existirían por mera tolerancia o soportarían un lugar inferior ante la ley." #loc:83bdca78:bc87af49
+ gate_vampire.10.a: "Acogerlos entre nosotros." #loc:03ae8d29:75c2285f
+ gate_vampire.10.b: "Dejarlos en paz, sin más." #loc:88033778:e28caee3
+ gate_vampire.10.c: "Son ciudadanos de segunda." #loc:d37f8eae:ed515757
+ gate_vampire.10.d: "¡Hay que purgar a esas bestias!" #loc:f2064cb0:b3d91346
+ gate_vampire.11.t: "La comunión escarlata" #loc:dfc4a2d0:9828d972
+ gate_vampire.11.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha celebrado una conversión en masa en la que miles de personas han abrazado el [concept_gate_vampirism|l]." #loc:6a077488:452298ea
+ gate_vampire.11.f: "Bajo arcos iluminados por faroles y la fría mirada de la luna, la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] reunió a los fieles por millares. Al amanecer, las plazas quedaron en silencio, y quienes habían entrado como mortales salieron con el rostro pálido, la sonrisa afilada y votos eternos en los labios." #loc:31b69db5:ab860f4a
+ gate_vampire.11.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.12.t: "La noche del bautismo rojo" #loc:7d14470e:76001223
+ gate_vampire.12.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha celebrado una conversión en masa en la que miles de personas han abrazado el [concept_gate_vampirism|l]." #loc:6a077488:452298ea
+ gate_vampire.12.f: "Lo que empezó como un festival de música, máscaras y promesas susurradas terminó en un sacramento de sangre. Antes de que volviera el sol, barrios enteros se habían entregado al abrazo de la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] y se habían alzado transformados." #loc:516e049e:9de5feb3
+ gate_vampire.12.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.13.t: "La conversión a la luz de la luna" #loc:91adcc21:fd584c56
+ gate_vampire.13.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha celebrado una conversión en masa en la que miles de personas han abrazado el [concept_gate_vampirism|l]." #loc:6a077488:452298ea
+ gate_vampire.13.f: "Bajo estandartes de plata y doseles de terciopelo, la secta abandonó todo secreto y llamó al pueblo a acercarse. Uno a uno, y después en multitud, hombres y mujeres entregaron sus corazones palpitantes a cambio de la quieta gracia de la no muerte." #loc:87bc2c64:54f8f28d
+ gate_vampire.13.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.14.t: "La ascensión velada" #loc:c11b9725:ba6e1ec4
+ gate_vampire.14.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha celebrado una conversión en masa en la que miles de personas han abrazado el [concept_gate_vampirism|l]." #loc:6a077488:452298ea
+ gate_vampire.14.f: "En una sola noche de ceremonia y éxtasis, la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] convirtió la conversión en espectáculo. Nobles, obreros y vagabundos cruzaron por igual el velo y emergieron como hijos de la luna y de la sangre." #loc:554d5708:4823d97b
+ gate_vampire.14.a: "Preocupante." #loc:856fc439:56ed2f69
+ gate_vampire.15.t: "El velo hecho añicos" #loc:886b7609:c2f99d5f
+ gate_vampire.15.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha sufrido un revés en sus actividades." #loc:4f8beb4c:9ff62849
+ gate_vampire.15.f: "Una redada desastrosa dejó al descubierto templos ocultos, incautó registros de sangre y arrastró en público, encadenadas, a figuras veneradas de la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting]. Por primera vez, el aura de misterio de la secta dio paso al pánico, la humillación y la huida abierta." #loc:75f3c4d2:4d483a91
+ gate_vampire.15.a: "Bien." #loc:d178bb60:cb8b0690
+ gate_vampire.16.t: "La noche de los altares de ceniza" #loc:ecaf9654:c95778c6
+ gate_vampire.16.d: "La [GetReligion('gate_lunar_masquerade').GetName] ha sufrido un revés en sus actividades." #loc:4f8beb4c:9ff62849
+ gate_vampire.16.f: "Ya fuera por sabotaje, traición o ira divina, varios grandes ritos de conversión terminaron en fuego y matanza. En una sola noche, la [GetReligion('gate_lunar_masquerade').GetNameNoFormatting] perdió no solo a cientos de seguidores, sino también la ilusión de que su ascenso era inevitable." #loc:2d146ba0:39835645
+ gate_vampire.16.a: "Fascinante." #loc:649ba6a9:38cabe36

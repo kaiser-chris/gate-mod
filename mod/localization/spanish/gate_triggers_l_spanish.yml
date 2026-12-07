@@ -1,75 +1,75 @@
 ﻿l_spanish:
- trigger_has_magic_gate: "Controls a [GetBuildingType('building_gate_alxa').GetName]"
- trigger_has_magic_gate_not: "Does #bold not#! controls a [GetBuildingType('building_gate_alxa').GetName]"
- trigger_has_magic_gate_third: "[COUNTRY.GetNameNoFlag] controls a [GetBuildingType('building_gate_alxa').GetName]"
- trigger_has_magic_gate_third_not: "[COUNTRY.GetNameNoFlag] does #bold not#! controls a [GetBuildingType('building_gate_alxa').GetName]"
+ trigger_has_magic_gate: "Controla un [GetBuildingType('building_gate_alxa').GetName]" #loc:7f81c6a2:04b4f376
+ trigger_has_magic_gate_not: "#bold No#! controla un [GetBuildingType('building_gate_alxa').GetName]" #loc:a3e41221:a9f43b2c
+ trigger_has_magic_gate_third: "[COUNTRY.GetNameNoFlag] controla un [GetBuildingType('building_gate_alxa').GetName]" #loc:6842030d:42ca8eca
+ trigger_has_magic_gate_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! controla un [GetBuildingType('building_gate_alxa').GetName]" #loc:6fed69ed:38f7c8b9
 
- trigger_is_gate_planet_country: "Is a country from [concept_gate_planet]"
- trigger_is_gate_planet_country_not: "Is #bold not#! a country from [concept_gate_planet]"
- trigger_is_gate_planet_country_third: "[COUNTRY.GetNameNoFlag] is a country from [concept_gate_planet]"
- trigger_is_gate_planet_country_third_not: "[COUNTRY.GetNameNoFlag] is #bold not#! a country from [concept_gate_planet]"
+ trigger_is_gate_planet_country: "Es un país de [concept_gate_planet]" #loc:cb87ca79:224acb0b
+ trigger_is_gate_planet_country_not: "#bold No#! es un país de [concept_gate_planet]" #loc:07ed935b:6bd2752a
+ trigger_is_gate_planet_country_third: "[COUNTRY.GetNameNoFlag] es un país de [concept_gate_planet]" #loc:2fc28e25:c41f11d7
+ trigger_is_gate_planet_country_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! es un país de [concept_gate_planet]" #loc:4744f2b8:ac771a13
 
- trigger_gate_is_magic_country: "Has [concept_gate_magic_knowledge]"
- trigger_gate_is_magic_country_not: "Does #bold not#! have [concept_gate_magic_knowledge]"
- trigger_gate_is_magic_country_third: "[COUNTRY.GetNameNoFlag] has [concept_gate_magic_knowledge]"
- trigger_gate_is_magic_country_third_not: "[COUNTRY.GetNameNoFlag] does #bold not#! have [concept_gate_magic_knowledge]"
+ trigger_gate_is_magic_country: "Tiene [concept_gate_magic_knowledge|l]" #loc:ec212bb8:bb1b5dfe
+ trigger_gate_is_magic_country_not: "#bold No#! tiene [concept_gate_magic_knowledge|l]" #loc:1530e37e:1b5d9f0e
+ trigger_gate_is_magic_country_third: "[COUNTRY.GetNameNoFlag] tiene [concept_gate_magic_knowledge|l]" #loc:69b69212:f0900a72
+ trigger_gate_is_magic_country_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! tiene [concept_gate_magic_knowledge|l]" #loc:2c73f9dd:c8d4a9d8
 
- trigger_gate_has_magic_researcher: "Has an [concept_gate_magic_researcher]"
- trigger_gate_has_magic_researcher_not: "Does #bold not#! have an [concept_gate_magic_researcher]"
- trigger_gate_has_magic_researcher_third: "[COUNTRY.GetNameNoFlag] has an [concept_gate_magic_researcher]"
- trigger_gate_has_magic_researcher_third_not: "[COUNTRY.GetNameNoFlag] does #bold not#! have an [concept_gate_magic_researcher]"
+ trigger_gate_has_magic_researcher: "Tiene un [concept_gate_magic_researcher|l]" #loc:105ee3a5:def97d86
+ trigger_gate_has_magic_researcher_not: "#bold No#! tiene un [concept_gate_magic_researcher|l]" #loc:4b7cfc2f:ba416264
+ trigger_gate_has_magic_researcher_third: "[COUNTRY.GetNameNoFlag] tiene un [concept_gate_magic_researcher|l]" #loc:5bd5b429:29fc95a8
+ trigger_gate_has_magic_researcher_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! tiene un [concept_gate_magic_researcher|l]" #loc:8142f8ac:6c03bd6f
 
- trigger_gate_has_active_magic_project: "Has an active [concept_gate_project]"
- trigger_gate_has_active_magic_project_not: "Does #bold not#! have an active [concept_gate_project]"
- trigger_gate_has_active_magic_project_third: "[COUNTRY.GetNameNoFlag] has an active [concept_gate_project]"
- trigger_gate_has_active_magic_project_third_not: "[COUNTRY.GetNameNoFlag] does #bold not#! have an active [concept_gate_project]"
+ trigger_gate_has_active_magic_project: "Tiene un [concept_gate_project|l] activo" #loc:208f8b84:7e707d45
+ trigger_gate_has_active_magic_project_not: "#bold No#! tiene un [concept_gate_project|l] activo" #loc:289048df:1fa69f22
+ trigger_gate_has_active_magic_project_third: "[COUNTRY.GetNameNoFlag] tiene un [concept_gate_project|l] activo" #loc:c6da5158:1c4925de
+ trigger_gate_has_active_magic_project_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! tiene un [concept_gate_project|l] activo" #loc:50d867cc:077ebbab
 
- trigger_gate_expedition_budget: "#default_text Has an [concept_gate_expedition_budget] of [SCOPE.GetValue('budget_cost')|0v] or more.#!"
- trigger_gate_expedition_has_covered: "#default_text Has an unexplored part of the [concept_gate_expedition] map.#!"
- trigger_gate_expedition_has_no_activity: "#default_text We are not already doing an [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')].#!"
+ trigger_gate_expedition_budget: "#default_text Tiene un [concept_gate_expedition_budget|l] de [SCOPE.GetValue('budget_cost')|0v] o más.#!" #loc:02a4b376:f98fdd9c
+ trigger_gate_expedition_has_covered: "#default_text Tiene una parte sin explorar del mapa de la [concept_gate_expedition|l].#!" #loc:0f08dfe2:c961a909
+ trigger_gate_expedition_has_no_activity: "#default_text No estamos realizando ya una [Concept('concept_gate_expedition_activities','$concept_gate_expedition_activity|q$')].#!" #loc:4e1f3803:6f0870b4
 
- trigger_gate_requirement_low_mana_density: "To build this [concept_building] a state needs to have a [concept_gate_mana_density] of at least [TopScope.ScriptValue('gate_low_mana_density_threshhold')]."
- trigger_gate_requirement_medium_mana_density: "To build this [concept_building] a state needs to have a [concept_gate_mana_density] of at least [TopScope.ScriptValue('gate_medium_mana_density_threshhold')]."
- trigger_gate_requirement_max_mana_density: "To build this [concept_building] a state needs to have a [concept_gate_mana_density] of at least [TopScope.ScriptValue('gate_maximum_mana_density')]."
+ trigger_gate_requirement_low_mana_density: "Para construir este [concept_building|l], un estado debe tener una [concept_gate_mana_density|l] de al menos [TopScope.ScriptValue('gate_low_mana_density_threshhold')]." #loc:e19e01a4:7fd2a170
+ trigger_gate_requirement_medium_mana_density: "Para construir este [concept_building|l], un estado debe tener una [concept_gate_mana_density|l] de al menos [TopScope.ScriptValue('gate_medium_mana_density_threshhold')]." #loc:f24b2d6c:a9a6014c
+ trigger_gate_requirement_max_mana_density: "Para construir este [concept_building|l], un estado debe tener una [concept_gate_mana_density|l] de al menos [TopScope.ScriptValue('gate_maximum_mana_density')]." #loc:46987832:6b3691d1
 
- trigger_gate_ethic_has_all: "Has chosen all possible [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]"
- trigger_gate_ethic_has_all_not: "Hasn't chosen all possible [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]"
- trigger_gate_ethic_has_all_third: "[COUNTRY.GetNameNoFlag] has chosen all possible [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]"
- trigger_gate_ethic_has_all_third_not: "[COUNTRY.GetNameNoFlag] hasn't chosen all possible [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')]"
+ trigger_gate_ethic_has_all: "Ha elegido todos los [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] posibles" #loc:97f36277:66e50a41
+ trigger_gate_ethic_has_all_not: "No ha elegido todos los [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] posibles" #loc:e3cd052c:20962d59
+ trigger_gate_ethic_has_all_third: "[COUNTRY.GetNameNoFlag] ha elegido todos los [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] posibles" #loc:52207b09:99b8d1df
+ trigger_gate_ethic_has_all_third_not: "[COUNTRY.GetNameNoFlag] no ha elegido todos los [Concept('concept_gate_magic_ethic','$concept_gate_magic_ethics|q$')] posibles" #loc:39786ac5:a00d89c1
 
- trigger_gate_is_arcane_council_leader: "Leads the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_leader_not: "Does #bold not#! lead the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_leader_third: "[COUNTRY.GetNameNoFlag] leads the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_leader_third_not: "[COUNTRY.GetNameNoFlag] does #bold not#! lead the Arcane Council [concept_com_international_organization]"
+ trigger_gate_is_arcane_council_leader: "Dirige la [concept_com_international_organization|l] del Consejo arcano" #loc:7cd7abbc:58acf4d2
+ trigger_gate_is_arcane_council_leader_not: "#bold No#! dirige la [concept_com_international_organization|l] del Consejo arcano" #loc:d4bed1e5:1edbe991
+ trigger_gate_is_arcane_council_leader_third: "[COUNTRY.GetNameNoFlag] dirige la [concept_com_international_organization|l] del Consejo arcano" #loc:ef6a7a11:59f630e5
+ trigger_gate_is_arcane_council_leader_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! dirige la [concept_com_international_organization|l] del Consejo arcano" #loc:d92bfe5a:cc5ff08e
 
- trigger_gate_is_arcane_council_member: "Is a member of the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_member_not: "Is #bold not#! a member of the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_member_third: "[COUNTRY.GetNameNoFlag] is a member of the Arcane Council [concept_com_international_organization]"
- trigger_gate_is_arcane_council_member_third_not: "[COUNTRY.GetNameNoFlag] is #bold not#! a member of the Arcane Council [concept_com_international_organization]"
+ trigger_gate_is_arcane_council_member: "Es miembro de la [concept_com_international_organization|l] del Consejo arcano" #loc:19eba74d:edfc07bf
+ trigger_gate_is_arcane_council_member_not: "#bold No#! es miembro de la [concept_com_international_organization|l] del Consejo arcano" #loc:1fc4e620:d2da4220
+ trigger_gate_is_arcane_council_member_third: "[COUNTRY.GetNameNoFlag] es miembro de la [concept_com_international_organization|l] del Consejo arcano" #loc:1ce7fef9:c05e70ce
+ trigger_gate_is_arcane_council_member_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! es miembro de la [concept_com_international_organization|l] del Consejo arcano" #loc:3b74c2db:afae9a14
 
- trigger_gate_recently_joined_arcane_council: "Has recently joined the Arcane Council [concept_com_international_organization]"
- trigger_gate_recently_joined_arcane_council_not: "Has #bold not#! recently joined the Arcane Council [concept_com_international_organization]"
- trigger_gate_recently_joined_arcane_council_third: "[COUNTRY.GetNameNoFlag] has recently joined the Arcane Council [concept_com_international_organization]"
- trigger_gate_recently_joined_arcane_council_third_not: "[COUNTRY.GetNameNoFlag] has #bold not#! recently joined the Arcane Council [concept_com_international_organization]"
+ trigger_gate_recently_joined_arcane_council: "Se ha unido hace poco a la [concept_com_international_organization|l] del Consejo arcano" #loc:0558c44c:b1d8f8b2
+ trigger_gate_recently_joined_arcane_council_not: "#bold No#! se ha unido hace poco a la [concept_com_international_organization|l] del Consejo arcano" #loc:6358ca7f:744fd3f4
+ trigger_gate_recently_joined_arcane_council_third: "[COUNTRY.GetNameNoFlag] se ha unido hace poco a la [concept_com_international_organization|l] del Consejo arcano" #loc:22772791:7a9300a5
+ trigger_gate_recently_joined_arcane_council_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! se ha unido hace poco a la [concept_com_international_organization|l] del Consejo arcano" #loc:475a8cec:1f2d3c16
 
- trigger_gate_arcane_council_recently_changed_military_regulations: "Has recently introduced regulations in the Arcane Council [concept_com_international_organization]"
- trigger_gate_arcane_council_recently_changed_military_regulations_not: "Has #bold not#! recently introduced regulations in the Arcane Council [concept_com_international_organization]"
- trigger_gate_arcane_council_recently_changed_military_regulations_third: "[COUNTRY.GetNameNoFlag] has recently introduced regulations in the Arcane Council [concept_com_international_organization]"
- trigger_gate_arcane_council_recently_changed_military_regulations_third_not: "[COUNTRY.GetNameNoFlag] has #bold not#! recently introduced regulations in the Arcane Council [concept_com_international_organization]"
+ trigger_gate_arcane_council_recently_changed_military_regulations: "Ha introducido hace poco normativas en la [concept_com_international_organization|l] del Consejo arcano" #loc:d4052135:c02599c6
+ trigger_gate_arcane_council_recently_changed_military_regulations_not: "#bold No#! ha introducido hace poco normativas en la [concept_com_international_organization|l] del Consejo arcano" #loc:31681c68:0b615fe9
+ trigger_gate_arcane_council_recently_changed_military_regulations_third: "[COUNTRY.GetNameNoFlag] ha introducido hace poco normativas en la [concept_com_international_organization|l] del Consejo arcano" #loc:86b4cfec:3e711914
+ trigger_gate_arcane_council_recently_changed_military_regulations_third_not: "[COUNTRY.GetNameNoFlag] #bold no#! ha introducido hace poco normativas en la [concept_com_international_organization|l] del Consejo arcano" #loc:b8ae1243:c10b280e
 
- trigger_has_finished_monster_congress: "Has had their #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!"
- trigger_has_finished_monster_congress_not: "Did #bold not#! have their #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! yet"
- trigger_has_finished_monster_congress_third: "[COUNTRY.GetNameNoFlag] has had their #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!"
- trigger_has_finished_monster_congress_third_not: "[COUNTRY.GetNameNoFlag] did #bold not#! have their #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#! yet"
+ trigger_has_finished_monster_congress: "Ha celebrado su #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!" #loc:74a40dec:fda58c4a
+ trigger_has_finished_monster_congress_not: "Aún #bold no#! ha celebrado su #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!" #loc:b966f07a:8f087d1c
+ trigger_has_finished_monster_congress_third: "[COUNTRY.GetNameNoFlag] ha celebrado su #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!" #loc:f7f8ec01:c1785059
+ trigger_has_finished_monster_congress_third_not: "[COUNTRY.GetNameNoFlag] aún #bold no#! ha celebrado su #yellow #tooltip:[GetRawTextTooltipTag('je_gate_monster_congress_reason')] $je_gate_monster_congress$#!#!" #loc:9d1bb983:4b4d4aed
 
- trigger_gate_dungeon_has_cohesion: "[concept_gate_dungeon_party] has a [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')] of at least [SCOPE.GetValue('temp_cohesion')|v1] (currently [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|b1])"
- trigger_gate_dungeon_has_condition: "[concept_gate_dungeon_party] has a [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] of at least [SCOPE.GetValue('temp_condition')|v1] (currently [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|b1])"
- trigger_gate_dungeon_has_renown: "[concept_gate_dungeon_party] has a [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')] of at least [SCOPE.GetValue('temp_renown')|v1] (currently [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|b1])"
+ trigger_gate_dungeon_has_cohesion: "El [concept_gate_dungeon_party|l] tiene una [Concept('concept_gate_dungeon_party_cohesion','$concept_gate_dungeon_party_cohesion_simple|q$')] de al menos [SCOPE.GetValue('temp_cohesion')|v1] (actualmente [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_cohesion_value')|b1])" #loc:6514f0e0:574d97bb
+ trigger_gate_dungeon_has_condition: "El [concept_gate_dungeon_party|l] tiene un [Concept('concept_gate_dungeon_party_condition','$concept_gate_dungeon_party_condition_simple|q$')] de al menos [SCOPE.GetValue('temp_condition')|v1] (actualmente [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_condition_value')|b1])" #loc:8e808863:16ea9bef
+ trigger_gate_dungeon_has_renown: "El [concept_gate_dungeon_party|l] tiene un [Concept('concept_gate_dungeon_party_renown','$concept_gate_dungeon_party_renown_simple|q$')] de al menos [SCOPE.GetValue('temp_renown')|v1] (actualmente [SCOPE.GetLocalVariable('expedition').ScriptValue('gate_dungeon_party_renown_value')|b1])" #loc:f61ef955:bf510b9d
 
- trigger_gate_project_has_any_selector_open: "Any [concept_gate_project] selectors are open"
- trigger_gate_project_has_any_selector_open_not: "No [concept_gate_project] selectors are open"
+ trigger_gate_project_has_any_selector_open: "Hay algún selector de [concept_gate_project|l] abierto" #loc:4ea0ff0c:e2e486dd
+ trigger_gate_project_has_any_selector_open_not: "No hay ningún selector de [concept_gate_project|l] abierto" #loc:e9f0fe2a:2eff9d6b
 
- trigger_gate_is_not_magic_researcher: "Is not already our [concept_gate_magic_researcher]"
+ trigger_gate_is_not_magic_researcher: "No es ya nuestro [concept_gate_magic_researcher|l]" #loc:a0b9b878:3a8661c3
 
- trigger_has_gate_max_mana_density: "[STATE_REGION.GetName] has reached the maximum [concept_gate_mana_density] of [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0]"
- trigger_has_gate_max_mana_density_not: "[STATE_REGION.GetName] has #bold not#! reached the maximum [concept_gate_mana_density] of [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0]"
+ trigger_has_gate_max_mana_density: "[STATE_REGION.GetName] ha alcanzado la [concept_gate_mana_density|l] máxima de [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0]" #loc:a88669d0:55ae5fcc
+ trigger_has_gate_max_mana_density_not: "[STATE_REGION.GetName] #bold no#! ha alcanzado la [concept_gate_mana_density|l] máxima de [STATE_REGION.MakeScope.ScriptValue('gate_maximum_mana_density')|v0]" #loc:f774173d:89f76e03
