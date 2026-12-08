@@ -19,33 +19,30 @@ Below is a table with all currently open ToDos.
 
 | File | Line | ToDo |
 | ---- | ---- | ---- |
-| ./mod/common/country_definitions/400_gate_countries.txt | 89 |  Define color for bear nation |
-| ./mod/common/laws/402_samadore.txt | 25 |  Adjust this |
-| ./mod/common/production_method_groups/401_gate_production_method_groups.txt | 42 |  Add Gnome help pm |
-| ./mod/common/production_method_groups/401_gate_production_method_groups.txt | 53 |  Add Bear help pm |
-| ./mod/common/production_method_groups/401_gate_production_method_groups.txt | 64 |  Add Dwarven help pm |
+| ./mod/common/decisions/400_debug_decisions.txt | 420 |  move back |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 13 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 18 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 23 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 28 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 33 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 38 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 3 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 43 |  activate |
+| ./mod/common/game_concepts/gate_expedition_concepts.txt | 8 |  activate |
+| ./mod/common/journal_entries/410_ankaris_orcish_elven_war.txt | 54 |  Debug |
+| ./mod/common/journal_entries/410_ankaris_orcish_elven_war.txt | 60 |  Debug |
+| ./mod/common/power_bloc_principles/gate_power_bloc_principles.txt | 18 |  Flying fortresses are deactivated for AI power bloc leaders |
+| ./mod/localization/english/expedition/dungeon/gate_dungeon_general_l_english.yml | 36 |  Write party setup points |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 12 |  Improve gate_expedition_activity_home_desc |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 19 |  Improve gate_expedition_activity_explore_desc |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 22 |  Improve gate_expedition_activity_contact_desc |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 25 |  Improve gate_expedition_activity_conquer_desc |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 28 |  Improve gate_expedition_activity_raid_desc |
 | ./mod/localization/english/expedition/gate_expedition_activities_l_english.yml | 31 |  Improve gate_expedition_activity_trade_desc |
-| ./mod/localization/english/expedition/gate_expedition_interactions_l_english.yml | 10 |  gate_expedition_interaction_conquer_tooltip |
-| ./mod/localization/english/expedition/gate_expedition_interactions_l_english.yml | 12 |  gate_expedition_interaction_raid_tooltip |
-| ./mod/localization/english/expedition/gate_expedition_interactions_l_english.yml | 14 |  gate_expedition_interaction_trade_tooltip |
-| ./mod/localization/english/expedition/gate_expedition_interactions_l_english.yml | 6 |  gate_expedition_interaction_explore_tooltip |
-| ./mod/localization/english/expedition/gate_expedition_interactions_l_english.yml | 8 |  gate_expedition_interaction_contact_tooltip |
-| ./mod/localization/english/gate_debug_l_english.yml | 46 |  Write alert_gate_space_alert_name |
-| ./mod/localization/english/gate_debug_l_english.yml | 47 |  Write alert_gate_space_alert_desc |
-| ./mod/localization/english/gate_debug_l_english.yml | 48 |  Write alert_gate_space_alert_hint |
-| ./mod/localization/english/gate_debug_l_english.yml | 50 |  Write gate_space_alert_setting_name |
-| ./mod/localization/english/gate_debug_l_english.yml | 51 |  Write alert_expedition_alert_name |
-| ./mod/localization/english/gate_debug_l_english.yml | 52 |  Write alert_expedition_alert_desc |
-| ./mod/localization/english/gate_debug_l_english.yml | 53 |  Write alert_expedition_alert_hint |
-| ./mod/localization/english/gate_debug_l_english.yml | 55 |  Write expedition_alert_setting_name |
-| ./mod/localization/english/gate_debug_l_english.yml | 56 |  Write alert_gate_space_alert_name |
-| ./mod/localization/english/gate_debug_l_english.yml | 57 |  Write alert_gate_space_alert_desc |
-| ./mod/localization/english/gate_debug_l_english.yml | 58 |  Write alert_gate_space_alert_hint |
-| ./mod/localization/english/gate_debug_l_english.yml | 60 |  Write gate_space_alert_setting_name |
+| ./mod/localization/english/gate_countries_l_english.yml | 27 |  GATE_DIH |
+| ./mod/localization/english/gate_countries_l_english.yml | 28 |  GATE_DIH_ADJ |
+| ./mod/localization/english/gate_countries_l_english.yml | 29 |  GATE_DIH_FLAVOR_TEXT |
+| ./mod/localization/english/gate_military_l_english.yml | 27 |  gate_combat_unit_type_dragon_spawn_desc |
+| ./mod/localization/english/journal/gate_flying_fortress_l_english.yml | 7 |  je_gate_flying_fortress_reason |
 
 [//]: # (TODO-END)
