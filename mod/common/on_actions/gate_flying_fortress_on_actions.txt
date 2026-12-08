@@ -30,7 +30,7 @@ on_gate_flying_fortress_state_conquered = {
             }
             # Remove state from flying fortress
             "global_variable_map(gate_flying_fortresses|var:gate_flying_fortress_bloc)" = {
-                remove_variable = location
+                remove_variable = state
             }
             if = {
                 limit = {
@@ -95,7 +95,7 @@ on_gate_flying_fortress_mandate_change = {
             # Destroy fortress when there are no module slots at all
             "global_variable_map(gate_flying_fortresses|power_bloc)" ?= {
                 save_scope_as = fortress
-                var:location ?= {
+                var:state ?= {
                     remove_gate_fortress_modifiers = yes
                     if = {
                         limit = {
@@ -131,7 +131,7 @@ on_gate_flying_fortress_mandate_change = {
                 # if the player now has free module slots
                 clear_variable_list = gate_designer_selections
                 select_gate_fortress_designer_entity = yes
-                var:location ?= {
+                var:state ?= {
                     set_variable = {
                         name = gate_flying_fortress_entity
                         value = prev.var:gate_designer_entity

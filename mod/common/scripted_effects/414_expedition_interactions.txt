@@ -13,7 +13,7 @@ gate_expedition_uncover_state = {
 		text = effect_gate_expedition_uncover
 		remove_local_variable = done
 		var:gate_expedition = {
-			var:location = {
+			var:expedition_location = {
 				ordered_in_list = {
 					variable = states
 					order_by = {
@@ -239,7 +239,7 @@ gate_expedition_set_leader = {
 
 gate_expedition_set_state_scope = {
 	var:gate_expedition ?= {
-		var:location ?= {
+		var:expedition_location ?= {
 			var:gate_state ?= {
 				save_temporary_scope_as = gate_state_region
 			}

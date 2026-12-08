@@ -53,9 +53,10 @@
                 traits = {
                     gate_dragon_general
                 }
-                on_created = {
-                    transfer_to_formation = scope:northern_horde
-                }
+                save_scope_as = northern_commander
+            }
+            scope:northern_commander = {
+                transfer_to_formation = scope:northern_horde
             }
 
             # Southern Horde
@@ -79,9 +80,10 @@
                 traits = {
                     gate_dragon_general
                 }
-                on_created = {
-                    transfer_to_formation = scope:southern_horde
-                }
+                save_scope_as = southern_commander
+            }
+            scope:southern_commander = {
+                transfer_to_formation = scope:southern_horde
             }
 
             # Western Horde
@@ -105,9 +107,10 @@
                 traits = {
                     gate_dragon_general
                 }
-                on_created = {
-                    transfer_to_formation = scope:western_horde
-                }
+                save_scope_as = western_commander
+            }
+            scope:western_commander = {
+                transfer_to_formation = scope:western_horde
             }
 
             # Eastern Horde
@@ -131,9 +134,10 @@
                 traits = {
                     gate_dragon_general
                 }
-                on_created = {
-                    transfer_to_formation = scope:eastern_horde
-                }
+                save_scope_as = eastern_commander
+            }
+            scope:eastern_commander = {
+                transfer_to_formation = scope:eastern_horde
             }
 
             s:STATE_LHASA = {

@@ -19,13 +19,12 @@ on:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    
     steps:
       - name: Checkout
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v7
 
       - name: Checkout Validation
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v7
         with:
           repository: kaiser-chris/tiger-action
           ref: 'main'
@@ -33,14 +32,14 @@ jobs:
           token: ${{ secrets.VALIDATION_TOKEN }}
 
       - name: Checkout Community Mod Framework
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v7
         with:
           repository: Victoria-3-Modding-Co-op/Community-Mod-Framework
           ref: 'main'
           path: 'cmf'
 
       - name: Checkout Expanded Topbar Framework
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v7
         with:
           repository: Victoria-3-Modding-Co-op/Expanded-Topbar-Framework
           ref: 'main'
@@ -51,4 +50,4 @@ jobs:
         with:
           mod-directory: 'mod'
           action-directory: 'validation'
-          update-tiger: 'true'
+          update-tiger: 'false'
